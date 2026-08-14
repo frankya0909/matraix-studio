@@ -13,13 +13,10 @@
 
 ## 剩余步骤（均为可选）
 
-1. **git 提交全部代码**（仓库目前全部文件未跟踪）：
-   ```bash
-   cd C:\Users\邓拾\matraix-studio
-   git add -A && git commit -m "MatrAIx Studio persona 仿真平台：LangGraph + Deep Agents 重构完成"
-   ```
+1. ~~git 提交全部代码~~ ✅ 已完成并开源：https://github.com/frankya0909/matraix-studio（public，MIT License，含 1000 人 persona 池）
 2. **真实模型跑一次**：配置 `OPENAI_API_KEY`（OpenAI 兼容接口，可配 `OPENAI_BASE_URL`）后重新 `docker compose up -d`，用 openai provider 创建 run；容器内无 key 时自动降级 mock（当前状态）。
 3. **云部署**：仓库含 `railway.json` / `render.yaml` / `zeabur.json` 模板，可任选其一部署。
+4. **可选开源增强**：GitHub Actions CI（smoke 测试）、README 徽章、CITATION.cff、Docker Hub 镜像（`matraix-studio`）、GitHub Pages 演示。
 
 ## 常用命令备忘
 
