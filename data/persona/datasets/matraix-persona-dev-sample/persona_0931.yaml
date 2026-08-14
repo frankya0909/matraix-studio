@@ -1,0 +1,161 @@
+persona_id: 0931
+version: '1.0'
+source: synthetic
+display_name: Luka Petrov
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_project_planning: Currently mostly AI-assisted
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Plans mostly AI use
+  ai_task_testing: Currently partially AI-assisted
+  att_ai: Enthusiast
+  att_higher_education: Positive
+  att_new_technology: Opposed
+  bfi2_facet_compassion: Very high
+  big5_altruism: High
+  big5_emotionality: Low
+  big5_friendliness: High
+  big5_sympathy: Very low
+  coding_agent_usage_frequency: No plans
+  coding_ai_complexity_comfort: Only simple / boilerplate tasks
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_ai_capability_importance: High
+  coding_tool_alternative_sensitivity: Hard blocker
+  coding_tool_reliability_latency_importance: Low
+  coding_tool_security_privacy_blocker: Not a concern
+  cog_abstraction: Highly abstract
+  cog_ambiguity_tolerance: Very high
+  cog_big_picture_vs_detail: Both
+  cog_confidence_calibration: Cautious
+  cog_curiosity: Low
+  cog_decision_speed: Quick
+  cog_detail_orientation: High
+  cog_directness: Blunt
+  cog_emotional_expressiveness: Very high
+  cog_empathy_expression: Moderate
+  cog_feedback_receptiveness: Very high
+  cog_formality: Formal
+  cog_learning_pace: Slow
+  cog_open_mindedness: Very high
+  cog_perfectionism: High
+  cog_politeness: Neutral
+  cog_precision_of_language: Loose
+  cog_question_asking: Rarely asks
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Moderate
+  cog_use_of_jargon: Heavy
+  cog_verbosity: Rambling
+  cult_argentina: Lived there
+  cult_australia: Native
+  cult_bangladesh: Studied
+  cult_brazil: Lived there
+  cult_canada: Native
+  cult_china: Unfamiliar
+  cult_egypt: Lived there
+  cult_ethiopia: Studied
+  cult_france: Studied
+  cult_germany: Unfamiliar
+  cult_greece: Visited
+  cult_india: Studied
+  cult_indonesia: Lived there
+  cult_iran: Lived there
+  cult_israel: Visited
+  cult_italy: Visited
+  cult_japan: Unfamiliar
+  cult_kenya: Native
+  cult_malaysia: Visited
+  cult_mexico: Unfamiliar
+  cult_netherlands: Studied
+  cult_new_zealand: Studied
+  cult_nigeria: Studied
+  cult_pakistan: Unfamiliar
+  cult_philippines: Visited
+  cult_poland: Studied
+  cult_portugal: Lived there
+  cult_russia: Visited
+  cult_saudi_arabia: Lived there
+  cult_singapore: Native
+  cult_south_africa: Lived there
+  cult_south_korea: Unfamiliar
+  cult_spain: Unfamiliar
+  cult_sweden: Lived there
+  cult_thailand: Native
+  cult_turkey: Studied
+  cult_uae: Unfamiliar
+  cult_united_kingdom: Native
+  cult_united_states: Native
+  cult_vietnam: Visited
+  cultural_background: Latin
+  demo_children_count: None
+  demo_employment_status: Retired
+  demo_generation: Gen X
+  demo_marital_status: Married
+  demo_parental_status: Grandparent
+  demo_relationship_length: 15+ years
+  demo_religion_affiliation: Atheist / agnostic
+  domain: Healthcare & Medicine
+  dominant_trait: High conscientiousness
+  english_proficiency: Native
+  expertise_gap: Teaching the model
+  fam_counseling: Aware
+  fam_deep_learning: Expert
+  fam_ethics: Familiar
+  fam_human_computer_interaction: Expert
+  fam_machine_learning: Familiar
+  fam_natural_language_processing: Proficient
+  fam_psychology: Proficient
+  fam_social_work: Expert
+  fam_ux_research: Familiar
+  gender_identity: Man
+  highest_education: Doctorate
+  human_help_boundary_for_ai_coding: When trust is low
+  ind_technology: Veteran
+  intent: Probe / red-team
+  lang_spanish: Fluent
+  life_stage: Parent of young kids
+  lifex_adversity_level: Ongoing hardship
+  lifex_career_path_shape: Entrepreneurial
+  lifex_cultural_exposure: Lived across cultures
+  lifex_education_journey: Largely self-taught
+  lifex_entrepreneurship_history: Considered it
+  lifex_faith_journey: Still searching
+  lifex_formative_decade: 2000s
+  lifex_immigration_generation: First-generation immigrant
+  lifex_languages_lifetime: Four+
+  lifex_parenting_journey: Young children
+  lifex_relationship_history: A few relationships
+  lstyle_work_schedule: On-call
+  primary_language: Spanish
+  prior_context: Returning user
+  query_complexity: Multi-step
+  region: Oceania
+  religiosity: Secular
+  risk_tolerance: Risk-seeking
+  safety_sensitivity: Benign
+  seniority: Director
+  skill_empathy: Beginner
+  socioeconomic_band: Low income
+  tech_savviness: Digital native
+  tone_expected: Formal
+  tool_chatgpt: Power user
+  tool_claude: Tried it
+  topic_religion: Passionate
+  topic_technology: Indifferent
+  topic_volunteering: Averse
+  trait_empathy: Signature
+  trait_generosity: Absent
+  trait_kindness: Absent
+  val_integrity_honesty: Moderate
+  val_knowledge_truth: Irrelevant
+  values_priority: Novelty
+  years_experience: 11-20

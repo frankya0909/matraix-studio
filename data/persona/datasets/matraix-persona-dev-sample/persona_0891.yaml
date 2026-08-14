@@ -1,0 +1,44 @@
+persona_id: 0891
+version: '1.0'
+source: synthetic
+display_name: Tomas Horvat
+dimensions:
+  age_bracket: 65-74
+  bfi2_facet_anxiety: Very high
+  bfi2_facet_assertiveness: Very high
+  bfi2_facet_trust: Low
+  big5_anxiety: Very low
+  big5_imagination: Very high
+  big5_morality: Very low
+  big5_self_discipline: Very high
+  domain: Public Sector
+  dominant_trait: High conscientiousness
+  gender_identity: Woman
+  health_caregiver_status: Elder caregiver
+  health_chronic_condition: Undiagnosed concerns
+  health_sleep_quality: Good
+  highest_education: Doctorate
+  life_stage: Retirement
+  lifex_education_journey: Largely self-taught
+  lifex_entrepreneurship_history: Never considered
+  lifex_relationship_history: Married once
+  lstyle_cooking_freq: Weekly
+  lstyle_pet_ownership: Multiple pets
+  lstyle_shopping_style: Researcher
+  mft_authority_subversion: Very high
+  mft_care_harm: Average
+  mft_fairness_cheating: Low
+  mft_liberty_oppression: Low
+  mft_sanctity_degradation: Very low
+  pref_logic_vs_intuition: Pure intuition
+  region: Western Europe
+  risk_tolerance: Risk-seeking
+  socioeconomic_band: Lower-middle
+  sport_cycling: Casual
+  topic_baking: Indifferent
+  topic_cycling: Indifferent
+  topic_interior_design: Indifferent
+  topic_motorcycles: Neutral
+  topic_pets: Averse
+  topic_tea: Averse
+  values_priority: Community

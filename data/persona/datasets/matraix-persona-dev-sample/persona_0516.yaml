@@ -1,0 +1,66 @@
+persona_id: '0516'
+version: '1.0'
+source: synthetic
+display_name: Wei Zhang
+dimensions:
+  age_bracket: 85+
+  att_ai: Enthusiast
+  att_online_reviews: Skeptical
+  att_open_source: Positive
+  codebase_onboarding_style: Traces execution paths
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_ethics_blocker: Hard blocker
+  debugging_strategy: Reproduce first
+  demo_employment_status: Self-employed
+  demo_generation: Silent
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Student / learner
+  domain: Natural Sciences
+  dominant_trait: High neuroticism
+  fam_cloud_infrastructure: Expert
+  fam_databases: Aware
+  fam_devops: Proficient
+  fam_machine_learning: Familiar
+  fam_operating_systems: Proficient
+  gender_identity: Self-described
+  highest_education: Vocational / cert
+  learning_style: Mixed
+  life_stage: Career change
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Vocational / trade
+  lifex_formative_decade: 2000s
+  prog_javascript: Expert
+  prog_php: Expert
+  prog_sql: Familiar
+  region: Southeast Asia
+  risk_tolerance: Balanced
+  role_function: Clinical
+  skill_code_review: Beginner
+  skill_coding: Intermediate
+  skill_debugging: Intermediate
+  skill_problem_solving: Intermediate
+  skill_research: Intermediate
+  skill_system_design: Advanced
+  socioeconomic_band: Low income
+  stackoverflow_usage_pattern: Weekly reference
+  tool_chatgpt: Tried it
+  tool_jetbrains_ides: Occasional
+  tool_microsoft_teams: Regular
+  tool_sql: Power user
+  tool_wordpress: Tried it
+  tool_zoom: Regular
+  trait_adaptability: Strong
+  trait_curiosity: Signature
+  trait_love_of_learning: Moderate
+  trait_open_mindedness: Slight
+  trait_perspective: Strong
+  val_community: Minor
+  val_integrity_honesty: Core value
+  val_justice_fairness: Moderate
+  val_knowledge_truth: Important
+  val_personal_growth: Minor
+  val_security_stability: Core value
+  values_priority: Security
+  years_experience: 6-10

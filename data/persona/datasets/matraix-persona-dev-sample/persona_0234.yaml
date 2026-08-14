@@ -1,0 +1,72 @@
+persona_id: '0234'
+version: '1.0'
+source: synthetic
+display_name: Mai Tran
+dimensions:
+  age_bracket: 65-74
+  att_brand_loyalty: Opposed
+  att_consumerism: Enthusiast
+  att_homeownership: Positive
+  att_new_technology: Positive
+  att_online_reviews: Neutral
+  att_privacy_vs_security: Opposed
+  att_subscription_services: Enthusiast
+  att_surveillance: Positive
+  cog_abstraction: Highly abstract
+  cog_ambiguity_tolerance: Moderate
+  cog_assertiveness: Low
+  cog_attention_span: Long
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_confidence_calibration: Well-calibrated
+  cog_curiosity: Low
+  cog_decision_speed: Balanced
+  cog_detail_orientation: Moderate
+  cog_directness: Indirect
+  cog_empathy_expression: Moderate
+  cog_formality: Formal
+  cog_humor: Playful
+  cog_open_mindedness: Very high
+  cog_optimism: High
+  cog_patience: High
+  cog_perfectionism: Very high
+  cog_politeness: Very polite
+  cog_question_asking: Sometimes
+  cog_skepticism: Low
+  cog_storytelling: Very high
+  cog_use_of_jargon: Avoids jargon
+  cog_verbosity: Concise
+  cog_visual_vs_verbal: Strongly verbal
+  decision_style: Analytical
+  domain: Public Sector
+  domain_characteristics: Practitioner
+  dominant_trait: High agreeableness
+  fam_computer_networking: Familiar
+  fam_horticulture: Proficient
+  gender_identity: Non-binary
+  health_caregiver_status: Child caregiver
+  hob_vegetable_gardening: Avid
+  life_stage: Parent of young kids
+  lstyle_coffee_ritual: Tea instead
+  lstyle_device_ecosystem: Android/Google
+  lstyle_fashion_sense: Indifferent
+  lstyle_frugality: Splurger
+  lstyle_giving: Never
+  lstyle_hobby_intensity: Obsessive
+  lstyle_household_size: 3-4 people
+  lstyle_tidiness: Lived-in
+  need_for_closure: Low
+  region: South Asia
+  risk_tolerance: Cautious
+  socioeconomic_band: High income
+  tech_savviness: Cautious adopter
+  time_pressure: No rush
+  trait_creativity: Absent
+  trait_curiosity: Signature
+  trait_love_of_learning: Signature
+  trait_open_mindedness: Moderate
+  trait_perseverance: Absent
+  trait_perspective: Absent
+  trait_resilience: Strong
+  trait_social_intelligence: Signature
+  trust_level: Hostile
+  values_priority: Novelty

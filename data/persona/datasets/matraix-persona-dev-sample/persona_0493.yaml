@@ -1,0 +1,55 @@
+persona_id: 0493
+version: '1.0'
+source: synthetic
+display_name: Mila Novak
+dimensions:
+  age_bracket: 35-44
+  att_online_reviews: Enthusiast
+  demo_children_count: 3+ children
+  demo_generation: Gen Z
+  demo_parental_status: New parent
+  domain: Software & AI
+  domain_characteristics: Educator
+  dominant_trait: High openness
+  economic_motivation: Value-driven
+  fam_textiles: Aware
+  gender_identity: Woman
+  health_dietary_restriction: Allergy
+  life_stage: Early career
+  lifex_adversity_level: Significant struggles
+  lifex_parenting_journey: Grown children
+  lstyle_diet_type: Vegetarian
+  major_life_events: Bereavement
+  region: Eastern Europe
+  risk_tolerance: Cautious
+  skill_cooking: Advanced
+  skill_critical_thinking: Beginner
+  skill_empathy: Master
+  skill_research: Beginner
+  skill_storytelling: Beginner
+  skill_writing: Advanced
+  socioeconomic_band: Middle
+  sport_swimming: Play
+  topic_fitness: Neutral
+  topic_interior_design: Indifferent
+  topic_spirituality: Averse
+  trait_adaptability: Signature
+  trait_ambition: Slight
+  trait_bravery: Strong
+  trait_creativity: Absent
+  trait_curiosity: Signature
+  trait_forgiveness: Strong
+  trait_hope_optimism: Slight
+  trait_humility: Signature
+  trait_kindness: Strong
+  trait_love_of_learning: Strong
+  trait_loyalty: Moderate
+  trait_perseverance: Strong
+  trait_playfulness: Signature
+  trait_self_regulation: Absent
+  trait_spirituality: Absent
+  trust_level: Hostile
+  val_creativity_self_expression: Irrelevant
+  val_family: Minor
+  val_health: Minor
+  values_priority: Autonomy

@@ -1,0 +1,85 @@
+persona_id: 0439
+version: '1.0'
+source: synthetic
+display_name: Amara Okafor
+dimensions:
+  age_bracket: 18-24
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Does not plan AI use
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_refactoring: Does not plan AI use
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Does not plan AI use
+  att_ai: Skeptical
+  att_new_technology: Skeptical
+  att_online_reviews: Positive
+  att_open_source: Neutral
+  code_abstraction_level: Highly abstract and generic
+  code_dependencies_approach: Use framework defaults
+  code_performance_priority: Balanced consideration
+  code_refactoring_frequency: Rarely refactors
+  code_structure_preference: Mixed paradigm
+  code_type_system_orientation: Strong static typing preference
+  coding_agent_usage_frequency: Weekly
+  coding_ai_usage_frequency: Daily
+  cog_detail_orientation: Low
+  cog_reading_vs_watching: Prefers video
+  company_size: Solo / freelance
+  demo_employment_status: Gig / freelance
+  demo_generation: Gen Z
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Data / ML developer
+  developer_help_seeking_preference: Ask AI first
+  domain: Finance & Economics
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: Familiar
+  fam_databases: Proficient
+  fam_devops: Aware
+  gender_identity: Woman
+  highest_education: Doctorate
+  ind_healthcare: Veteran
+  interpersonal_communion_warmth: Very low
+  life_stage: Parent of young kids
+  lifex_education_journey: Dropped out
+  lstyle_commute_mode: Rideshare
+  lstyle_device_ecosystem: Apple
+  need_for_closure: Very low
+  pref_speed_vs_accuracy: Balanced
+  pref_team_vs_solo: Solo-leaning
+  prog_javascript: Expert
+  prog_sql: Proficient
+  region: Eastern Europe
+  risk_tolerance: Risk-tolerant
+  role_function: Marketing
+  schwartz_value_achievement: Average
+  schwartz_value_security: Very low
+  sdt_need_autonomy: Very high
+  sdt_need_relatedness: Average
+  skill_coding: Master
+  skill_critical_thinking: Beginner
+  skill_debugging: Advanced
+  skill_logical_reasoning: Advanced
+  skill_prioritization: Master
+  skill_problem_solving: Advanced
+  skill_research: Advanced
+  skill_system_design: Master
+  skill_time_management: Intermediate
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Rare use
+  tool_azure: Occasional
+  tool_microsoft_teams: Never used
+  tool_slack: Tried it
+  tool_sql: Occasional
+  tool_vs_code: Never used
+  trait_love_of_learning: Moderate
+  values_priority: Autonomy
+  years_experience: 20+

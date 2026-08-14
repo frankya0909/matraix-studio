@@ -1,0 +1,269 @@
+persona_id: '0533'
+version: '1.0'
+source: synthetic
+display_name: Tomas Horvat
+dimensions:
+  age_bracket: 25-34
+  att_traditional_gender_roles: 'null'
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  company_size: Academia
+  cult_japan: Studied
+  cultural_background: Mixed / diaspora
+  demo_birth_order: 'null'
+  demo_children_count: Adult children
+  demo_citizenship_status: Undocumented
+  demo_disability_status: Multiple
+  demo_driver_status: 'null'
+  demo_employment_status: Retired
+  demo_ethnicity_broad: Multiracial
+  demo_generation: 'null'
+  demo_home_language: Same as primary
+  demo_household_income: 'null'
+  demo_housing_status: 'null'
+  demo_marital_status: 'null'
+  demo_parental_status: Parent of adults
+  demo_political_engagement: Occasional voter
+  demo_relationship_length: 'null'
+  demo_religion_affiliation: 'null'
+  demo_sexual_orientation: 'null'
+  demo_veteran_status: Military family
+  dev_contribution_context: 'null'
+  dev_ic_manager_orientation: 'null'
+  dev_primary_work_surface: Mixed surfaces
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Data / ML developer
+  dev_toolchain_complexity: 'null'
+  domain: Education
+  domain_characteristics: Practitioner
+  dominant_trait: High openness
+  english_proficiency: None
+  fam_agronomy: None
+  fam_anthropology: Proficient
+  fam_archaeology: None
+  fam_architecture: Aware
+  fam_art_history: None
+  fam_brand_marketing: Proficient
+  fam_cloud_infrastructure: None
+  fam_cognitive_science: None
+  fam_comparative_literature: None
+  fam_compilers: Expert
+  fam_computer_graphics: None
+  fam_computer_networking: None
+  fam_computer_vision: None
+  fam_cryptography: None
+  fam_cybersecurity: None
+  fam_databases: None
+  fam_devops: None
+  fam_distributed_systems: None
+  fam_epidemiology: None
+  fam_ethics: None
+  fam_film_studies: None
+  fam_game_development: None
+  fam_graphic_design: None
+  fam_history: None
+  fam_horticulture: None
+  fam_human_computer_interaction: None
+  fam_industrial_design: None
+  fam_international_relations: None
+  fam_journalism: None
+  fam_landscape_design: Expert
+  fam_linguistics: Expert
+  fam_music_theory: Familiar
+  fam_natural_language_processing: None
+  fam_nursing: None
+  fam_nutrition: None
+  fam_operating_systems: None
+  fam_performance_marketing: None
+  fam_pharmacology: None
+  fam_philosophy: None
+  fam_political_science: Familiar
+  fam_psychology: None
+  fam_public_health: None
+  fam_public_relations: None
+  fam_religious_studies: None
+  fam_sales_engineering: None
+  fam_seo: Proficient
+  fam_sociology: Familiar
+  fam_sports_science: None
+  fam_typography: None
+  fam_urban_planning: None
+  fam_ux_research: Expert
+  fam_veterinary_medicine: None
+  gender_identity: Woman
+  github_contribution_mode: No coding activity
+  ind_accounting: Some exposure
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: Some exposure
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: Experienced
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: Some exposure
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: Some exposure
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: Experienced
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: None
+  ind_technology: None
+  ind_telecommunications: None
+  ind_textiles: Veteran
+  ind_transportation: Experienced
+  ind_travel_tourism: None
+  ind_utilities: None
+  issue_engagement_style: No coding activity
+  lang_afrikaans: None
+  lang_amharic: None
+  lang_arabic: Basic
+  lang_bengali: Native
+  lang_cantonese: None
+  lang_czech: None
+  lang_danish: None
+  lang_dutch: Basic
+  lang_english: None
+  lang_finnish: None
+  lang_french: None
+  lang_german: None
+  lang_greek: None
+  lang_gujarati: None
+  lang_hausa: None
+  lang_hebrew: None
+  lang_hindi: None
+  lang_hungarian: None
+  lang_igbo: None
+  lang_indonesian: None
+  lang_italian: None
+  lang_japanese: Native
+  lang_korean: None
+  lang_malay: None
+  lang_mandarin: None
+  lang_marathi: Fluent
+  lang_norwegian: None
+  lang_persian: None
+  lang_polish: None
+  lang_portuguese: None
+  lang_punjabi: Fluent
+  lang_romanian: None
+  lang_russian: None
+  lang_serbian: None
+  lang_spanish: None
+  lang_swahili: None
+  lang_swedish: None
+  lang_tagalog: None
+  lang_tamil: None
+  lang_telugu: None
+  lang_thai: Basic
+  lang_turkish: None
+  lang_ukrainian: None
+  lang_urdu: None
+  lang_vietnamese: None
+  lang_yoruba: None
+  lang_zulu: None
+  life_stage: Empty nester
+  lifex_career_path_shape: Just starting
+  lifex_geographic_mobility: Moved internationally
+  lifex_public_recognition: Publicly notable
+  lifex_service_history: Long-term volunteer
+  lifex_travel_breadth: Lived abroad
+  major_life_events: None notable
+  mft_care_harm: Low
+  multilingualism: Trilingual+
+  open_source_activity_level: No coding activity
+  political_lean: Center
+  pr_collaboration_style: No coding activity
+  primary_language: English
+  region: South Asia
+  register: Colloquial
+  release_maintenance_orientation: No coding activity
+  risk_tolerance: Risk-seeking
+  role_function: Legal
+  safety_sensitivity: High-stakes (medical/legal/financial)
+  schwartz_value_achievement: Very low
+  schwartz_value_benevolence: High
+  schwartz_value_conformity: Average
+  schwartz_value_power: High
+  schwartz_value_self_direction: Low
+  sdt_need_autonomy: Very low
+  sdt_need_competence: High
+  sdt_need_relatedness: Very low
+  seniority: Student / intern
+  socioeconomic_band: High income
+  subject_specialty: Investigative reporting
+  topic_activism: Passionate
+  topic_investing: Indifferent
+  topic_parenting: Interested
+  topic_politics: Interested
+  topic_spirituality: Interested
+  trait_adaptability: Absent
+  trait_ambition: Absent
+  trait_appreciation_of_beauty: Absent
+  trait_bravery: Absent
+  trait_capacity_for_love: Signature
+  trait_competitiveness: Moderate
+  trait_creativity: Signature
+  trait_curiosity: Moderate
+  trait_discipline: Moderate
+  trait_empathy: Strong
+  trait_fairness: Absent
+  trait_forgiveness: Signature
+  trait_generosity: Signature
+  trait_gratitude: Signature
+  trait_honesty: Moderate
+  trait_hope_optimism: Slight
+  trait_humility: Strong
+  trait_kindness: Signature
+  trait_leadership: Signature
+  trait_love_of_learning: Slight
+  trait_loyalty: Slight
+  trait_open_mindedness: Absent
+  trait_perseverance: Strong
+  trait_perspective: Moderate
+  trait_playfulness: Slight
+  trait_prudence: Absent
+  trait_resilience: Slight
+  trait_self_regulation: Moderate
+  trait_social_intelligence: Absent
+  trait_spirituality: Slight
+  trait_teamwork: Moderate
+  trait_zest: Signature
+  urbanicity: Rural
+  val_achievement: Minor
+  val_career_success: Important
+  val_community: Moderate
+  val_family: Important
+  val_helping_others: Minor
+  val_independence: Minor
+  val_power_influence: Irrelevant
+  val_social_status: Minor
+  values_priority: Autonomy
+  years_experience: 20+

@@ -1,0 +1,190 @@
+persona_id: 0802
+version: '1.0'
+source: synthetic
+display_name: Alex Rivera
+dimensions:
+  age_bracket: 55-64
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Does not plan AI use
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Currently mostly AI-assisted
+  ai_task_refactoring: Plans mostly AI use
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Plans partial AI use
+  att_ai: Enthusiast
+  att_data_privacy: Neutral
+  att_higher_education: Skeptical
+  att_new_technology: Opposed
+  att_privacy_vs_security: Opposed
+  bfi2_domain_agreeableness: High
+  bfi2_facet_respectfulness: High
+  bfi2_facet_responsibility: High
+  bfi2_facet_trust: Very low
+  big5_morality: Low
+  big5_trust: Very high
+  coding_agent_failure_tolerance: Does not use agents
+  coding_agent_usage_frequency: Not yet but interested
+  coding_ai_complexity_comfort: Comfortable with bounded complex tasks
+  coding_ai_learning_source: Online courses / videos
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Never used
+  coding_tool_ai_capability_importance: Low
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Moderate concern
+  cog_abstraction: Concrete
+  cog_ambiguity_tolerance: Moderate
+  cog_assertiveness: Low
+  cog_attention_span: Very short
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_confidence_calibration: Well-calibrated
+  cog_conflict_approach: Avoidant
+  cog_curiosity: Low
+  cog_decision_speed: Agonizes
+  cog_detail_orientation: High
+  cog_directness: Direct
+  cog_emoji_use: Moderate
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: Very high
+  cog_feedback_receptiveness: Low
+  cog_formality: Formal
+  cog_humor: Wholesome
+  cog_learning_pace: Average
+  cog_open_mindedness: High
+  cog_optimism: Low
+  cog_patience: Low
+  cog_perfectionism: High
+  cog_politeness: Neutral
+  cog_precision_of_language: Very precise
+  cog_question_asking: Sometimes
+  cog_risk_framing: Threat-focused
+  cog_skepticism: Moderate
+  cog_storytelling: Very high
+  cog_use_of_jargon: Light
+  cog_verbosity: Balanced
+  cult_argentina: Lived there
+  cult_australia: Native
+  cult_bangladesh: Unfamiliar
+  cult_brazil: Visited
+  cult_canada: Studied
+  cult_china: Unfamiliar
+  cult_egypt: Lived there
+  cult_ethiopia: Studied
+  cult_france: Lived there
+  cult_germany: Studied
+  cult_greece: Unfamiliar
+  cult_india: Lived there
+  cult_indonesia: Visited
+  cult_iran: Native
+  cult_israel: Native
+  cult_italy: Visited
+  cult_japan: Unfamiliar
+  cult_kenya: Visited
+  cult_malaysia: Unfamiliar
+  cult_mexico: Lived there
+  cult_netherlands: Native
+  cult_new_zealand: Unfamiliar
+  cult_nigeria: Lived there
+  cult_pakistan: Visited
+  cult_philippines: Lived there
+  cult_poland: Unfamiliar
+  cult_portugal: Visited
+  cult_russia: Unfamiliar
+  cult_saudi_arabia: Studied
+  cult_singapore: Unfamiliar
+  cult_south_africa: Studied
+  cult_south_korea: Native
+  cult_spain: Native
+  cult_sweden: Studied
+  cult_thailand: Studied
+  cult_turkey: Unfamiliar
+  cult_uae: Visited
+  cult_united_kingdom: Studied
+  cult_united_states: Lived there
+  cult_vietnam: Unfamiliar
+  cultural_background: Indigenous
+  demo_employment_status: Full-time
+  demo_ethnicity_broad: White / European
+  demo_generation: Gen X
+  demo_home_language: Mixed languages
+  demo_marital_status: Widowed
+  demo_relationship_length: Under 1 year
+  demo_religion_affiliation: None
+  device_context: Mobile, on-the-go
+  domain: Media & Journalism
+  dominant_trait: Balanced
+  english_proficiency: Basic (A1-A2)
+  expertise_gap: Novice asking expert
+  fam_deep_learning: Expert
+  fam_ethics: Aware
+  fam_machine_learning: Familiar
+  fam_philosophy: Familiar
+  future_developer_skill_belief: Security and privacy judgment
+  gender_identity: Non-binary
+  highest_education: Postdoc
+  human_help_boundary_for_ai_coding: When context is hard to explain
+  ind_technology: None
+  intent: Learn / explain
+  lang_english: Fluent
+  life_stage: Empty nester
+  lifex_cultural_exposure: Lived across cultures
+  lifex_education_journey: Dropped out
+  lifex_faith_journey: Lapsed / left faith
+  lifex_formative_decade: 1990s
+  lifex_languages_lifetime: Two
+  lifex_relationship_history: Limited
+  peeve_unexplained_jargon: Neutral
+  pref_detail_brief_vs_full: Every detail
+  pref_early_vs_late: Late adopter
+  pref_quality_vs_quantity: Quantity-leaning
+  pref_speed_vs_accuracy: Speed-leaning
+  primary_language: Mandarin
+  prior_context: Returning user
+  query_complexity: Ambiguous / underspecified
+  region: Sub-Saharan Africa
+  register: Technical jargon
+  religiosity: Devout
+  risk_tolerance: Risk-seeking
+  safety_sensitivity: Dual-use
+  seniority: C-suite
+  socioeconomic_band: Middle
+  tech_savviness: Avoidant
+  tone_expected: Concise
+  tool_chatgpt: Power user
+  topic_mindfulness: Neutral
+  topic_philosophy: Neutral
+  topic_religion: Indifferent
+  topic_self_improvement: Interested
+  topic_technology: Passionate
+  trait_adaptability: Slight
+  trait_ambition: Slight
+  trait_capacity_for_love: Moderate
+  trait_creativity: Moderate
+  trait_curiosity: Signature
+  trait_discipline: Slight
+  trait_empathy: Moderate
+  trait_fairness: Signature
+  trait_honesty: Signature
+  trait_hope_optimism: Absent
+  trait_humility: Slight
+  trait_kindness: Signature
+  trait_love_of_learning: Strong
+  trait_open_mindedness: Strong
+  trait_perseverance: Strong
+  trait_perspective: Absent
+  trait_prudence: Slight
+  trait_self_regulation: Moderate
+  trait_social_intelligence: Slight
+  trait_spirituality: Slight
+  trait_teamwork: Moderate
+  trait_zest: Absent
+  trust_level: Trusting
+  val_integrity_honesty: Core value
+  val_knowledge_truth: Minor
+  values_priority: Novelty
+  years_experience: 3-5

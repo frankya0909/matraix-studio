@@ -1,0 +1,73 @@
+persona_id: 0294
+version: '1.0'
+source: synthetic
+display_name: Aiko Nakamura
+dimensions:
+  age_bracket: 5-12
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Plans partial AI use
+  ai_task_testing: Plans mostly AI use
+  att_ai: Neutral
+  att_new_technology: Skeptical
+  att_open_source: Positive
+  code_comment_style: Docstring/documentation blocks only
+  code_dependencies_approach: Prefer custom implementations
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Neutral / indifferent
+  cog_big_picture_vs_detail: Big-picture
+  cog_reading_vs_watching: No preference
+  company_size: Solo / freelance
+  debugging_strategy: Search / ask externally
+  demo_employment_status: Unemployed
+  demo_generation: Silent
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Full-stack developer
+  domain: Business & Management
+  dominant_trait: Balanced
+  fam_cloud_infrastructure: Proficient
+  fam_databases: Familiar
+  fam_devops: Expert
+  fam_operating_systems: Expert
+  gender_identity: Self-described
+  highest_education: Vocational / cert
+  ind_technology: Experienced
+  life_stage: Student
+  lifex_career_path_shape: Pivoted once
+  lifex_education_journey: Largely self-taught
+  lstyle_device_ecosystem: Windows
+  lstyle_primary_messenger: WhatsApp
+  need_for_closure: High
+  open_source_activity_level: Maintainer / core contributor
+  peeve_being_interrupted: Annoys
+  pref_team_vs_solo: Team-leaning
+  region: MENA
+  risk_tolerance: Risk-tolerant
+  role_function: Legal
+  skill_code_review: Intermediate
+  skill_coding: Intermediate
+  skill_debugging: Beginner
+  skill_problem_solving: Beginner
+  skill_research: Advanced
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Never used
+  tech_savviness: Comfortable
+  tool_chatgpt: Tried it
+  tool_github_copilot: Power user
+  tool_zoom: Tried it
+  topic_productivity: Interested
+  topic_self_improvement: Indifferent
+  trait_adaptability: Strong
+  trait_curiosity: Absent
+  trait_love_of_learning: Strong
+  values_priority: Autonomy
+  years_experience: 20+

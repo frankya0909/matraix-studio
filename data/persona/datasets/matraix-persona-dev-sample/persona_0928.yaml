@@ -1,0 +1,72 @@
+persona_id: 0928
+version: '1.0'
+source: synthetic
+display_name: Ruby Taylor
+dimensions:
+  age_bracket: 85+
+  att_ai: Skeptical
+  att_new_technology: Enthusiast
+  code_dependencies_approach: Lean on libraries (minimal custom code)
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Actively avoids
+  company_size: Public sector
+  demo_employment_status: Student
+  demo_generation: Gen Z
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Student developer
+  dev_role_archetype: Embedded / systems developer
+  domain: Healthcare & Medicine
+  domain_characteristics: Hobbyist
+  dominant_trait: High neuroticism
+  fam_cloud_infrastructure: Familiar
+  fam_compilers: Proficient
+  fam_databases: Expert
+  fam_devops: Expert
+  fam_game_development: Aware
+  fam_operating_systems: Aware
+  gender_identity: Non-binary
+  highest_education: Vocational / cert
+  life_stage: Mid-life
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Largely self-taught
+  pref_speed_vs_accuracy: Accuracy first
+  prog_assembly: None
+  prog_clojure: None
+  prog_cobol: None
+  prog_dart: None
+  prog_elixir: Familiar
+  prog_erlang: None
+  prog_f: None
+  prog_fortran: None
+  prog_graphql: None
+  prog_haskell: None
+  prog_julia: None
+  prog_kotlin: Expert
+  prog_lua: None
+  prog_matlab: None
+  prog_objective_c: None
+  prog_ocaml: None
+  prog_perl: None
+  prog_php: Expert
+  prog_r: None
+  prog_ruby: None
+  prog_scala: None
+  prog_solidity: None
+  prog_swift: None
+  region: Latin America
+  risk_tolerance: Balanced
+  role_function: Clinical
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Rare use
+  tool_azure: Occasional
+  tool_chatgpt: Power user
+  tool_docker: Never used
+  tool_jupyter: Never used
+  tool_unity: Occasional
+  trait_adaptability: Moderate
+  trait_love_of_learning: Strong
+  values_priority: Novelty
+  years_experience: 3-5

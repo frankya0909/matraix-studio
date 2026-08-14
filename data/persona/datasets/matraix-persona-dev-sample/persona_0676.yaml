@@ -1,0 +1,116 @@
+persona_id: '0676'
+version: '1.0'
+source: synthetic
+display_name: Quinn Santos
+dimensions:
+  age_bracket: 65-74
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Does not plan AI use
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Plans partial AI use
+  att_ai: Skeptical
+  att_open_source: Neutral
+  code_observability_habit: Minimal observability
+  codebase_onboarding_style: Experiments by changing code
+  coding_agent_adoption_barrier: Learning / setup effort
+  coding_agent_control_expectation: Read-only assistance preferred
+  coding_agent_failure_tolerance: Low tolerance with easy rollback
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_job_threat_perception: Moderate threat concern
+  coding_ai_learning_source: Online courses / videos
+  coding_ai_usage_frequency: Never used
+  coding_tool_ai_capability_importance: Low
+  coding_tool_alternative_sensitivity: Major concern
+  coding_tool_api_completeness_importance: Not a factor
+  coding_tool_ethics_blocker: Hard blocker
+  coding_tool_obsolescence_blocker: Minor concern
+  coding_tool_open_source_importance: Critical
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Minor concern
+  cog_curiosity: High
+  cog_skepticism: Moderate
+  decision_style: Deliberative
+  demo_employment_status: Part-time
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Learning to code
+  dev_role_archetype: Product / UX technical role
+  dev_toolchain_complexity: Moderate multi-tool workflow
+  domain: Arts & Humanities
+  dominant_trait: High conscientiousness
+  emotional_state: Curious
+  fam_cloud_infrastructure: Proficient
+  fam_databases: Expert
+  fam_devops: Familiar
+  fam_natural_language_processing: Proficient
+  fam_operating_systems: Familiar
+  future_developer_skill_belief: Domain expertise
+  gender_identity: Non-binary
+  health_caregiver_status: Child caregiver
+  highest_education: Postdoc
+  human_help_boundary_for_ai_coding: When comparing approaches
+  ind_technology: Some exposure
+  lang_english: Conversational
+  learning_style: Reading / writing
+  life_stage: Career change
+  lstyle_commute_mode: Public transit
+  need_for_closure: Very low
+  pref_early_vs_late: Laggard
+  pref_novelty_vs_familiarity: Always familiar
+  pref_team_vs_solo: Mixed
+  prog_bash: Expert
+  prog_javascript: Proficient
+  prog_php: Expert
+  prog_sql: Expert
+  prog_typescript: Proficient
+  region: South Asia
+  risk_tolerance: Risk-tolerant
+  role_function: Clinical
+  schwartz_value_security: High
+  sdt_need_autonomy: High
+  seniority: Student / intern
+  skill_code_review: Master
+  skill_coding: Intermediate
+  skill_debugging: Master
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Votes / bookmarks
+  stackoverflow_usage_pattern: Never used
+  tech_savviness: Comfortable
+  tool_aws: Never used
+  tool_azure: Never used
+  tool_chatgpt: Occasional
+  tool_docker: Tried it
+  tool_git: Never used
+  tool_github: Tried it
+  tool_github_copilot: Tried it
+  tool_gitlab: Regular
+  tool_jira: Regular
+  tool_kubernetes: Tried it
+  tool_notion: Occasional
+  tool_sql: Tried it
+  tool_trello: Never used
+  tool_vs_code: Power user
+  tool_wordpress: Tried it
+  topic_parenting: Interested
+  topic_self_improvement: Passionate
+  topic_technology: Interested
+  trait_love_of_learning: Slight
+  trait_prudence: Signature
+  val_community: Moderate
+  val_family: Minor
+  val_independence: Important
+  val_knowledge_truth: Irrelevant
+  val_personal_freedom: Minor
+  val_personal_growth: Core value
+  val_privacy: Important
+  val_recognition: Minor
+  val_security_stability: Moderate
+  values_priority: Community
+  years_experience: 6-10

@@ -1,0 +1,74 @@
+persona_id: 0719
+version: '1.0'
+source: synthetic
+display_name: Omar Khalil
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Does not plan AI use
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Currently mostly AI-assisted
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Does not plan AI use
+  ai_task_search_answers: Plans mostly AI use
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Neutral
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_agent_failure_tolerance: Does not use agents
+  coding_agent_usage_frequency: Daily
+  coding_agent_workflow_impact: Small targeted improvement
+  coding_ai_learning_source: Self-experimentation
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Tried but not active
+  cog_detail_orientation: High
+  cog_reading_vs_watching: Prefers video
+  debugging_strategy: Interactive debugger
+  decision_style: Consensus-driven
+  demo_employment_status: Retired
+  demo_generation: Silent
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Full-stack developer
+  dev_toolchain_complexity: Focused small stack
+  domain: Manufacturing
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: Balanced
+  fam_compilers: Aware
+  fam_databases: Aware
+  fam_machine_learning: Familiar
+  fam_operating_systems: Aware
+  gender_identity: Man
+  highest_education: Doctorate
+  human_help_boundary_for_ai_coding: When trust is low
+  ind_technology: Some exposure
+  life_stage: Mid-life
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Traditional track
+  lifex_formative_decade: 2010s
+  lstyle_commute_mode: Car
+  lstyle_device_ecosystem: Mixed
+  need_for_closure: Low
+  pref_early_vs_late: Early adopter
+  pref_text_vs_call: Prefers text
+  region: Southeast Asia
+  risk_tolerance: Risk-averse
+  role_function: Marketing
+  skill_coding: Intermediate
+  skill_mentoring: Beginner
+  skill_problem_solving: Beginner
+  socioeconomic_band: Middle
+  stackoverflow_usage_pattern: Multiple times daily
+  tool_chatgpt: Occasional
+  tool_vim: Tried it
+  tool_zoom: Power user
+  topic_technology: Neutral
+  trait_adaptability: Signature
+  trait_love_of_learning: Slight
+  trait_prudence: Slight
+  values_priority: Achievement
+  years_experience: 20+

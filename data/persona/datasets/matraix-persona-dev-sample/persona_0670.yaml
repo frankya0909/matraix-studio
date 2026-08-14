@@ -1,0 +1,134 @@
+persona_id: '0670'
+version: '1.0'
+source: synthetic
+display_name: Nisha Iyer
+dimensions:
+  age_bracket: 18-24
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Plans partial AI use
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_search_answers: Currently partially AI-assisted
+  ai_task_testing: Plans mostly AI use
+  att_ai: Positive
+  att_rapid_change: Enthusiast
+  code_comment_style: Docstring/documentation blocks only
+  codebase_onboarding_style: Experiments by changing code
+  coding_agent_adoption_barrier: Company policy
+  coding_agent_control_expectation: Agent may run broad tasks autonomously
+  coding_agent_security_expectation: Requires strict security review
+  coding_agent_usage_frequency: Daily
+  coding_agent_workflow_impact: Negative / slowdown
+  coding_ai_complexity_comfort: Comfortable delegating complex tasks
+  coding_ai_job_threat_perception: Serious threat concern
+  coding_ai_learning_source: Online courses / videos
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Never used
+  coding_tool_ai_capability_importance: High
+  coding_tool_alternative_sensitivity: Major concern
+  coding_tool_api_completeness_importance: Critical
+  coding_tool_ethics_blocker: Minor concern
+  coding_tool_obsolescence_blocker: Moderate concern
+  coding_tool_open_source_importance: High
+  coding_tool_reliability_latency_importance: Low
+  coding_tool_security_privacy_blocker: Hard blocker
+  cog_big_picture_vs_detail: Big-picture only
+  cog_learning_pace: Average
+  cog_skepticism: Very high
+  company_size: Solo / freelance
+  decision_style: Consensus-driven
+  demo_employment_status: Full-time
+  demo_generation: Gen X
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Product / UX technical role
+  dev_toolchain_complexity: Moderate multi-tool workflow
+  domain: Healthcare & Medicine
+  dominant_trait: High agreeableness
+  dospert_ethical_risk_tolerance: Very high
+  fam_cloud_infrastructure: Familiar
+  fam_databases: Familiar
+  fam_devops: Aware
+  fam_natural_language_processing: Aware
+  fam_operating_systems: Familiar
+  future_developer_skill_belief: Product and user judgment
+  gender_identity: Man
+  highest_education: Primary
+  human_help_boundary_for_ai_coding: When comparing approaches
+  ind_technology: Some exposure
+  learning_style: Kinesthetic
+  life_stage: Early career
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Vocational / trade
+  lstyle_work_schedule: On-call
+  mft_authority_subversion: High
+  mft_care_harm: High
+  mft_fairness_cheating: High
+  mft_liberty_oppression: Very low
+  mft_loyalty_betrayal: Very high
+  mft_sanctity_degradation: Very low
+  need_for_cognition: Average
+  pref_early_vs_late: Laggard
+  pref_novelty_vs_familiarity: Always familiar
+  pref_quality_vs_quantity: Balanced
+  pref_speed_vs_accuracy: Accuracy first
+  pref_team_vs_solo: Team-leaning
+  region: MENA
+  risk_tolerance: Balanced
+  role_function: Design
+  schwartz_value_achievement: Low
+  schwartz_value_benevolence: Very low
+  schwartz_value_conformity: Very low
+  schwartz_value_hedonism: Very low
+  schwartz_value_power: High
+  schwartz_value_security: Very high
+  schwartz_value_self_direction: Low
+  schwartz_value_stimulation: High
+  schwartz_value_tradition: Very high
+  schwartz_value_universalism: Average
+  sdt_need_autonomy: Very high
+  sdt_need_competence: Very high
+  sdt_need_relatedness: Very high
+  seniority: Entry
+  skill_code_review: Beginner
+  skill_coding: Master
+  skill_debugging: Master
+  skill_leadership: Beginner
+  skill_mentoring: Intermediate
+  skill_people_management: Beginner
+  skill_problem_solving: Advanced
+  skill_system_design: Intermediate
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Never used
+  tech_savviness: Cautious adopter
+  tool_asana: Tried it
+  tool_aws: Tried it
+  tool_chatgpt: Power user
+  tool_claude: Regular
+  tool_docker: Regular
+  tool_git: Never used
+  tool_github: Never used
+  tool_gitlab: Tried it
+  tool_vim: Power user
+  tool_vs_code: Power user
+  trait_adaptability: Strong
+  trait_curiosity: Signature
+  trait_hope_optimism: Slight
+  trait_leadership: Absent
+  trait_love_of_learning: Absent
+  val_community: Important
+  val_independence: Core value
+  val_personal_freedom: Important
+  val_personal_growth: Minor
+  val_recognition: Minor
+  val_security_stability: Minor
+  values_priority: Tradition
+  years_experience: 20+

@@ -1,0 +1,92 @@
+persona_id: '0404'
+version: '1.0'
+source: synthetic
+display_name: Wei Zhang
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_data_generation_analytics: Plans mostly AI use
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Plans mostly AI use
+  att_ai: Positive
+  code_dependencies_approach: Dependency minimalist
+  code_error_handling: Minimal error handling
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_agent_adoption_barrier: No barrier
+  coding_agent_autonomy_preference: Plan-then-act with checkpoints
+  coding_agent_control_expectation: Read-only assistance preferred
+  coding_agent_security_expectation: Not a priority
+  coding_agent_usage_frequency: Monthly or infrequent
+  coding_agent_workflow_impact: Moderate productivity increase
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_job_threat_perception: No perceived threat
+  coding_ai_learning_source: Peers / mentors
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Daily
+  coding_tool_ai_capability_importance: Critical
+  coding_tool_alternative_sensitivity: Minor concern
+  coding_tool_api_completeness_importance: Moderate
+  coding_tool_ethics_blocker: Minor concern
+  coding_tool_obsolescence_blocker: Major concern
+  coding_tool_open_source_importance: Not a factor
+  coding_tool_reliability_latency_importance: High
+  coding_tool_security_privacy_blocker: Minor concern
+  cog_curiosity: High
+  cog_skepticism: Moderate
+  debugging_strategy: Add logging / instrumentation
+  demo_employment_status: Part-time
+  demo_generation: Gen X
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Professional developer
+  dev_role_archetype: Data / ML developer
+  dev_toolchain_complexity: Focused small stack
+  domain: Natural Sciences
+  domain_characteristics: Practitioner
+  dominant_trait: High agreeableness
+  emotional_state: Curious
+  fam_databases: Familiar
+  fam_machine_learning: Aware
+  fam_product_management: Familiar
+  fam_supply_chain: Proficient
+  gender_identity: Woman
+  highest_education: Postdoc
+  human_help_boundary_for_ai_coding: When comparing approaches
+  ind_travel_tourism: Veteran
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Largely self-taught
+  lstyle_commute_mode: Walk
+  lstyle_device_ecosystem: Mixed
+  need_for_closure: Very high
+  pref_early_vs_late: Late adopter
+  pref_speed_vs_accuracy: Balanced
+  prog_sql: Expert
+  prog_typescript: Proficient
+  region: MENA
+  risk_tolerance: Risk-tolerant
+  role_function: Legal
+  seniority: Student / intern
+  socioeconomic_band: Middle
+  stackoverflow_participation_style: Votes / bookmarks
+  tech_savviness: Comfortable
+  tool_chatgpt: Power user
+  tool_jira: Tried it
+  trait_adaptability: Strong
+  trait_love_of_learning: Moderate
+  trust_level: Trusting
+  val_independence: Core value
+  val_knowledge_truth: Minor
+  val_personal_growth: Minor
+  val_privacy: Minor
+  val_security_stability: Moderate
+  values_priority: Autonomy
+  years_experience: 0-2

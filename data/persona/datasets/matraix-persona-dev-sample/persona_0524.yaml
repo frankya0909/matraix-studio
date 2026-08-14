@@ -1,0 +1,120 @@
+persona_id: '0524'
+version: '1.0'
+source: synthetic
+display_name: Amina Diallo
+dimensions:
+  age_bracket: 55-64
+  ai_task_code_generation: Not applicable
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Not applicable
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Not applicable
+  att_ai: Neutral
+  att_authority: Enthusiast
+  att_data_privacy: Neutral
+  att_higher_education: Skeptical
+  att_new_technology: Skeptical
+  att_privacy_vs_security: Skeptical
+  att_surveillance: Neutral
+  bfi2_facet_trust: Very high
+  big5_trust: Very low
+  coding_agent_autonomy_preference: Plan-then-act with checkpoints
+  coding_agent_control_expectation: Read-only assistance preferred
+  coding_agent_explanation_preference: Detailed step-by-step reasoning
+  coding_agent_failure_tolerance: Low tolerance with easy rollback
+  coding_agent_memory_preference: Prefers stateless interactions
+  coding_agent_security_expectation: Relies on human review
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_learning_source: Peers / mentors
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Never used
+  coding_tool_ai_capability_importance: Critical
+  coding_tool_ethics_blocker: Moderate concern
+  coding_tool_reliability_latency_importance: Low
+  coding_tool_security_privacy_blocker: Hard blocker
+  cog_abstraction: Balanced
+  cog_assertiveness: Very high
+  cog_big_picture_vs_detail: Big-picture only
+  cog_confidence_calibration: Confident
+  cog_curiosity: High
+  cog_decision_speed: Quick
+  cog_detail_orientation: Very high
+  cog_directness: Direct
+  cog_emoji_use: Rare
+  cog_emotional_expressiveness: Moderate
+  cog_empathy_expression: Very high
+  cog_formality: Slangy
+  cog_humor: Dry
+  cog_learning_pace: Deliberate
+  cog_open_mindedness: Very high
+  cog_optimism: Very high
+  cog_politeness: Very polite
+  cog_precision_of_language: Vague
+  cog_risk_framing: Threat-focused
+  cog_skepticism: Low
+  cog_storytelling: Low
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Rambling
+  cult_united_states: Native
+  cultural_background: African
+  demo_employment_status: Part-time
+  demo_ethnicity_broad: Middle Eastern
+  demo_generation: Gen X
+  demo_home_language: Same as primary
+  demo_marital_status: Engaged
+  demo_religion_affiliation: Christian
+  developer_help_seeking_preference: Search docs first
+  domain: Finance & Economics
+  dominant_trait: High openness
+  english_proficiency: Basic (A1-A2)
+  expertise_gap: Peer-level
+  fam_deep_learning: Familiar
+  fam_ethics: Proficient
+  fam_machine_learning: Expert
+  fam_natural_language_processing: Proficient
+  fam_theology: Expert
+  future_developer_skill_belief: Debugging and diagnosis
+  gender_identity: Self-described
+  highest_education: No formal
+  human_help_boundary_for_ai_coding: Rarely needs human help
+  ind_technology: Some exposure
+  interpersonal_agency_dominance: High
+  interpersonal_communion_warmth: Very low
+  lang_english: Native
+  life_stage: Mid-life
+  lifex_education_journey: Largely self-taught
+  lifex_faith_journey: Always secular
+  lifex_formative_decade: 2010s
+  lifex_languages_lifetime: Polyglot
+  lifex_relationship_history: Long-term partnership
+  lstyle_work_schedule: Unemployed
+  need_for_cognition: Average
+  primary_language: German
+  prior_context: Cold start
+  region: Eastern Europe
+  register: Technical jargon
+  religiosity: Devout
+  risk_tolerance: Risk-seeking
+  safety_sensitivity: Benign
+  seniority: Mid
+  socioeconomic_band: Upper-middle
+  tech_savviness: Avoidant
+  tone_expected: Blunt
+  tool_chatgpt: Power user
+  tool_claude: Regular
+  topic_religion: Passionate
+  topic_technology: Neutral
+  trust_level: Verifying
+  val_integrity_honesty: Irrelevant
+  val_spirituality_faith: Moderate
+  values_priority: Security
+  years_experience: 20+

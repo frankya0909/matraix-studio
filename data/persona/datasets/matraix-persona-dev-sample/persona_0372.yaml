@@ -1,0 +1,55 @@
+persona_id: '0372'
+version: '1.0'
+source: synthetic
+display_name: Rizal Putra
+dimensions:
+  academic_field: Humanities
+  age_bracket: 25-34
+  att_ai: Opposed
+  codebase_onboarding_style: Asks teammates / AI for map
+  coding_agent_adoption_barrier: Accuracy / reliability concerns
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Tried but not active
+  company_size: Mid (500-5k)
+  debugging_strategy: Search / ask externally
+  demo_employment_status: Unemployed
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Learning to code
+  dev_role_archetype: Full-stack developer
+  domain: Public Sector
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High openness
+  fam_compilers: Familiar
+  fam_databases: Proficient
+  fam_devops: Expert
+  fam_operating_systems: Proficient
+  gender_identity: Woman
+  highest_education: Primary
+  ind_technology: Some exposure
+  lang_english: Basic
+  life_stage: Student
+  lifex_education_journey: Largely self-taught
+  lstyle_commute_mode: Walk
+  lstyle_device_ecosystem: Mixed
+  lstyle_primary_messenger: WhatsApp
+  pref_early_vs_late: Bleeding edge
+  pref_team_vs_solo: Strongly solo
+  prog_sql: Expert
+  region: East Asia
+  risk_tolerance: Risk-tolerant
+  role_function: Sales / GTM
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Rare use
+  tool_chatgpt: Occasional
+  tool_jetbrains_ides: Occasional
+  tool_jira: Never used
+  tool_notion: Never used
+  tool_python: Tried it
+  tool_slack: Tried it
+  tool_zoom: Occasional
+  trait_love_of_learning: Moderate
+  values_priority: Community
+  years_experience: 3-5

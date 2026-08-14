@@ -1,0 +1,74 @@
+persona_id: '0730'
+version: '1.0'
+source: synthetic
+display_name: Jun Park
+dimensions:
+  acad_visual_art: Interested
+  age_bracket: 85+
+  att_new_technology: Opposed
+  att_online_reviews: Opposed
+  bfi2_domain_agreeableness: Low
+  bfi2_domain_conscientiousness: Average
+  bfi2_domain_extraversion: Average
+  bfi2_domain_negative_emotionality: Very low
+  bfi2_domain_open_mindedness: Average
+  bfi2_facet_aesthetic_sensitivity: Very high
+  bfi2_facet_anxiety: Very high
+  bfi2_facet_assertiveness: Average
+  bfi2_facet_creative_imagination: Very high
+  bfi2_facet_depression: High
+  bfi2_facet_emotional_volatility: Low
+  bfi2_facet_energy_level: High
+  bfi2_facet_intellectual_curiosity: High
+  bfi2_facet_organization: Average
+  bfi2_facet_productiveness: High
+  bfi2_facet_respectfulness: Low
+  bfi2_facet_responsibility: Very high
+  bfi2_facet_sociability: Very low
+  bfi2_facet_trust: High
+  big5_achievement_striving: Very high
+  big5_activity_level: High
+  big5_adventurousness: Very high
+  big5_anger: Average
+  big5_anxiety: Average
+  big5_artistic_interest: Very high
+  big5_assertiveness: Very low
+  big5_cautiousness: Average
+  big5_cheerfulness: Low
+  big5_depression: High
+  big5_dutifulness: Low
+  big5_emotionality: Very low
+  big5_excitement_seeking: Very low
+  big5_friendliness: Average
+  big5_gregariousness: Very high
+  big5_imagination: Low
+  big5_immoderation: Average
+  big5_intellect: High
+  big5_orderliness: Average
+  big5_self_consciousness: Low
+  big5_self_discipline: Average
+  big5_self_efficacy: High
+  big5_trust: Average
+  big5_vulnerability: Low
+  demo_children_count: Expecting
+  demo_parental_status: Parent of adults
+  domain: Social Sciences
+  dominant_trait: High conscientiousness
+  emotional_state: Calm
+  filmg_action: Love
+  filmg_biopic: Neutral
+  filmg_comedy_drama: Love
+  filmg_superhero: Neutral
+  gender_identity: Woman
+  hob_cosplay: Curious
+  life_stage: Student
+  lifex_parenting_journey: Empty nester
+  lstyle_frugality: Spender
+  query_complexity: Ambiguous / underspecified
+  region: South Asia
+  risk_tolerance: Risk-seeking
+  socioeconomic_band: Lower-middle
+  trait_leadership: Strong
+  trait_perspective: Slight
+  trait_social_intelligence: Slight
+  values_priority: Autonomy

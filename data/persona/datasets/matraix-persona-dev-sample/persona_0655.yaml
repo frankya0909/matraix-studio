@@ -1,0 +1,47 @@
+persona_id: '0655'
+version: '1.0'
+source: synthetic
+display_name: Rizal Putra
+dimensions:
+  age_bracket: 55-64
+  att_ai: Opposed
+  att_new_technology: Neutral
+  coding_ai_learning_source: Not learning AI tooling
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Very favorable
+  cog_reading_vs_watching: No preference
+  company_size: Mid (500-5k)
+  debugging_strategy: Trial-and-error
+  demo_employment_status: Homemaker
+  demo_generation: Silent
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Product / UX technical role
+  dev_toolchain_complexity: Highly fragmented toolchain
+  domain: Public Sector
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: High extraversion
+  gender_identity: Non-binary
+  highest_education: Master's
+  human_help_boundary_for_ai_coding: When context is hard to explain
+  ind_healthcare: Experienced
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Vocational / trade
+  peeve_being_interrupted: Major peeve
+  region: South Asia
+  risk_tolerance: Cautious
+  role_function: Clinical
+  skill_coding: Beginner
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Votes / bookmarks
+  stackoverflow_usage_pattern: Never used
+  tool_chatgpt: Never used
+  tool_microsoft_teams: Never used
+  tool_sql: Power user
+  topic_productivity: Neutral
+  trait_adaptability: Moderate
+  trait_love_of_learning: Signature
+  values_priority: Achievement
+  years_experience: 20+

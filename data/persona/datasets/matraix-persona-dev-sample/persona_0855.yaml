@@ -1,0 +1,82 @@
+persona_id: 0855
+version: '1.0'
+source: synthetic
+display_name: Emma Dubois
+dimensions:
+  age_bracket: 25-34
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Plans partial AI use
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_testing: Currently partially AI-assisted
+  att_ai: Positive
+  att_new_technology: Enthusiast
+  att_online_reviews: Enthusiast
+  att_open_source: Neutral
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Weekly
+  cog_reading_vs_watching: Prefers video
+  company_size: Mid (500-5k)
+  debugging_strategy: Add logging / instrumentation
+  demo_employment_status: Part-time
+  demo_generation: Gen X
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Full-stack developer
+  device_context: Mobile, on-the-go
+  domain: Healthcare & Medicine
+  domain_characteristics: Hobbyist
+  dominant_trait: Balanced
+  fam_cloud_infrastructure: Proficient
+  fam_databases: Proficient
+  fam_devops: Aware
+  fam_machine_learning: Familiar
+  fam_operating_systems: Aware
+  gender_identity: Man
+  highest_education: Some college
+  institution_tier: Online / bootcamp
+  learning_style: Kinesthetic
+  life_stage: Career change
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Vocational / trade
+  lstyle_commute_mode: Rideshare
+  lstyle_device_ecosystem: Windows
+  lstyle_work_schedule: Flexible hours
+  open_source_activity_level: Private-only developer
+  pref_detail_brief_vs_full: Every detail
+  pref_early_vs_late: Bleeding edge
+  pref_team_vs_solo: Strongly team
+  region: North America
+  risk_tolerance: Cautious
+  role_function: HR
+  socioeconomic_band: Low income
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tool_aws: Power user
+  tool_chatgpt: Regular
+  tool_docker: Never used
+  tool_github_copilot: Power user
+  tool_google_cloud: Regular
+  tool_slack: Tried it
+  tool_sql: Power user
+  tool_vim: Power user
+  tool_vs_code: Power user
+  tool_wordpress: Occasional
+  tool_zoom: Never used
+  topic_productivity: Interested
+  topic_self_improvement: Passionate
+  trait_adaptability: Slight
+  trait_love_of_learning: Absent
+  trait_open_mindedness: Signature
+  val_achievement: Core value
+  val_community: Core value
+  val_independence: Core value
+  val_knowledge_truth: Moderate
+  val_personal_growth: Irrelevant
+  values_priority: Security
+  years_experience: 0-2

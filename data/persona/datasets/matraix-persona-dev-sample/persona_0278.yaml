@@ -1,0 +1,82 @@
+persona_id: 0278
+version: '1.0'
+source: synthetic
+display_name: Elena Popescu
+dimensions:
+  age_bracket: Under 5
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_testing: Does not plan AI use
+  att_ai: Neutral
+  att_new_technology: Opposed
+  att_online_reviews: Opposed
+  att_open_source: Enthusiast
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Never used
+  cog_reading_vs_watching: Strongly prefers video
+  company_size: Mid (500-5k)
+  debugging_strategy: Interactive debugger
+  demo_employment_status: Part-time
+  demo_generation: Millennial
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Engineering manager / lead
+  device_context: Low-bandwidth
+  domain: Healthcare & Medicine
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Familiar
+  fam_databases: Proficient
+  fam_devops: Proficient
+  fam_machine_learning: Proficient
+  fam_operating_systems: Aware
+  gender_identity: Man
+  highest_education: Doctorate
+  institution_tier: Top-tier research
+  learning_style: Visual
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Largely self-taught
+  lstyle_commute_mode: Car
+  lstyle_device_ecosystem: Android/Google
+  lstyle_work_schedule: Unemployed
+  open_source_activity_level: Occasional contributor
+  pref_detail_brief_vs_full: Detail-leaning
+  pref_early_vs_late: Laggard
+  pref_team_vs_solo: Team-leaning
+  region: East Asia
+  risk_tolerance: Risk-seeking
+  role_function: Design
+  socioeconomic_band: High income
+  stackoverflow_usage_pattern: Weekly reference
+  tool_aws: Regular
+  tool_chatgpt: Power user
+  tool_docker: Never used
+  tool_github_copilot: Power user
+  tool_google_cloud: Occasional
+  tool_slack: Tried it
+  tool_sql: Regular
+  tool_vim: Occasional
+  tool_vs_code: Never used
+  tool_wordpress: Power user
+  tool_zoom: Never used
+  topic_productivity: Indifferent
+  topic_self_improvement: Averse
+  trait_adaptability: Moderate
+  trait_love_of_learning: Moderate
+  trait_open_mindedness: Slight
+  val_achievement: Core value
+  val_community: Important
+  val_independence: Core value
+  val_knowledge_truth: Core value
+  val_personal_growth: Irrelevant
+  values_priority: Tradition
+  years_experience: 6-10

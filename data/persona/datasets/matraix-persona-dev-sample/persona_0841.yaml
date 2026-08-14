@@ -1,0 +1,73 @@
+persona_id: 0841
+version: '1.0'
+source: synthetic
+display_name: Jun Park
+dimensions:
+  age_bracket: 75-84
+  bfi2_domain_conscientiousness: Very low
+  bfi2_facet_emotional_volatility: Very high
+  bfi2_facet_energy_level: Average
+  bfi2_facet_organization: Very low
+  bfi2_facet_productiveness: Very low
+  bfi2_facet_responsibility: Very high
+  bfi2_facet_trust: Low
+  big5_activity_level: Very high
+  big5_adventurousness: Average
+  big5_anxiety: Very low
+  big5_cautiousness: Average
+  big5_dutifulness: Low
+  big5_excitement_seeking: Low
+  big5_immoderation: Average
+  big5_orderliness: Very high
+  big5_self_discipline: Average
+  big5_self_efficacy: Low
+  big5_trust: Very low
+  cult_united_states: Lived there
+  decision_style: Directive
+  demo_disability_status: Physical
+  demo_driver_status: Cannot drive
+  demo_employment_status: Student
+  domain: Software & AI
+  dominant_trait: High agreeableness
+  gender_identity: Woman
+  health_chronic_condition: Undiagnosed concerns
+  hob_kayaking: Occasional
+  life_stage: Mid-life
+  lifex_adversity_level: Minor setbacks
+  lifex_geographic_mobility: Serial relocator
+  lifex_health_journey: Caregiving for others
+  lstyle_coffee_ritual: Café regular
+  lstyle_commute_mode: Remote
+  lstyle_exercise_freq: Daily
+  lstyle_pet_ownership: Cat
+  lstyle_shopping_style: Impulse buyer
+  lstyle_travel_freq: Rare
+  major_life_events: Started a business
+  need_for_closure: Very high
+  region: Southeast Asia
+  risk_tolerance: Risk-seeking
+  schwartz_value_conformity: Low
+  socioeconomic_band: Low income
+  sport_cycling: Follow
+  time_pressure: Moderate
+  topic_cars: Interested
+  topic_coffee: Neutral
+  topic_cycling: Indifferent
+  topic_fitness: Neutral
+  topic_gaming: Passionate
+  topic_home_improvement: Averse
+  topic_technology: Passionate
+  topic_travel: Interested
+  topic_wine: Interested
+  trait_empathy: Absent
+  trait_fairness: Slight
+  trait_gratitude: Absent
+  trait_humility: Strong
+  trait_loyalty: Signature
+  trait_perseverance: Signature
+  trait_perspective: Signature
+  urbanicity: Suburban
+  val_community: Core value
+  val_creativity_self_expression: Core value
+  val_personal_growth: Irrelevant
+  values_priority: Community

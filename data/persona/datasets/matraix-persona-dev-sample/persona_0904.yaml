@@ -1,0 +1,73 @@
+persona_id: 0904
+version: '1.0'
+source: synthetic
+display_name: Anya Volkova
+dimensions:
+  age_bracket: 85+
+  bfi2_domain_conscientiousness: Average
+  bfi2_facet_emotional_volatility: Low
+  bfi2_facet_energy_level: High
+  bfi2_facet_organization: Very low
+  bfi2_facet_productiveness: Very high
+  bfi2_facet_responsibility: Very high
+  bfi2_facet_trust: Very high
+  big5_activity_level: High
+  big5_adventurousness: High
+  big5_anxiety: High
+  big5_cautiousness: Low
+  big5_dutifulness: Very low
+  big5_excitement_seeking: Very high
+  big5_immoderation: Average
+  big5_orderliness: Average
+  big5_self_discipline: Low
+  big5_self_efficacy: Very low
+  big5_trust: Very high
+  cult_united_states: Studied
+  decision_style: Consensus-driven
+  demo_disability_status: No disability
+  demo_driver_status: Licensed, rarely drives
+  demo_employment_status: Homemaker
+  domain: Skilled Trades
+  dominant_trait: High extraversion
+  gender_identity: Self-described
+  health_chronic_condition: Multiple
+  hob_kayaking: Curious
+  life_stage: Mid-life
+  lifex_adversity_level: Ongoing hardship
+  lifex_geographic_mobility: Never left hometown
+  lifex_health_journey: Major surgery / injury
+  lstyle_coffee_ritual: Tea instead
+  lstyle_commute_mode: Remote
+  lstyle_exercise_freq: Monthly
+  lstyle_pet_ownership: Other
+  lstyle_shopping_style: Impulse buyer
+  lstyle_travel_freq: A few trips/yr
+  major_life_events: Military service
+  need_for_closure: Very high
+  region: Latin America
+  risk_tolerance: Risk-tolerant
+  schwartz_value_conformity: Very high
+  socioeconomic_band: Low income
+  sport_cycling: Follow
+  time_pressure: Emergency
+  topic_cars: Indifferent
+  topic_coffee: Indifferent
+  topic_cycling: Passionate
+  topic_fitness: Interested
+  topic_gaming: Indifferent
+  topic_home_improvement: Neutral
+  topic_technology: Passionate
+  topic_travel: Interested
+  topic_wine: Averse
+  trait_empathy: Slight
+  trait_fairness: Slight
+  trait_gratitude: Strong
+  trait_humility: Slight
+  trait_loyalty: Moderate
+  trait_perseverance: Signature
+  trait_perspective: Strong
+  urbanicity: Small town
+  val_community: Core value
+  val_creativity_self_expression: Core value
+  val_personal_growth: Irrelevant
+  values_priority: Achievement

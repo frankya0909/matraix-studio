@@ -1,0 +1,185 @@
+persona_id: 0409
+version: '1.0'
+source: synthetic
+display_name: Anika Das
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Not applicable
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Not applicable
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Not applicable
+  ai_task_refactoring: Plans partial AI use
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Not applicable
+  att_ai: Skeptical
+  att_authority: Enthusiast
+  att_data_privacy: Opposed
+  att_free_speech: Opposed
+  att_higher_education: Positive
+  att_new_technology: Enthusiast
+  att_organized_religion: Skeptical
+  att_privacy_vs_security: Positive
+  att_rapid_change: Positive
+  att_risk_taking: Enthusiast
+  att_surveillance: Positive
+  bfi2_domain_agreeableness: Low
+  bfi2_domain_conscientiousness: Very high
+  bfi2_domain_open_mindedness: Very low
+  bfi2_facet_intellectual_curiosity: Very low
+  bfi2_facet_respectfulness: Very low
+  bfi2_facet_responsibility: High
+  bfi2_facet_trust: Average
+  big5_cautiousness: Average
+  big5_dutifulness: Very high
+  big5_intellect: Very high
+  big5_morality: Very low
+  big5_self_discipline: Average
+  big5_self_efficacy: Average
+  big5_trust: Very low
+  coding_agent_explanation_preference: Concise summary only
+  coding_agent_failure_tolerance: Moderate tolerance for prototypes
+  coding_agent_security_expectation: Expects basic secret / privacy checks
+  coding_tool_ai_capability_importance: Not a factor
+  coding_tool_ethics_blocker: Minor concern
+  coding_tool_reliability_latency_importance: Not a factor
+  coding_tool_security_privacy_blocker: Moderate concern
+  cog_abstraction: Balanced
+  cog_ambiguity_tolerance: Low
+  cog_assertiveness: Moderate
+  cog_attention_span: Long
+  cog_big_picture_vs_detail: Detail
+  cog_confidence_calibration: Well-calibrated
+  cog_conflict_approach: Collaborative
+  cog_curiosity: Low
+  cog_decision_speed: Quick
+  cog_detail_orientation: Low
+  cog_directness: Indirect
+  cog_emoji_use: Rare
+  cog_emotional_expressiveness: Very high
+  cog_empathy_expression: Very high
+  cog_feedback_receptiveness: Low
+  cog_formality: Slangy
+  cog_humor: Sarcastic
+  cog_open_mindedness: High
+  cog_optimism: High
+  cog_patience: Very high
+  cog_perfectionism: Very high
+  cog_politeness: Brusque
+  cog_precision_of_language: Very precise
+  cog_question_asking: Rarely asks
+  cog_risk_framing: Threat-focused
+  cog_skepticism: Low
+  cog_storytelling: Moderate
+  cog_use_of_jargon: Light
+  cog_verbosity: Wordy
+  cog_visual_vs_verbal: Strongly visual
+  cult_united_states: Native
+  cultural_background: Collectivist (East Asian)
+  decision_style: Consensus-driven
+  demo_employment_status: Full-time
+  demo_ethnicity_broad: East Asian
+  demo_generation: Gen Z
+  demo_home_language: Heritage language
+  demo_marital_status: Single
+  demo_relationship_length: 5-15 years
+  demo_religion_affiliation: Sikh
+  domain: Healthcare & Medicine
+  dominant_trait: High neuroticism
+  dospert_ethical_risk_tolerance: Low
+  english_proficiency: Basic (A1-A2)
+  expertise_gap: Novice asking expert
+  fam_deep_learning: Expert
+  fam_ethics: Proficient
+  fam_machine_learning: Proficient
+  fam_natural_language_processing: Familiar
+  fam_philosophy: Expert
+  fam_religious_studies: Expert
+  fam_theology: Proficient
+  gender_identity: Non-binary
+  highest_education: Secondary
+  ind_technology: Experienced
+  intent: Vent / support
+  interpersonal_agency_dominance: Very high
+  interpersonal_communion_warmth: Very low
+  lang_english: Fluent
+  life_stage: Parent of young kids
+  lifex_cultural_exposure: Third-culture kid
+  lifex_education_journey: Advanced degrees
+  lifex_faith_journey: Returned to faith
+  lifex_formative_decade: 1990s
+  lifex_languages_lifetime: Polyglot
+  lifex_relationship_history: Widowed
+  lstyle_work_schedule: Unemployed
+  mft_care_harm: High
+  mft_fairness_cheating: Very low
+  mft_liberty_oppression: Very low
+  need_for_closure: Very high
+  need_for_cognition: Average
+  peeve_unexplained_jargon: Neutral
+  pref_detail_brief_vs_full: Balanced
+  pref_early_vs_late: Early adopter
+  pref_logic_vs_intuition: Pure intuition
+  pref_quality_vs_quantity: Quality first
+  pref_speed_vs_accuracy: Accuracy first
+  pref_stability_vs_change: Change-leaning
+  primary_language: German
+  prior_context: Frustrated re-ask
+  query_complexity: Ambiguous / underspecified
+  region: Southeast Asia
+  register: Regional dialect
+  religiosity: Secular
+  risk_tolerance: Cautious
+  safety_sensitivity: Benign
+  schwartz_value_conformity: High
+  schwartz_value_hedonism: Low
+  schwartz_value_self_direction: Low
+  sdt_need_autonomy: High
+  sdt_need_competence: Average
+  seniority: C-suite
+  skill_fact_checking: Master
+  socioeconomic_band: Upper-middle
+  tech_savviness: Cautious adopter
+  tone_expected: Blunt
+  tool_chatgpt: Power user
+  tool_zoom: Tried it
+  topic_mindfulness: Indifferent
+  topic_philosophy: Passionate
+  topic_productivity: Averse
+  topic_religion: Interested
+  topic_self_improvement: Neutral
+  topic_spirituality: Passionate
+  topic_technology: Interested
+  trait_adaptability: Strong
+  trait_bravery: Absent
+  trait_curiosity: Strong
+  trait_discipline: Slight
+  trait_empathy: Slight
+  trait_fairness: Moderate
+  trait_honesty: Moderate
+  trait_humility: Strong
+  trait_kindness: Moderate
+  trait_love_of_learning: Absent
+  trait_loyalty: Slight
+  trait_open_mindedness: Slight
+  trait_perseverance: Strong
+  trait_perspective: Strong
+  trait_playfulness: Strong
+  trait_prudence: Moderate
+  trait_resilience: Absent
+  trait_self_regulation: Moderate
+  trait_social_intelligence: Moderate
+  trait_spirituality: Absent
+  trait_zest: Moderate
+  trust_level: Skeptical
+  val_independence: Minor
+  val_integrity_honesty: Core value
+  val_knowledge_truth: Important
+  val_personal_growth: Moderate
+  val_spirituality_faith: Important
+  values_priority: Achievement
+  years_experience: 11-20

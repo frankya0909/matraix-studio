@@ -1,0 +1,86 @@
+persona_id: 0819
+version: '1.0'
+source: synthetic
+display_name: Nadia Rahman
+dimensions:
+  age_bracket: Under 5
+  att_consumerism: Positive
+  att_online_reviews: Skeptical
+  cog_abstraction: Concrete
+  cog_ambiguity_tolerance: Moderate
+  cog_assertiveness: Low
+  cog_attention_span: Short
+  cog_big_picture_vs_detail: Big-picture only
+  cog_confidence_calibration: Well-calibrated
+  cog_conflict_approach: Avoidant
+  cog_curiosity: Low
+  cog_decision_speed: Agonizes
+  cog_detail_orientation: High
+  cog_directness: Blunt
+  cog_emotional_expressiveness: Low
+  cog_empathy_expression: Low
+  cog_feedback_receptiveness: Moderate
+  cog_formality: Neutral
+  cog_humor: Playful
+  cog_multitasking: Some
+  cog_open_mindedness: Very high
+  cog_optimism: Low
+  cog_patience: Low
+  cog_perfectionism: High
+  cog_politeness: Very polite
+  cog_question_asking: Sometimes
+  cog_reading_vs_watching: Strongly prefers reading
+  cog_risk_framing: Balanced
+  cog_skepticism: Low
+  cog_storytelling: Very high
+  cog_verbosity: Rambling
+  cog_visual_vs_verbal: Mixed
+  demo_marital_status: Single
+  demo_parental_status: Parent of minors
+  device_context: Desktop, focused
+  domain: Hospitality
+  dominant_trait: High extraversion
+  economic_motivation: Indifferent
+  gender_identity: Woman
+  habit_reading_before_bed: Weekly
+  health_caregiver_status: Child caregiver
+  health_chronic_condition: Multiple
+  learning_style: Auditory
+  life_stage: Career change
+  lifex_health_journey: Caregiving for others
+  lifex_relationship_history: A few relationships
+  major_life_events: Bereavement
+  need_for_cognition: Average
+  prior_context: Returning user
+  query_complexity: Multi-step
+  region: East Asia
+  risk_tolerance: Cautious
+  schwartz_value_achievement: Very low
+  schwartz_value_benevolence: Low
+  schwartz_value_conformity: Low
+  schwartz_value_hedonism: Low
+  schwartz_value_power: Average
+  schwartz_value_security: High
+  schwartz_value_self_direction: Low
+  schwartz_value_stimulation: Very low
+  schwartz_value_universalism: Average
+  sdt_need_autonomy: High
+  sdt_need_competence: High
+  sdt_need_relatedness: High
+  skill_critical_thinking: Beginner
+  skill_editing: Beginner
+  skill_note_taking: Master
+  skill_storytelling: Master
+  skill_writing: Beginner
+  socioeconomic_band: Upper-middle
+  sport_baseball: Casual
+  sport_hockey: Casual
+  time_pressure: Deadline
+  tone_expected: Concise
+  val_beauty_aesthetics: Core value
+  val_community: Important
+  val_family: Core value
+  val_fun_enjoyment: Minor
+  val_health: Moderate
+  val_order_structure: Minor
+  values_priority: Achievement

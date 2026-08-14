@@ -1,0 +1,171 @@
+persona_id: 0967
+version: '1.0'
+source: synthetic
+display_name: Mei Lin Tan
+dimensions:
+  age_bracket: 13-17
+  ai_task_code_generation: Not applicable
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Not applicable
+  ai_task_refactoring: Not applicable
+  ai_task_search_answers: Plans mostly AI use
+  ai_task_testing: Not applicable
+  att_ai: Opposed
+  att_free_speech: Opposed
+  att_higher_education: Neutral
+  att_new_technology: Positive
+  att_organized_religion: Neutral
+  bfi2_domain_agreeableness: High
+  bfi2_domain_conscientiousness: Very high
+  bfi2_facet_compassion: Very high
+  bfi2_facet_responsibility: Very high
+  bfi2_facet_trust: High
+  big5_altruism: High
+  big5_cheerfulness: Low
+  big5_dutifulness: Average
+  big5_morality: Very low
+  big5_sympathy: Very high
+  big5_trust: Low
+  coding_tool_ethics_blocker: Not a concern
+  coding_tool_security_privacy_blocker: Major concern
+  cog_abstraction: Balanced
+  cog_ambiguity_tolerance: Very high
+  cog_assertiveness: Low
+  cog_attention_span: Very short
+  cog_confidence_calibration: Overconfident
+  cog_conflict_approach: Confronting
+  cog_curiosity: Low
+  cog_decision_speed: Quick
+  cog_detail_orientation: Moderate
+  cog_directness: Balanced
+  cog_emoji_use: Never
+  cog_emotional_expressiveness: Moderate
+  cog_empathy_expression: Very high
+  cog_feedback_receptiveness: High
+  cog_formality: Casual
+  cog_humor: Wholesome
+  cog_learning_pace: Average
+  cog_open_mindedness: Low
+  cog_optimism: Low
+  cog_patience: Low
+  cog_perfectionism: Moderate
+  cog_politeness: Rude
+  cog_precision_of_language: Loose
+  cog_question_asking: Sometimes
+  cog_reading_vs_watching: No preference
+  cog_risk_framing: Balanced
+  cog_skepticism: Low
+  cog_storytelling: Low
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Terse
+  cog_visual_vs_verbal: Strongly verbal
+  cult_united_states: Visited
+  cultural_background: African
+  demo_children_count: Adult children
+  demo_employment_status: Student
+  demo_ethnicity_broad: Southeast Asian
+  demo_generation: Silent
+  demo_home_language: Heritage language
+  demo_marital_status: Separated
+  demo_parental_status: Parent of adults
+  demo_relationship_length: Not in one
+  demo_religion_affiliation: Christian
+  domain: Skilled Trades
+  dominant_trait: High neuroticism
+  dospert_ethical_risk_tolerance: Very high
+  dospert_social_risk_tolerance: Very high
+  emotional_state: Excited
+  english_proficiency: Fluent (C1-C2)
+  expertise_gap: Peer-level
+  fam_deep_learning: Expert
+  fam_ethics: Familiar
+  fam_machine_learning: Proficient
+  fam_natural_language_processing: Proficient
+  fam_philosophy: Proficient
+  fam_religious_studies: Proficient
+  fam_theology: Expert
+  gender_identity: Man
+  highest_education: Bachelor's
+  ind_technology: Some exposure
+  intent: Decide
+  interpersonal_agency_dominance: Average
+  interpersonal_communion_warmth: Average
+  lang_english: Fluent
+  life_stage: Career change
+  lifex_education_journey: Advanced degrees
+  lifex_faith_journey: Lapsed / left faith
+  lifex_formative_decade: 2000s
+  lifex_languages_lifetime: Polyglot
+  lifex_parenting_journey: No children
+  lifex_relationship_history: Limited
+  lifex_turning_point: Career break
+  major_life_events: Military service
+  mft_fairness_cheating: Low
+  need_for_cognition: Average
+  primary_language: Mandarin
+  query_complexity: Simple factual
+  region: Western Europe
+  register: Regional dialect
+  religiosity: Devout
+  risk_tolerance: Balanced
+  safety_sensitivity: Dual-use
+  schwartz_value_benevolence: Average
+  schwartz_value_conformity: Very high
+  schwartz_value_tradition: Very high
+  schwartz_value_universalism: Very low
+  sdt_need_competence: Very high
+  sdt_need_relatedness: Very low
+  seniority: C-suite
+  skill_empathy: Advanced
+  skill_mentoring: Intermediate
+  socioeconomic_band: Middle
+  tech_savviness: Avoidant
+  tone_expected: Formal
+  tool_chatgpt: Regular
+  tool_claude: Power user
+  tool_zoom: Never used
+  topic_parenting: Interested
+  topic_philosophy: Neutral
+  topic_religion: Interested
+  topic_spirituality: Averse
+  topic_technology: Indifferent
+  trait_capacity_for_love: Signature
+  trait_creativity: Moderate
+  trait_curiosity: Moderate
+  trait_empathy: Moderate
+  trait_fairness: Slight
+  trait_forgiveness: Slight
+  trait_generosity: Moderate
+  trait_gratitude: Absent
+  trait_honesty: Strong
+  trait_hope_optimism: Slight
+  trait_humility: Slight
+  trait_kindness: Signature
+  trait_love_of_learning: Moderate
+  trait_loyalty: Slight
+  trait_open_mindedness: Strong
+  trait_perspective: Absent
+  trait_prudence: Moderate
+  trait_self_regulation: Strong
+  trait_social_intelligence: Slight
+  trait_spirituality: Slight
+  trait_zest: Signature
+  trust_level: Hostile
+  val_community: Irrelevant
+  val_equality: Moderate
+  val_family: Core value
+  val_helping_others: Irrelevant
+  val_integrity_honesty: Minor
+  val_justice_fairness: Irrelevant
+  val_knowledge_truth: Minor
+  val_loyalty: Important
+  val_spirituality_faith: Irrelevant
+  val_tradition: Core value
+  values_priority: Security
+  years_experience: 11-20

@@ -1,0 +1,55 @@
+persona_id: 0812
+version: '1.0'
+source: synthetic
+display_name: Casey Brooks
+dimensions:
+  age_bracket: 55-64
+  att_online_reviews: Enthusiast
+  demo_children_count: Adult children
+  demo_generation: Millennial
+  demo_parental_status: Grandparent
+  domain: Engineering
+  domain_characteristics: Student
+  dominant_trait: Balanced
+  economic_motivation: Value-driven
+  fam_textiles: Familiar
+  gender_identity: Non-binary
+  health_dietary_restriction: Allergy
+  life_stage: Student
+  lifex_adversity_level: Sheltered
+  lifex_parenting_journey: No children
+  lstyle_diet_type: Omnivore
+  major_life_events: Health journey
+  region: East Asia
+  risk_tolerance: Cautious
+  skill_cooking: Beginner
+  skill_critical_thinking: Beginner
+  skill_empathy: Advanced
+  skill_research: Intermediate
+  skill_storytelling: Advanced
+  skill_writing: Master
+  socioeconomic_band: High income
+  sport_swimming: Play
+  topic_fitness: Averse
+  topic_interior_design: Indifferent
+  topic_spirituality: Neutral
+  trait_adaptability: Strong
+  trait_ambition: Strong
+  trait_bravery: Absent
+  trait_creativity: Moderate
+  trait_curiosity: Absent
+  trait_forgiveness: Slight
+  trait_hope_optimism: Slight
+  trait_humility: Signature
+  trait_kindness: Signature
+  trait_love_of_learning: Moderate
+  trait_loyalty: Slight
+  trait_perseverance: Signature
+  trait_playfulness: Signature
+  trait_self_regulation: Strong
+  trait_spirituality: Absent
+  trust_level: Hostile
+  val_creativity_self_expression: Minor
+  val_family: Core value
+  val_health: Core value
+  values_priority: Autonomy

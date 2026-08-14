@@ -1,0 +1,243 @@
+persona_id: 0597
+version: '1.0'
+source: synthetic
+display_name: Yuki Sato
+dimensions:
+  age_bracket: 65-74
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  cult_argentina: Studied
+  cult_australia: Native
+  cult_bangladesh: Visited
+  cult_brazil: Unfamiliar
+  cult_canada: Unfamiliar
+  cult_china: Native
+  cult_egypt: Native
+  cult_ethiopia: Studied
+  cult_france: Studied
+  cult_germany: Studied
+  cult_greece: Unfamiliar
+  cult_india: Studied
+  cult_indonesia: Native
+  cult_iran: Unfamiliar
+  cult_israel: Unfamiliar
+  cult_italy: Native
+  cult_japan: Lived there
+  cult_kenya: Unfamiliar
+  cult_malaysia: Lived there
+  cult_mexico: Studied
+  cult_netherlands: Native
+  cult_new_zealand: Unfamiliar
+  cult_nigeria: Lived there
+  cult_pakistan: Lived there
+  cult_philippines: Studied
+  cult_poland: Unfamiliar
+  cult_portugal: Visited
+  cult_russia: Lived there
+  cult_saudi_arabia: Unfamiliar
+  cult_singapore: Native
+  cult_south_africa: Lived there
+  cult_south_korea: Native
+  cult_spain: Lived there
+  cult_sweden: Studied
+  cult_thailand: Unfamiliar
+  cult_turkey: Native
+  cult_uae: Studied
+  cult_united_kingdom: Studied
+  cult_united_states: Native
+  cult_vietnam: Studied
+  cultural_background: Individualist (Western)
+  demo_citizenship_status: Citizen by birth
+  demo_employment_status: Retired
+  demo_ethnicity_broad: Pacific Islander
+  demo_generation: Silent
+  demo_home_language: Heritage language
+  demo_veteran_status: Military family
+  dev_professional_status: Learning to code
+  domain: Agriculture
+  domain_characteristics: Practitioner
+  dominant_trait: High conscientiousness
+  english_proficiency: None
+  gender_identity: Self-described
+  github_contribution_mode: No coding activity
+  ind_accounting: None
+  ind_advertising: Veteran
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: Some exposure
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: Veteran
+  ind_e_commerce: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: Some exposure
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: Some exposure
+  ind_technology: None
+  ind_telecommunications: Some exposure
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  issue_engagement_style: No coding activity
+  lang_afrikaans: None
+  lang_amharic: None
+  lang_arabic: None
+  lang_bengali: None
+  lang_cantonese: None
+  lang_czech: None
+  lang_danish: None
+  lang_dutch: None
+  lang_english: None
+  lang_finnish: None
+  lang_french: None
+  lang_german: Fluent
+  lang_greek: None
+  lang_gujarati: Basic
+  lang_hausa: None
+  lang_hebrew: Native
+  lang_hindi: None
+  lang_hungarian: None
+  lang_igbo: None
+  lang_indonesian: None
+  lang_italian: None
+  lang_japanese: None
+  lang_korean: Fluent
+  lang_malay: None
+  lang_mandarin: None
+  lang_marathi: None
+  lang_norwegian: None
+  lang_persian: None
+  lang_polish: None
+  lang_portuguese: None
+  lang_punjabi: None
+  lang_romanian: None
+  lang_russian: None
+  lang_serbian: None
+  lang_spanish: Conversational
+  lang_swahili: Fluent
+  lang_swedish: None
+  lang_tagalog: None
+  lang_tamil: None
+  lang_telugu: None
+  lang_thai: None
+  lang_turkish: None
+  lang_ukrainian: None
+  lang_urdu: None
+  lang_vietnamese: None
+  lang_yoruba: None
+  lang_zulu: None
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Entrepreneurial
+  lifex_cultural_exposure: Third-culture kid
+  lifex_entrepreneurship_history: Considered it
+  lifex_formative_decade: 2020s
+  lifex_geographic_mobility: Moved internationally
+  lifex_immigration_generation: Native multi-generational
+  lifex_languages_lifetime: Three
+  lifex_military_history: Career veteran
+  lifex_public_recognition: Private life
+  lifex_travel_breadth: Global nomad
+  lstyle_exercise_freq: Monthly
+  major_life_events: Started a business
+  multilingualism: Trilingual+
+  need_for_cognition: High
+  open_source_activity_level: No coding activity
+  pr_collaboration_style: No coding activity
+  pref_competition_vs_collab: Collaborative
+  pref_team_vs_solo: Team-leaning
+  primary_language: French
+  region: North America
+  release_maintenance_orientation: No coding activity
+  risk_tolerance: Risk-averse
+  safety_sensitivity: Sensitive personal
+  schwartz_value_achievement: Very low
+  schwartz_value_benevolence: Very low
+  schwartz_value_conformity: High
+  schwartz_value_hedonism: Low
+  schwartz_value_power: Low
+  schwartz_value_security: Average
+  schwartz_value_self_direction: High
+  schwartz_value_stimulation: Very high
+  schwartz_value_tradition: High
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: Low
+  sdt_need_competence: Very low
+  sdt_need_relatedness: Very high
+  seniority: Senior
+  socioeconomic_band: Low income
+  topic_fitness: Indifferent
+  topic_sports: Averse
+  trait_adaptability: Slight
+  trait_ambition: Moderate
+  trait_appreciation_of_beauty: Slight
+  trait_bravery: Slight
+  trait_capacity_for_love: Signature
+  trait_competitiveness: Moderate
+  trait_creativity: Moderate
+  trait_curiosity: Strong
+  trait_discipline: Signature
+  trait_empathy: Signature
+  trait_fairness: Slight
+  trait_forgiveness: Signature
+  trait_generosity: Strong
+  trait_gratitude: Moderate
+  trait_honesty: Slight
+  trait_hope_optimism: Strong
+  trait_humility: Moderate
+  trait_kindness: Strong
+  trait_leadership: Strong
+  trait_love_of_learning: Moderate
+  trait_loyalty: Strong
+  trait_open_mindedness: Signature
+  trait_perseverance: Signature
+  trait_perspective: Moderate
+  trait_playfulness: Slight
+  trait_prudence: Strong
+  trait_resilience: Absent
+  trait_self_regulation: Absent
+  trait_social_intelligence: Strong
+  trait_spirituality: Absent
+  trait_teamwork: Strong
+  trait_zest: Signature
+  val_achievement: Irrelevant
+  val_career_success: Important
+  val_community: Core value
+  val_health: Moderate
+  val_loyalty: Important
+  val_patriotism: Minor
+  val_personal_growth: Moderate
+  val_recognition: Irrelevant
+  val_social_status: Important
+  values_priority: Tradition
+  years_experience: 20+

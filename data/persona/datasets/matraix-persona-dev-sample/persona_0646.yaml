@@ -1,0 +1,73 @@
+persona_id: '0646'
+version: '1.0'
+source: synthetic
+display_name: Hana Kim
+dimensions:
+  age_bracket: 45-54
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Currently mostly AI-assisted
+  ai_task_testing: Plans mostly AI use
+  att_ai: Skeptical
+  att_new_technology: Opposed
+  att_open_source: Neutral
+  code_comment_style: Mixed approach
+  code_dependencies_approach: Use framework defaults
+  codebase_onboarding_style: Starts from tests
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Somewhat unfavorable
+  cog_big_picture_vs_detail: Big-picture only
+  cog_reading_vs_watching: Strongly prefers video
+  company_size: SMB (50-500)
+  debugging_strategy: Interactive debugger
+  demo_employment_status: Part-time
+  demo_generation: Millennial
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Professional developer
+  dev_role_archetype: Engineering manager / lead
+  domain: Public Sector
+  dominant_trait: High openness
+  fam_cloud_infrastructure: Expert
+  fam_databases: Expert
+  fam_devops: Aware
+  fam_operating_systems: Expert
+  gender_identity: Man
+  highest_education: Vocational / cert
+  ind_technology: Veteran
+  life_stage: Retirement
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Advanced degrees
+  lstyle_device_ecosystem: Apple
+  lstyle_primary_messenger: SMS
+  need_for_closure: Low
+  open_source_activity_level: Private-only developer
+  peeve_being_interrupted: Annoys
+  pref_team_vs_solo: Strongly solo
+  region: Southeast Asia
+  risk_tolerance: Risk-tolerant
+  role_function: Teaching
+  skill_code_review: Intermediate
+  skill_coding: Master
+  skill_debugging: Advanced
+  skill_problem_solving: Intermediate
+  skill_research: Intermediate
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Never used
+  tech_savviness: Avoidant
+  tool_chatgpt: Regular
+  tool_github_copilot: Tried it
+  tool_zoom: Occasional
+  topic_productivity: Neutral
+  topic_self_improvement: Passionate
+  trait_adaptability: Signature
+  trait_curiosity: Absent
+  trait_love_of_learning: Signature
+  values_priority: Achievement
+  years_experience: 3-5

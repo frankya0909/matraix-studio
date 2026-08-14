@@ -1,0 +1,58 @@
+persona_id: '0720'
+version: '1.0'
+source: synthetic
+display_name: Kwame Mensah
+dimensions:
+  age_bracket: 85+
+  att_brand_loyalty: Skeptical
+  att_online_reviews: Neutral
+  cult_united_states: Lived there
+  domain: Law & Policy
+  domain_characteristics: Practitioner
+  dominant_trait: High conscientiousness
+  economic_motivation: Cost-sensitive
+  fam_photography: Familiar
+  gender_identity: Non-binary
+  life_stage: Parent of young kids
+  lifex_adversity_level: Ongoing hardship
+  lifex_cultural_exposure: Third-culture kid
+  lifex_financial_trajectory: Rebuilt after setback
+  lifex_geographic_mobility: Moved within region
+  lifex_travel_breadth: Lived abroad
+  lstyle_fashion_sense: Trend-follower
+  lstyle_frugality: Splurger
+  lstyle_hobby_intensity: Dabbler
+  lstyle_travel_freq: Homebody
+  need_for_cognition: High
+  region: South Asia
+  risk_tolerance: Cautious
+  schwartz_value_achievement: Very high
+  schwartz_value_conformity: Very low
+  schwartz_value_hedonism: High
+  schwartz_value_power: Very low
+  schwartz_value_security: High
+  schwartz_value_self_direction: Very low
+  schwartz_value_stimulation: High
+  sdt_need_autonomy: Average
+  sdt_need_competence: Very low
+  socioeconomic_band: High income
+  time_pressure: No rush
+  topic_travel: Indifferent
+  trait_ambition: Moderate
+  trait_discipline: Signature
+  trait_empathy: Moderate
+  trait_fairness: Strong
+  trait_forgiveness: Slight
+  trait_kindness: Moderate
+  trait_love_of_learning: Signature
+  trait_loyalty: Strong
+  trait_perspective: Moderate
+  trait_prudence: Moderate
+  trait_self_regulation: Signature
+  trait_social_intelligence: Signature
+  trust_level: Skeptical
+  urbanicity: Rural
+  val_adventure: Irrelevant
+  val_beauty_aesthetics: Important
+  val_fun_enjoyment: Important
+  values_priority: Community

@@ -1,0 +1,186 @@
+persona_id: '0654'
+version: '1.0'
+source: synthetic
+display_name: Amina Diallo
+dimensions:
+  acad_calculus: Neutral
+  acad_computer_science: Neutral
+  acad_logic: Indifferent
+  age_bracket: 45-54
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_search_answers: Currently partially AI-assisted
+  att_ai: Positive
+  att_new_technology: Enthusiast
+  bfi2_domain_agreeableness: High
+  bfi2_domain_conscientiousness: Very low
+  bfi2_domain_negative_emotionality: Low
+  bfi2_domain_open_mindedness: Very high
+  bfi2_facet_compassion: Very high
+  bfi2_facet_creative_imagination: Very high
+  bfi2_facet_intellectual_curiosity: Very low
+  bfi2_facet_organization: High
+  bfi2_facet_productiveness: Low
+  bfi2_facet_responsibility: Low
+  bfi2_facet_trust: Average
+  big5_achievement_striving: High
+  big5_altruism: Low
+  big5_cautiousness: Very low
+  big5_intellect: Average
+  big5_morality: Very high
+  big5_self_discipline: Average
+  big5_self_efficacy: Average
+  big5_sympathy: Average
+  big5_trust: Average
+  coding_agent_adoption_barrier: Integration with existing tools
+  coding_agent_autonomy_preference: Plan-then-act with checkpoints
+  coding_agent_control_expectation: Requires explicit approval before edits
+  coding_agent_explanation_preference: Minimal explanation unless asked
+  coding_agent_failure_tolerance: Very low tolerance
+  coding_agent_security_expectation: Not a priority
+  coding_agent_usage_frequency: Not yet but interested
+  coding_ai_complexity_comfort: Only simple / boilerplate tasks
+  coding_ai_job_threat_perception: Unsure / mixed
+  coding_ai_learning_source: Self-experimentation
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Never used
+  coding_tool_ai_capability_importance: Not a factor
+  coding_tool_alternative_sensitivity: Moderate concern
+  coding_tool_ethics_blocker: Moderate concern
+  coding_tool_reliability_latency_importance: Low
+  cog_abstraction: Abstract
+  cog_ambiguity_tolerance: High
+  cog_assertiveness: Very high
+  cog_attention_span: Very long
+  cog_big_picture_vs_detail: Big-picture only
+  cog_confidence_calibration: Underconfident
+  cog_conflict_approach: Avoidant
+  cog_curiosity: Low
+  cog_decision_speed: Snap decisions
+  cog_detail_orientation: Low
+  cog_directness: Balanced
+  cog_emoji_use: Never
+  cog_emotional_expressiveness: Low
+  cog_empathy_expression: High
+  cog_feedback_receptiveness: Low
+  cog_formality: Neutral
+  cog_humor: Dry
+  cog_learning_pace: Slow
+  cog_numeracy_comfort: Moderate
+  cog_open_mindedness: Moderate
+  cog_optimism: Moderate
+  cog_patience: Very high
+  cog_perfectionism: Low
+  cog_politeness: Very polite
+  cog_precision_of_language: Vague
+  cog_question_asking: Rarely asks
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Moderate
+  cog_storytelling: Low
+  cog_use_of_jargon: Light
+  cog_verbosity: Terse
+  cog_visual_vs_verbal: Verbal
+  cult_israel: Studied
+  cultural_background: Collectivist (East Asian)
+  decision_style: Consensus-driven
+  demo_children_count: None
+  demo_employment_status: Student
+  demo_generation: Boomer
+  demo_home_language: Mixed languages
+  demo_marital_status: Single
+  demo_parental_status: Parent of minors
+  demo_relationship_length: 1-5 years
+  dev_ic_manager_orientation: People manager
+  developer_help_seeking_preference: Experiment / debug first
+  device_context: Voice assistant
+  domain: Public Sector
+  domain_characteristics: Skeptic / critic
+  dominant_trait: Balanced
+  emotional_state: Urgent
+  english_proficiency: Native
+  expertise_gap: Teaching the model
+  fam_curriculum_design: Aware
+  fam_data_science: Proficient
+  fam_deep_learning: Aware
+  fam_ethics: Aware
+  fam_human_computer_interaction: Expert
+  fam_machine_learning: Proficient
+  fam_natural_language_processing: Proficient
+  fam_pedagogy: Proficient
+  fam_philosophy: Familiar
+  fam_statistics: Expert
+  fam_ux_research: Expert
+  future_developer_skill_belief: Communication and collaboration
+  gender_identity: Non-binary
+  highest_education: No formal
+  human_help_boundary_for_ai_coding: When security / ethics matter
+  ind_education: Experienced
+  ind_technology: Some exposure
+  intent: Get task done
+  interpersonal_communion_warmth: High
+  lang_english: Fluent
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Returned as adult
+  lifex_relationship_history: Remarried
+  lstyle_work_schedule: Shift work
+  mft_care_harm: High
+  mft_fairness_cheating: High
+  need_for_closure: Average
+  need_for_cognition: High
+  pref_detail_brief_vs_full: Just the gist
+  pref_early_vs_late: Bleeding edge
+  pref_logic_vs_intuition: Intuition-leaning
+  pref_quality_vs_quantity: Quality-leaning
+  pref_speed_vs_accuracy: Speed first
+  prior_context: Long ongoing project
+  query_complexity: Simple factual
+  region: North America
+  register: Formal / standard
+  risk_tolerance: Risk-seeking
+  safety_sensitivity: Potentially harmful
+  schwartz_value_achievement: Average
+  schwartz_value_benevolence: Low
+  schwartz_value_security: Very high
+  schwartz_value_self_direction: Average
+  schwartz_value_stimulation: Very high
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: High
+  sdt_need_competence: Very high
+  sdt_need_relatedness: High
+  seniority: Senior
+  skill_empathy: Advanced
+  skill_fact_checking: Advanced
+  socioeconomic_band: Low income
+  subject_specialty: Machine learning
+  tech_savviness: Cautious adopter
+  tone_expected: Detailed
+  tool_chatgpt: Power user
+  topic_self_improvement: Averse
+  topic_technology: Interested
+  trait_adaptability: Moderate
+  trait_ambition: Slight
+  trait_creativity: Signature
+  trait_curiosity: Moderate
+  trait_discipline: Strong
+  trait_empathy: Moderate
+  trait_honesty: Signature
+  trait_hope_optimism: Moderate
+  trait_kindness: Absent
+  trait_love_of_learning: Strong
+  trait_open_mindedness: Moderate
+  trait_prudence: Moderate
+  trait_self_regulation: Moderate
+  val_achievement: Important
+  val_career_success: Core value
+  val_creativity_self_expression: Important
+  val_helping_others: Core value
+  val_independence: Minor
+  val_integrity_honesty: Moderate
+  val_knowledge_truth: Important
+  val_order_structure: Core value
+  val_personal_freedom: Minor
+  val_personal_growth: Important
+  val_security_stability: Irrelevant
+  values_priority: Novelty
+  years_experience: 6-10

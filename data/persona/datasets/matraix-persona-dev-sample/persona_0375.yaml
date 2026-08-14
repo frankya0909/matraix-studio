@@ -1,0 +1,181 @@
+persona_id: '0375'
+version: '1.0'
+source: synthetic
+display_name: Marco Rossi
+dimensions:
+  age_bracket: 85+
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  company_size: Public sector
+  cult_argentina: Visited
+  cult_australia: Unfamiliar
+  cult_bangladesh: Native
+  cult_brazil: Studied
+  cult_canada: Studied
+  cult_china: Native
+  cult_egypt: Native
+  cult_ethiopia: Studied
+  cult_france: Visited
+  cult_germany: Studied
+  cult_greece: Lived there
+  cult_india: Unfamiliar
+  cult_indonesia: Unfamiliar
+  cult_iran: Studied
+  cult_israel: Visited
+  cult_italy: Unfamiliar
+  cult_japan: Visited
+  cult_kenya: Visited
+  cult_malaysia: Lived there
+  cult_mexico: Visited
+  cult_netherlands: Native
+  cult_new_zealand: Studied
+  cult_nigeria: Unfamiliar
+  cult_pakistan: Studied
+  cult_philippines: Unfamiliar
+  cult_poland: Lived there
+  cult_portugal: Studied
+  cult_russia: Visited
+  cult_saudi_arabia: Visited
+  cult_singapore: Native
+  cult_south_africa: Visited
+  cult_south_korea: Lived there
+  cult_spain: Lived there
+  cult_sweden: Studied
+  cult_thailand: Visited
+  cult_turkey: Native
+  cult_uae: Lived there
+  cult_united_kingdom: Lived there
+  cult_united_states: Studied
+  cult_vietnam: Studied
+  cultural_background: Mixed / diaspora
+  demo_children_count: 3+ children
+  demo_citizenship_status: Undocumented
+  demo_disability_status: Chronic illness
+  demo_employment_status: Homemaker
+  demo_ethnicity_broad: East Asian
+  demo_generation: Gen X
+  demo_home_language: Bilingual home
+  demo_parental_status: Parent of minors
+  demo_veteran_status: Civilian
+  dev_professional_status: Former / inactive developer
+  domain: Natural Sciences
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High openness
+  gender_identity: Self-described
+  github_contribution_mode: No coding activity
+  health_assistive_tech: None
+  health_attention_condition: None
+  health_caregiver_status: Not a caregiver
+  health_chronic_condition: None
+  health_cognitive_load_capacity: None
+  health_color_vision: Typical
+  health_contrast_need: 'No'
+  health_dexterity: Assistive needed
+  health_dietary_restriction: None
+  health_energy_level: Low
+  health_fitness_level: Athlete
+  health_general_health: Excellent
+  health_health_literacy: None
+  health_hearing: Moderate loss
+  health_insurance_status: None
+  health_medication_use: None
+  health_mental_health: In crisis
+  health_mobility: Full
+  health_motion_sensitivity: Strong (reduced motion)
+  health_neurodivergence: ADHD
+  health_pain_level: Severe
+  health_sleep_quality: None
+  health_stress_level: None
+  health_text_size_need: 'No'
+  health_vision: Low vision
+  ind_accounting: None
+  ind_advertising: Experienced
+  ind_aerospace: None
+  ind_agriculture: Veteran
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: Experienced
+  ind_defense: None
+  ind_e_commerce: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: Some exposure
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: Experienced
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: Veteran
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: Experienced
+  ind_technology: None
+  ind_telecommunications: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  issue_engagement_style: No coding activity
+  life_stage: Career change
+  lifex_career_path_shape: Multiple pivots
+  lifex_cultural_exposure: Multicultural upbringing
+  lifex_entrepreneurship_history: Never considered
+  lifex_formative_decade: 2020s
+  lifex_geographic_mobility: Never left hometown
+  lifex_immigration_generation: Second-generation
+  lifex_languages_lifetime: One
+  lifex_military_history: Combat veteran
+  lifex_parenting_journey: Grown children
+  lifex_public_recognition: Publicly notable
+  lifex_travel_breadth: Lived abroad
+  linkedin_activity: Active networker
+  lstyle_exercise_freq: Never
+  lstyle_work_schedule: Freelance
+  major_life_events: None notable
+  open_source_activity_level: No coding activity
+  pr_collaboration_style: No coding activity
+  pref_competition_vs_collab: Balanced
+  pref_team_vs_solo: Strongly solo
+  pref_work_location: Office-leaning
+  region: Latin America
+  register: Code-switching
+  release_maintenance_orientation: No coding activity
+  research_output: None
+  risk_tolerance: Cautious
+  role_function: Sales / GTM
+  safety_sensitivity: Potentially harmful
+  schwartz_value_achievement: Very low
+  sdt_need_competence: High
+  seniority: Manager
+  socioeconomic_band: Low income
+  sport_soccer: Play
+  topic_fitness: Interested
+  topic_sports: Neutral
+  urbanicity: Dense urban
+  val_achievement: Minor
+  val_career_success: Moderate
+  val_health: Minor
+  values_priority: Autonomy
+  years_experience: 0-2

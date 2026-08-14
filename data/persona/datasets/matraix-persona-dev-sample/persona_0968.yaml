@@ -1,0 +1,85 @@
+persona_id: 0968
+version: '1.0'
+source: synthetic
+display_name: Quinn Santos
+dimensions:
+  age_bracket: Under 5
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Plans mostly AI use
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_refactoring: Currently mostly AI-assisted
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Skeptical
+  att_new_technology: Neutral
+  att_online_reviews: Opposed
+  att_open_source: Positive
+  code_abstraction_level: Mixed approach
+  code_dependencies_approach: Balance of libraries and custom
+  code_performance_priority: Premature optimization tendency
+  code_refactoring_frequency: Continuous refactoring (perfectionist)
+  code_structure_preference: Mixed paradigm
+  code_type_system_orientation: Strong static typing preference
+  coding_agent_usage_frequency: Not yet but interested
+  coding_ai_usage_frequency: Actively avoids
+  cog_detail_orientation: Very high
+  cog_reading_vs_watching: Strongly prefers reading
+  company_size: Enterprise (5k+)
+  demo_employment_status: Homemaker
+  demo_generation: Silent
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: DevOps / SRE / infrastructure
+  developer_help_seeking_preference: Ask teammates first
+  domain: Finance & Economics
+  dominant_trait: High neuroticism
+  fam_cloud_infrastructure: Proficient
+  fam_databases: Familiar
+  fam_devops: Aware
+  gender_identity: Man
+  highest_education: Master's
+  ind_healthcare: Veteran
+  interpersonal_communion_warmth: Average
+  life_stage: Mid-life
+  lifex_education_journey: Vocational / trade
+  lstyle_commute_mode: Remote
+  lstyle_device_ecosystem: Linux
+  need_for_closure: High
+  pref_speed_vs_accuracy: Balanced
+  pref_team_vs_solo: Solo-leaning
+  prog_javascript: Familiar
+  prog_sql: Proficient
+  region: Eastern Europe
+  risk_tolerance: Risk-averse
+  role_function: Design
+  schwartz_value_achievement: Very high
+  schwartz_value_security: Average
+  sdt_need_autonomy: Very low
+  sdt_need_relatedness: Very high
+  skill_coding: Intermediate
+  skill_critical_thinking: Beginner
+  skill_debugging: Intermediate
+  skill_logical_reasoning: Master
+  skill_prioritization: Beginner
+  skill_problem_solving: Beginner
+  skill_research: Beginner
+  skill_system_design: Master
+  skill_time_management: Intermediate
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Answers questions
+  stackoverflow_usage_pattern: Multiple times daily
+  tool_azure: Power user
+  tool_microsoft_teams: Never used
+  tool_slack: Tried it
+  tool_sql: Occasional
+  tool_vs_code: Tried it
+  trait_love_of_learning: Moderate
+  values_priority: Security
+  years_experience: 0-2

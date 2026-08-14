@@ -1,0 +1,74 @@
+persona_id: 0768
+version: '1.0'
+source: synthetic
+display_name: Quinn Santos
+dimensions:
+  acad_visual_art: Passionate
+  age_bracket: 18-24
+  att_new_technology: Neutral
+  att_online_reviews: Skeptical
+  bfi2_domain_agreeableness: Very high
+  bfi2_domain_conscientiousness: Average
+  bfi2_domain_extraversion: Low
+  bfi2_domain_negative_emotionality: Low
+  bfi2_domain_open_mindedness: Low
+  bfi2_facet_aesthetic_sensitivity: High
+  bfi2_facet_anxiety: High
+  bfi2_facet_assertiveness: Very low
+  bfi2_facet_creative_imagination: Average
+  bfi2_facet_depression: Very low
+  bfi2_facet_emotional_volatility: Very high
+  bfi2_facet_energy_level: High
+  bfi2_facet_intellectual_curiosity: High
+  bfi2_facet_organization: Very low
+  bfi2_facet_productiveness: Low
+  bfi2_facet_respectfulness: Low
+  bfi2_facet_responsibility: Very low
+  bfi2_facet_sociability: Average
+  bfi2_facet_trust: High
+  big5_achievement_striving: High
+  big5_activity_level: Very low
+  big5_adventurousness: Average
+  big5_anger: Very low
+  big5_anxiety: High
+  big5_artistic_interest: Very high
+  big5_assertiveness: High
+  big5_cautiousness: Average
+  big5_cheerfulness: High
+  big5_depression: Average
+  big5_dutifulness: Low
+  big5_emotionality: Average
+  big5_excitement_seeking: Average
+  big5_friendliness: Low
+  big5_gregariousness: Very high
+  big5_imagination: Low
+  big5_immoderation: Very low
+  big5_intellect: Very low
+  big5_orderliness: Very low
+  big5_self_consciousness: Low
+  big5_self_discipline: Very low
+  big5_self_efficacy: Average
+  big5_trust: Low
+  big5_vulnerability: Low
+  demo_children_count: 1 child
+  demo_parental_status: Grandparent
+  domain: Education
+  dominant_trait: Balanced
+  emotional_state: Calm
+  filmg_action: Neutral
+  filmg_biopic: Dislike
+  filmg_comedy_drama: Love
+  filmg_superhero: Dislike
+  gender_identity: Man
+  hob_cosplay: Avid
+  life_stage: Mid-life
+  lifex_parenting_journey: Grown children
+  lstyle_frugality: Spender
+  query_complexity: Ambiguous / underspecified
+  region: Southeast Asia
+  risk_tolerance: Balanced
+  socioeconomic_band: High income
+  trait_leadership: Signature
+  trait_perspective: Absent
+  trait_social_intelligence: Signature
+  values_priority: Achievement

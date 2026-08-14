@@ -1,0 +1,47 @@
+persona_id: 0382
+version: '1.0'
+source: synthetic
+display_name: Sienna Carter
+dimensions:
+  age_bracket: 75-84
+  att_ai: Skeptical
+  att_new_technology: Neutral
+  coding_ai_learning_source: Peers / mentors
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Neutral / indifferent
+  cog_reading_vs_watching: No preference
+  company_size: SMB (50-500)
+  debugging_strategy: Read code / traces first
+  demo_employment_status: Gig / freelance
+  demo_generation: Boomer
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Student / learner
+  dev_toolchain_complexity: Highly fragmented toolchain
+  domain: Public Sector
+  domain_characteristics: Educator
+  dominant_trait: Balanced
+  gender_identity: Non-binary
+  highest_education: Secondary
+  human_help_boundary_for_ai_coding: When learning deeply
+  ind_healthcare: Veteran
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Vocational / trade
+  peeve_being_interrupted: Major peeve
+  region: North America
+  risk_tolerance: Risk-averse
+  role_function: Product
+  skill_coding: Master
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Answers questions
+  stackoverflow_usage_pattern: Weekly reference
+  tool_chatgpt: Occasional
+  tool_microsoft_teams: Power user
+  tool_sql: Tried it
+  topic_productivity: Passionate
+  trait_adaptability: Strong
+  trait_love_of_learning: Slight
+  values_priority: Community
+  years_experience: 11-20

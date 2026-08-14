@@ -1,0 +1,113 @@
+persona_id: 0958
+version: '1.0'
+source: synthetic
+display_name: Liam Murphy
+dimensions:
+  age_bracket: 55-64
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_search_answers: Currently partially AI-assisted
+  ai_task_testing: Does not plan AI use
+  att_ai: Skeptical
+  att_automation: Opposed
+  att_new_technology: Skeptical
+  att_rapid_change: Enthusiast
+  att_the_gig_economy: Positive
+  code_dependencies_approach: Lean on libraries (minimal custom code)
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_complexity_comfort: Comfortable with bounded complex tasks
+  coding_ai_job_threat_perception: Minor long-term concern
+  coding_ai_learning_source: Peers / mentors
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_ai_capability_importance: Moderate
+  coding_tool_alternative_sensitivity: Minor concern
+  coding_tool_api_completeness_importance: Not a factor
+  coding_tool_ethics_blocker: Major concern
+  coding_tool_obsolescence_blocker: Major concern
+  coding_tool_open_source_importance: Critical
+  coding_tool_reliability_latency_importance: Low
+  coding_tool_security_privacy_blocker: Moderate concern
+  debugging_strategy: Interactive debugger
+  demo_employment_status: Gig / freelance
+  demo_generation: Millennial
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Security engineer
+  dev_toolchain_complexity: Moderate multi-tool workflow
+  domain: Media & Journalism
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: None
+  fam_databases: Expert
+  gender_identity: Woman
+  highest_education: Vocational / cert
+  ind_technology: Experienced
+  life_stage: Early career
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Dropped out
+  lifex_entrepreneurship_history: Side hustle
+  lstyle_work_schedule: Freelance
+  mft_authority_subversion: High
+  mft_care_harm: Average
+  mft_fairness_cheating: High
+  mft_liberty_oppression: Low
+  mft_loyalty_betrayal: Very high
+  mft_sanctity_degradation: Low
+  need_for_cognition: High
+  open_source_activity_level: Private-only developer
+  pref_early_vs_late: Early adopter
+  pref_novelty_vs_familiarity: Novelty-leaning
+  pref_quality_vs_quantity: Quantity first
+  pref_speed_vs_accuracy: Speed first
+  prog_typescript: Familiar
+  region: MENA
+  risk_tolerance: Balanced
+  role_function: Teaching
+  schwartz_value_achievement: Low
+  schwartz_value_benevolence: Low
+  schwartz_value_conformity: Very high
+  schwartz_value_hedonism: Very high
+  schwartz_value_security: Average
+  schwartz_value_self_direction: Low
+  schwartz_value_stimulation: Very low
+  schwartz_value_tradition: Average
+  schwartz_value_universalism: Very low
+  sdt_need_autonomy: Average
+  sdt_need_competence: Very high
+  sdt_need_relatedness: High
+  seniority: Lead / Principal
+  skill_code_review: Master
+  skill_coding: Beginner
+  skill_debugging: Master
+  skill_mentoring: Intermediate
+  skill_problem_solving: Master
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Asks questions
+  stackoverflow_usage_pattern: Weekly reference
+  tech_savviness: Comfortable
+  tool_chatgpt: Regular
+  tool_github: Regular
+  tool_gitlab: Regular
+  tool_vs_code: Never used
+  trait_adaptability: Moderate
+  trait_curiosity: Slight
+  trait_love_of_learning: Strong
+  val_achievement: Important
+  val_community: Irrelevant
+  val_independence: Irrelevant
+  val_knowledge_truth: Core value
+  val_personal_growth: Moderate
+  val_recognition: Important
+  val_security_stability: Minor
+  values_priority: Community
+  years_experience: 3-5

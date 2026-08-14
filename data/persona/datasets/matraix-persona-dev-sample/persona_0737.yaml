@@ -1,0 +1,72 @@
+persona_id: '0737'
+version: '1.0'
+source: synthetic
+display_name: Zola Ndlovu
+dimensions:
+  age_bracket: 18-24
+  att_ai: Opposed
+  att_new_technology: Opposed
+  code_dependencies_approach: Dependency minimalist
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  company_size: Enterprise (5k+)
+  demo_employment_status: Part-time
+  demo_generation: Gen Alpha
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Professional developer
+  dev_role_archetype: Other developer
+  domain: Skilled Trades
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: Balanced
+  fam_cloud_infrastructure: Familiar
+  fam_compilers: Familiar
+  fam_databases: Proficient
+  fam_devops: Proficient
+  fam_game_development: Expert
+  fam_operating_systems: Expert
+  gender_identity: Self-described
+  highest_education: Some college
+  life_stage: Career change
+  lifex_career_path_shape: Pivoted once
+  lifex_education_journey: Advanced degrees
+  pref_speed_vs_accuracy: Accuracy first
+  prog_assembly: None
+  prog_clojure: Expert
+  prog_cobol: Expert
+  prog_dart: None
+  prog_elixir: None
+  prog_erlang: None
+  prog_f: None
+  prog_fortran: None
+  prog_graphql: Familiar
+  prog_haskell: None
+  prog_julia: None
+  prog_kotlin: None
+  prog_lua: None
+  prog_matlab: None
+  prog_objective_c: None
+  prog_ocaml: None
+  prog_perl: None
+  prog_php: None
+  prog_r: None
+  prog_ruby: None
+  prog_scala: None
+  prog_solidity: None
+  prog_swift: None
+  region: Oceania
+  risk_tolerance: Risk-seeking
+  role_function: Research
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Rare use
+  tool_azure: Regular
+  tool_chatgpt: Power user
+  tool_docker: Never used
+  tool_jupyter: Never used
+  tool_unity: Never used
+  trait_adaptability: Signature
+  trait_love_of_learning: Slight
+  values_priority: Achievement
+  years_experience: 0-2

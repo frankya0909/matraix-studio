@@ -1,0 +1,54 @@
+persona_id: '0523'
+version: '1.0'
+source: synthetic
+display_name: Marco Rossi
+dimensions:
+  age_bracket: 5-12
+  att_homeownership: Neutral
+  att_online_reviews: Positive
+  cog_abstraction: Concrete
+  cog_ambiguity_tolerance: Low
+  cog_assertiveness: Low
+  cog_big_picture_vs_detail: Big-picture only
+  cog_confidence_calibration: Confident
+  cog_conflict_approach: Compromising
+  cog_curiosity: Low
+  cog_decision_speed: Balanced
+  cog_detail_orientation: High
+  cog_directness: Blunt
+  cog_emotional_expressiveness: Very high
+  cog_empathy_expression: Very high
+  cog_formality: Neutral
+  cog_humor: Dry
+  cog_numeracy_comfort: Moderate
+  cog_open_mindedness: Low
+  cog_optimism: Low
+  cog_patience: Very high
+  cog_perfectionism: Very high
+  cog_politeness: Polite
+  cog_question_asking: Rarely asks
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Very high
+  cog_storytelling: High
+  cog_use_of_jargon: Light
+  cog_visual_vs_verbal: Strongly visual
+  decision_style: Directive
+  domain: Healthcare & Medicine
+  dominant_trait: High agreeableness
+  dospert_ethical_risk_tolerance: Low
+  dospert_social_risk_tolerance: High
+  gender_identity: Self-described
+  health_caregiver_status: Not a caregiver
+  life_stage: Empty nester
+  lifex_health_journey: Mental health journey
+  lifex_parenting_journey: Grown children
+  lstyle_household_size: Communal
+  major_life_events: Bereavement
+  need_for_closure: Very high
+  pref_quality_vs_quantity: Quality first
+  region: Oceania
+  risk_tolerance: Cautious
+  socioeconomic_band: Lower-middle
+  tech_savviness: Reluctant
+  topic_tea: Neutral
+  values_priority: Security

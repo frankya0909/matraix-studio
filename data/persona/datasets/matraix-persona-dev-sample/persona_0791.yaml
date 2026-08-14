@@ -1,0 +1,73 @@
+persona_id: 0791
+version: '1.0'
+source: synthetic
+display_name: Jun Park
+dimensions:
+  age_bracket: 5-12
+  bfi2_domain_conscientiousness: Very high
+  bfi2_facet_emotional_volatility: Average
+  bfi2_facet_energy_level: Very low
+  bfi2_facet_organization: Average
+  bfi2_facet_productiveness: Low
+  bfi2_facet_responsibility: Average
+  bfi2_facet_trust: Very low
+  big5_activity_level: High
+  big5_adventurousness: Very low
+  big5_anxiety: Very high
+  big5_cautiousness: Average
+  big5_dutifulness: Low
+  big5_excitement_seeking: Very high
+  big5_immoderation: High
+  big5_orderliness: High
+  big5_self_discipline: High
+  big5_self_efficacy: Very high
+  big5_trust: Very low
+  cult_united_states: Native
+  decision_style: Deliberative
+  demo_disability_status: No disability
+  demo_driver_status: Non-driver
+  demo_employment_status: Student
+  domain: Hospitality
+  dominant_trait: High conscientiousness
+  gender_identity: Self-described
+  health_chronic_condition: Multiple
+  hob_kayaking: Occasional
+  life_stage: Retirement
+  lifex_adversity_level: Significant struggles
+  lifex_geographic_mobility: Moved internationally
+  lifex_health_journey: Major surgery / injury
+  lstyle_coffee_ritual: Café regular
+  lstyle_commute_mode: Bike
+  lstyle_exercise_freq: Daily
+  lstyle_pet_ownership: Dog
+  lstyle_shopping_style: Brand loyal
+  lstyle_travel_freq: Rare
+  major_life_events: Started a business
+  need_for_closure: Low
+  region: Sub-Saharan Africa
+  risk_tolerance: Risk-averse
+  schwartz_value_conformity: Very high
+  socioeconomic_band: High income
+  sport_cycling: Play
+  time_pressure: No rush
+  topic_cars: Passionate
+  topic_coffee: Indifferent
+  topic_cycling: Passionate
+  topic_fitness: Passionate
+  topic_gaming: Neutral
+  topic_home_improvement: Neutral
+  topic_technology: Passionate
+  topic_travel: Interested
+  topic_wine: Interested
+  trait_empathy: Strong
+  trait_fairness: Slight
+  trait_gratitude: Moderate
+  trait_humility: Slight
+  trait_loyalty: Moderate
+  trait_perseverance: Moderate
+  trait_perspective: Moderate
+  urbanicity: Rural
+  val_community: Minor
+  val_creativity_self_expression: Important
+  val_personal_growth: Moderate
+  values_priority: Tradition

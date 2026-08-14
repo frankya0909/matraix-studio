@@ -1,0 +1,140 @@
+persona_id: 0268
+version: '1.0'
+source: synthetic
+display_name: Mila Novak
+dimensions:
+  age_bracket: 35-44
+  cult_united_states: Lived there
+  cult_vietnam: Studied
+  cultural_background: Middle Eastern
+  demo_citizenship_status: Visa holder
+  demo_employment_status: Unemployed
+  demo_generation: Millennial
+  dev_professional_status: Non-developer technologist
+  domain: Law & Policy
+  domain_characteristics: Practitioner
+  dominant_trait: 'null'
+  english_proficiency: Basic (A1-A2)
+  gender_identity: Non-binary
+  highest_education: Bachelor's
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: Some exposure
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: Veteran
+  ind_education: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: Some exposure
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: Veteran
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: Experienced
+  ind_technology: None
+  ind_telecommunications: None
+  ind_textiles: Experienced
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: Experienced
+  institution_tier: Top-tier research
+  lang_english: Native
+  life_stage: Mid-life
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_cultural_exposure: Third-culture kid
+  lifex_education_journey: Returned as adult
+  lifex_entrepreneurship_history: Exited a company
+  lifex_financial_trajectory: Steady upward
+  lifex_formative_decade: 1960s-70s
+  lifex_geographic_mobility: Moved internationally
+  lifex_immigration_generation: Native multi-generational
+  lifex_languages_lifetime: Three
+  lifex_military_history: Career veteran
+  lifex_public_recognition: Famous
+  lifex_travel_breadth: A few countries
+  lstyle_exercise_freq: Never
+  lstyle_work_schedule: On-call
+  major_life_events: None notable
+  multilingualism: Bilingual
+  pref_competition_vs_collab: Highly competitive
+  pref_team_vs_solo: Solo-leaning
+  pref_work_location: Remote-leaning
+  primary_language: Bengali
+  region: Latin America
+  register: Regional dialect
+  risk_tolerance: Risk-seeking
+  schwartz_value_achievement: Average
+  sdt_need_competence: Low
+  seniority: Director
+  socioeconomic_band: Upper-middle
+  sport_basketball: Play
+  topic_fitness: Indifferent
+  topic_sports: Interested
+  trait_adaptability: 'null'
+  trait_ambition: 'null'
+  trait_appreciation_of_beauty: 'null'
+  trait_bravery: Strong
+  trait_capacity_for_love: Strong
+  trait_competitiveness: 'null'
+  trait_creativity: Slight
+  trait_curiosity: 'null'
+  trait_discipline: 'null'
+  trait_empathy: 'null'
+  trait_fairness: Slight
+  trait_forgiveness: 'null'
+  trait_generosity: 'null'
+  trait_gratitude: 'null'
+  trait_honesty: 'null'
+  trait_hope_optimism: Slight
+  trait_humility: 'null'
+  trait_kindness: 'null'
+  trait_leadership: Slight
+  trait_love_of_learning: 'null'
+  trait_loyalty: Slight
+  trait_open_mindedness: 'null'
+  trait_perseverance: Strong
+  trait_perspective: 'null'
+  trait_playfulness: 'null'
+  trait_prudence: 'null'
+  trait_resilience: 'null'
+  trait_self_regulation: 'null'
+  trait_social_intelligence: Absent
+  trait_spirituality: 'null'
+  trait_teamwork: 'null'
+  trait_zest: 'null'
+  urbanicity: Nomadic / remote
+  val_achievement: Minor
+  val_career_success: Important
+  val_health: Irrelevant
+  values_priority: Security
+  years_experience: 6-10

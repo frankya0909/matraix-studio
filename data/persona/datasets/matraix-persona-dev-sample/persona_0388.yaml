@@ -1,0 +1,89 @@
+persona_id: 0388
+version: '1.0'
+source: synthetic
+display_name: Liam Murphy
+dimensions:
+  age_bracket: 13-17
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_data_generation_analytics: Does not plan AI use
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Currently partially AI-assisted
+  ai_task_testing: Plans partial AI use
+  att_ai: Enthusiast
+  codebase_onboarding_style: Reads architecture / docs first
+  coding_agent_usage_frequency: Monthly or infrequent
+  coding_ai_learning_source: Online courses / videos
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Weekly
+  cog_detail_orientation: Very high
+  cog_reading_vs_watching: Strongly prefers reading
+  company_size: Enterprise (5k+)
+  demo_employment_status: Part-time
+  demo_generation: Silent
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: DevOps / SRE / infrastructure
+  dev_toolchain_complexity: Minimal toolchain
+  developer_help_seeking_preference: Ask teammates first
+  domain: Software & AI
+  domain_characteristics: Educator
+  dominant_trait: High openness
+  emotional_state: Excited
+  fam_cloud_infrastructure: Proficient
+  fam_compilers: Proficient
+  fam_cybersecurity: Aware
+  fam_databases: Expert
+  fam_devops: Proficient
+  fam_machine_learning: Expert
+  fam_operating_systems: Aware
+  gender_identity: Man
+  highest_education: Secondary
+  ind_technology: Experienced
+  life_stage: Student
+  lifex_education_journey: Returned as adult
+  lstyle_commute_mode: Bike
+  lstyle_device_ecosystem: Android/Google
+  pref_speed_vs_accuracy: Accuracy-leaning
+  prog_bash: Expert
+  prog_javascript: Expert
+  prog_powershell: Expert
+  prog_sql: Familiar
+  prog_typescript: Expert
+  region: Eastern Europe
+  risk_tolerance: Risk-seeking
+  role_function: Sales / GTM
+  skill_code_review: Advanced
+  skill_coding: Advanced
+  skill_critical_thinking: Beginner
+  skill_debugging: Intermediate
+  skill_logical_reasoning: Advanced
+  skill_problem_solving: Master
+  skill_research: Master
+  skill_system_design: Intermediate
+  skill_writing: Advanced
+  socioeconomic_band: Middle
+  stackoverflow_participation_style: Does not participate
+  stackoverflow_usage_pattern: Multiple times daily
+  tech_savviness: Cautious adopter
+  tool_azure: Occasional
+  tool_docker: Occasional
+  tool_jira: Regular
+  tool_kubernetes: Never used
+  tool_microsoft_teams: Tried it
+  tool_sql: Power user
+  tool_vs_code: Power user
+  trait_adaptability: Strong
+  trait_love_of_learning: Slight
+  val_achievement: Minor
+  val_independence: Core value
+  val_knowledge_truth: Core value
+  values_priority: Tradition
+  years_experience: 0-2

@@ -1,0 +1,66 @@
+persona_id: '0240'
+version: '1.0'
+source: synthetic
+display_name: Quinn Santos
+dimensions:
+  age_bracket: 55-64
+  att_ai: Opposed
+  att_online_reviews: Neutral
+  att_open_source: Enthusiast
+  codebase_onboarding_style: Traces execution paths
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_ethics_blocker: Minor concern
+  debugging_strategy: Add logging / instrumentation
+  demo_employment_status: Part-time
+  demo_generation: Gen X
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Learning to code
+  dev_role_archetype: Game developer
+  domain: Skilled Trades
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: Familiar
+  fam_databases: Expert
+  fam_devops: Aware
+  fam_machine_learning: Expert
+  fam_operating_systems: Proficient
+  gender_identity: Woman
+  highest_education: Primary
+  learning_style: Visual
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Vocational / trade
+  lifex_formative_decade: 2000s
+  prog_javascript: Proficient
+  prog_php: Familiar
+  prog_sql: Expert
+  region: Oceania
+  risk_tolerance: Cautious
+  role_function: Legal
+  skill_code_review: Advanced
+  skill_coding: Master
+  skill_debugging: Beginner
+  skill_problem_solving: Beginner
+  skill_research: Intermediate
+  skill_system_design: Advanced
+  socioeconomic_band: High income
+  stackoverflow_usage_pattern: Multiple times daily
+  tool_chatgpt: Occasional
+  tool_jetbrains_ides: Power user
+  tool_microsoft_teams: Tried it
+  tool_sql: Occasional
+  tool_wordpress: Never used
+  tool_zoom: Occasional
+  trait_adaptability: Strong
+  trait_curiosity: Slight
+  trait_love_of_learning: Absent
+  trait_open_mindedness: Absent
+  trait_perspective: Strong
+  val_community: Moderate
+  val_integrity_honesty: Important
+  val_justice_fairness: Important
+  val_knowledge_truth: Moderate
+  val_personal_growth: Important
+  val_security_stability: Core value
+  values_priority: Tradition
+  years_experience: 0-2

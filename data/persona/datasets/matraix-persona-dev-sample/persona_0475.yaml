@@ -1,0 +1,55 @@
+persona_id: '0475'
+version: '1.0'
+source: synthetic
+display_name: Wei Zhang
+dimensions:
+  age_bracket: 18-24
+  att_online_reviews: Positive
+  demo_children_count: 3+ children
+  demo_generation: Gen Z
+  demo_parental_status: Grandparent
+  domain: Natural Sciences
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High openness
+  economic_motivation: Cost-sensitive
+  fam_textiles: Familiar
+  gender_identity: Man
+  health_dietary_restriction: Religious
+  life_stage: Empty nester
+  lifex_adversity_level: Ongoing hardship
+  lifex_parenting_journey: Grown children
+  lstyle_diet_type: Flexitarian
+  major_life_events: Started a business
+  region: Oceania
+  risk_tolerance: Risk-seeking
+  skill_cooking: Master
+  skill_critical_thinking: Advanced
+  skill_empathy: Advanced
+  skill_research: Beginner
+  skill_storytelling: Master
+  skill_writing: Advanced
+  socioeconomic_band: Upper-middle
+  sport_swimming: Play
+  topic_fitness: Interested
+  topic_interior_design: Passionate
+  topic_spirituality: Passionate
+  trait_adaptability: Moderate
+  trait_ambition: Signature
+  trait_bravery: Absent
+  trait_creativity: Signature
+  trait_curiosity: Signature
+  trait_forgiveness: Signature
+  trait_hope_optimism: Absent
+  trait_humility: Slight
+  trait_kindness: Moderate
+  trait_love_of_learning: Absent
+  trait_loyalty: Absent
+  trait_perseverance: Signature
+  trait_playfulness: Slight
+  trait_self_regulation: Absent
+  trait_spirituality: Absent
+  trust_level: Skeptical
+  val_creativity_self_expression: Minor
+  val_family: Moderate
+  val_health: Moderate
+  values_priority: Community

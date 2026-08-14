@@ -1,0 +1,54 @@
+persona_id: 0863
+version: '1.0'
+source: synthetic
+display_name: Maya Patel
+dimensions:
+  age_bracket: 18-24
+  att_homeownership: Enthusiast
+  att_online_reviews: Opposed
+  cog_abstraction: Concrete
+  cog_ambiguity_tolerance: High
+  cog_assertiveness: Very high
+  cog_big_picture_vs_detail: Detail
+  cog_confidence_calibration: Confident
+  cog_conflict_approach: Accommodating
+  cog_curiosity: Moderate
+  cog_decision_speed: Agonizes
+  cog_detail_orientation: Low
+  cog_directness: Indirect
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: High
+  cog_formality: Very formal
+  cog_humor: Dry
+  cog_numeracy_comfort: Moderate
+  cog_open_mindedness: Low
+  cog_optimism: Low
+  cog_patience: Very high
+  cog_perfectionism: Very high
+  cog_politeness: Very polite
+  cog_question_asking: Rarely asks
+  cog_risk_framing: Threat-focused
+  cog_skepticism: Moderate
+  cog_storytelling: High
+  cog_use_of_jargon: Moderate
+  cog_visual_vs_verbal: Visual
+  decision_style: Consensus-driven
+  domain: Media & Journalism
+  dominant_trait: High openness
+  dospert_ethical_risk_tolerance: Low
+  dospert_social_risk_tolerance: Average
+  gender_identity: Self-described
+  health_caregiver_status: Not a caregiver
+  life_stage: Retirement
+  lifex_health_journey: Major surgery / injury
+  lifex_parenting_journey: Empty nester
+  lstyle_household_size: 3-4 people
+  major_life_events: Military service
+  need_for_closure: Very high
+  pref_quality_vs_quantity: Balanced
+  region: North America
+  risk_tolerance: Balanced
+  socioeconomic_band: Upper-middle
+  tech_savviness: Digital native
+  topic_tea: Indifferent
+  values_priority: Tradition

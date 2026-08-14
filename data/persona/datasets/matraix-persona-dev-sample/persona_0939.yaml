@@ -1,0 +1,67 @@
+persona_id: 0939
+version: '1.0'
+source: synthetic
+display_name: Clara Müller
+dimensions:
+  age_bracket: 55-64
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_project_planning: Currently mostly AI-assisted
+  ai_task_testing: Currently mostly AI-assisted
+  att_new_technology: Skeptical
+  att_online_reviews: Skeptical
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Daily
+  debugging_strategy: Reproduce first
+  demo_employment_status: Homemaker
+  dev_professional_status: Learning to code
+  dev_role_archetype: Product / UX technical role
+  domain: Software & AI
+  domain_characteristics: Practitioner
+  dominant_trait: High openness
+  fam_cloud_infrastructure: Proficient
+  fam_compilers: Aware
+  fam_computer_graphics: Proficient
+  fam_databases: Familiar
+  gender_identity: Self-described
+  highest_education: Postdoc
+  lang_english: Fluent
+  life_stage: Empty nester
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Largely self-taught
+  lstyle_commute_mode: Walk
+  lstyle_device_ecosystem: Android/Google
+  pref_speed_vs_accuracy: Accuracy-leaning
+  prog_c: Familiar
+  prog_javascript: Familiar
+  prog_python: Familiar
+  prog_rust: Familiar
+  region: MENA
+  risk_tolerance: Cautious
+  role_function: Research
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Asks questions
+  stackoverflow_usage_pattern: Weekly reference
+  tool_chatgpt: Regular
+  tool_jetbrains_ides: Never used
+  tool_python: Power user
+  tool_r: Power user
+  tool_sql: Never used
+  tool_vs_code: Power user
+  topic_productivity: Indifferent
+  topic_self_improvement: Averse
+  trait_adaptability: Moderate
+  trait_love_of_learning: Absent
+  val_achievement: Core value
+  val_independence: Important
+  val_knowledge_truth: Irrelevant
+  val_personal_growth: Important
+  values_priority: Novelty
+  years_experience: 6-10

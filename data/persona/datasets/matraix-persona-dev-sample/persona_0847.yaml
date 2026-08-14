@@ -1,0 +1,44 @@
+persona_id: 0847
+version: '1.0'
+source: synthetic
+display_name: Jun Park
+dimensions:
+  age_bracket: 75-84
+  bfi2_facet_anxiety: Very low
+  bfi2_facet_assertiveness: High
+  bfi2_facet_trust: Very low
+  big5_anxiety: Very high
+  big5_imagination: Very low
+  big5_morality: Average
+  big5_self_discipline: Very high
+  domain: Agriculture
+  dominant_trait: High openness
+  gender_identity: Man
+  health_caregiver_status: Both
+  health_chronic_condition: Undiagnosed concerns
+  health_sleep_quality: Poor
+  highest_education: Bachelor's
+  life_stage: Early career
+  lifex_education_journey: Returned as adult
+  lifex_entrepreneurship_history: Serial founder
+  lifex_relationship_history: Remarried
+  lstyle_cooking_freq: Weekly
+  lstyle_pet_ownership: Other
+  lstyle_shopping_style: Researcher
+  mft_authority_subversion: Very low
+  mft_care_harm: Low
+  mft_fairness_cheating: Very high
+  mft_liberty_oppression: Low
+  mft_sanctity_degradation: Very low
+  pref_logic_vs_intuition: Pure logic
+  region: Western Europe
+  risk_tolerance: Risk-tolerant
+  socioeconomic_band: High income
+  sport_cycling: Casual
+  topic_baking: Neutral
+  topic_cycling: Averse
+  topic_interior_design: Interested
+  topic_motorcycles: Neutral
+  topic_pets: Neutral
+  topic_tea: Passionate
+  values_priority: Tradition

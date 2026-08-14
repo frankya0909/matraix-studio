@@ -1,0 +1,209 @@
+persona_id: 0800
+version: '1.0'
+source: synthetic
+display_name: Amara Okafor
+dimensions:
+  acad_civics: Indifferent
+  acad_economics: Interested
+  acad_environmental_science: Interested
+  acad_philosophy: Passionate
+  acad_political_theory: Indifferent
+  acad_sociology: Indifferent
+  academic_field: Business
+  age_bracket: 55-64
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_search_answers: Plans mostly AI use
+  att_ai: Positive
+  att_authority: Positive
+  att_climate_action: Skeptical
+  att_consumerism: Opposed
+  att_data_privacy: Positive
+  att_fast_fashion: Positive
+  att_free_markets: Positive
+  att_free_speech: Neutral
+  att_globalization: Enthusiast
+  att_globalized_supply_chains: Positive
+  att_government_regulation: Skeptical
+  att_higher_education: Opposed
+  att_labor_unions: Enthusiast
+  att_new_technology: Positive
+  att_organized_religion: Skeptical
+  att_privacy_vs_security: Enthusiast
+  att_renewable_energy: Positive
+  att_surveillance: Neutral
+  att_traditional_gender_roles: Opposed
+  att_universal_basic_income: Opposed
+  bfi2_domain_agreeableness: Average
+  bfi2_domain_open_mindedness: Very low
+  bfi2_facet_compassion: Very high
+  bfi2_facet_intellectual_curiosity: Average
+  bfi2_facet_respectfulness: High
+  big5_altruism: Very low
+  big5_intellect: Low
+  big5_liberalism: Average
+  big5_morality: Very high
+  big5_sympathy: Average
+  coding_agent_security_expectation: Security review only for sensitive areas
+  coding_agent_usage_frequency: No plans
+  coding_ai_complexity_comfort: Comfortable with bounded complex tasks
+  coding_ai_learning_source: Self-experimentation
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_ai_capability_importance: High
+  coding_tool_alternative_sensitivity: Not a concern
+  coding_tool_ethics_blocker: Moderate concern
+  coding_tool_obsolescence_blocker: Moderate concern
+  coding_tool_reliability_latency_importance: Moderate
+  coding_tool_security_privacy_blocker: Moderate concern
+  cog_abstraction: Abstract
+  cog_ambiguity_tolerance: High
+  cog_assertiveness: Very high
+  cog_attention_span: Short
+  cog_big_picture_vs_detail: Detail
+  cog_confidence_calibration: Overconfident
+  cog_conflict_approach: Confronting
+  cog_curiosity: Moderate
+  cog_decision_speed: Deliberate
+  cog_detail_orientation: Moderate
+  cog_directness: Blunt
+  cog_emoji_use: Never
+  cog_emotional_expressiveness: Low
+  cog_empathy_expression: Very high
+  cog_feedback_receptiveness: Moderate
+  cog_formality: Formal
+  cog_humor: Wholesome
+  cog_learning_pace: Fast
+  cog_open_mindedness: Low
+  cog_optimism: Very high
+  cog_patience: Low
+  cog_perfectionism: Very high
+  cog_politeness: Very polite
+  cog_precision_of_language: Very precise
+  cog_question_asking: Sometimes
+  cog_reading_vs_watching: Strongly prefers video
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Low
+  cog_storytelling: Low
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Rambling
+  cog_visual_vs_verbal: Mixed
+  cuis_spanish: Like
+  cuis_spanish_tapas: Like
+  cult_spain: Native
+  cultural_background: Latin
+  demo_children_count: None
+  demo_employment_status: Full-time
+  demo_ethnicity_broad: Pacific Islander
+  demo_generation: Silent
+  demo_home_language: Mixed languages
+  demo_marital_status: Widowed
+  demo_parental_status: Grandparent
+  demo_political_engagement: Occasional voter
+  demo_relationship_length: Not in one
+  demo_religion_affiliation: None
+  dev_ic_manager_orientation: Student / learner
+  device_context: Low-bandwidth
+  domain: Education
+  domain_characteristics: Educator
+  dominant_trait: High conscientiousness
+  dospert_ethical_risk_tolerance: Low
+  dospert_social_risk_tolerance: Low
+  emotional_state: Calm
+  english_proficiency: Intermediate (B1-B2)
+  expertise_gap: Novice asking expert
+  fam_deep_learning: Aware
+  fam_ethics: Expert
+  fam_history: Aware
+  fam_human_computer_interaction: Aware
+  fam_international_relations: Familiar
+  fam_machine_learning: Aware
+  fam_natural_language_processing: Familiar
+  fam_philosophy: Familiar
+  fam_political_science: Proficient
+  fam_religious_studies: Aware
+  fam_sociology: Proficient
+  fam_ux_research: Familiar
+  future_developer_skill_belief: Systems understanding
+  gender_identity: Woman
+  highest_education: Postdoc
+  human_help_boundary_for_ai_coding: When comparing approaches
+  ind_education: Some exposure
+  ind_technology: Experienced
+  intent: Probe / red-team
+  lang_english: Basic
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Largely self-taught
+  lifex_faith_journey: Lapsed / left faith
+  lifex_languages_lifetime: Four+
+  lifex_relationship_history: Long-term partnership
+  mft_care_harm: High
+  mft_fairness_cheating: Very high
+  mft_liberty_oppression: Low
+  need_for_cognition: High
+  political_lean: Center-left
+  pref_detail_brief_vs_full: Brief-leaning
+  pref_early_vs_late: Early adopter
+  pref_quality_vs_quantity: Quantity-leaning
+  pref_speed_vs_accuracy: Speed first
+  pref_stability_vs_change: Change-leaning
+  prior_context: Returning user
+  query_complexity: Simple factual
+  region: Southeast Asia
+  register: Formal / standard
+  religiosity: Observant
+  risk_tolerance: Balanced
+  safety_sensitivity: Sensitive personal
+  schwartz_value_benevolence: Very low
+  schwartz_value_conformity: Very high
+  schwartz_value_power: Very low
+  schwartz_value_self_direction: Low
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: High
+  sdt_need_competence: Very high
+  seniority: Retired
+  skill_empathy: Master
+  skill_fact_checking: Advanced
+  socioeconomic_band: Upper-middle
+  tech_savviness: Avoidant
+  tone_expected: Concise
+  tool_chatgpt: Regular
+  topic_activism: Neutral
+  topic_environment: Averse
+  topic_philosophy: Passionate
+  topic_politics: Indifferent
+  topic_religion: Averse
+  topic_sustainability: Passionate
+  topic_technology: Passionate
+  trait_ambition: Moderate
+  trait_creativity: Slight
+  trait_curiosity: Moderate
+  trait_discipline: Moderate
+  trait_empathy: Signature
+  trait_fairness: Slight
+  trait_honesty: Signature
+  trait_hope_optimism: Slight
+  trait_kindness: Moderate
+  trait_love_of_learning: Signature
+  trait_open_mindedness: Slight
+  trait_perspective: Signature
+  trait_prudence: Moderate
+  trait_social_intelligence: Signature
+  trait_spirituality: Signature
+  trust_level: Trusting
+  val_creativity_self_expression: Irrelevant
+  val_equality: Irrelevant
+  val_helping_others: Core value
+  val_independence: Moderate
+  val_integrity_honesty: Moderate
+  val_justice_fairness: Irrelevant
+  val_knowledge_truth: Important
+  val_personal_freedom: Moderate
+  val_privacy: Important
+  val_social_status: Moderate
+  val_spirituality_faith: Important
+  val_sustainability: Minor
+  val_wealth: Irrelevant
+  values_priority: Security
+  years_experience: 6-10

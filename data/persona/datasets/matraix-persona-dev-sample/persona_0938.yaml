@@ -1,0 +1,141 @@
+persona_id: 0938
+version: '1.0'
+source: synthetic
+display_name: Ivan Kowalski
+dimensions:
+  age_bracket: 5-12
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_search_answers: Currently mostly AI-assisted
+  att_ai: Enthusiast
+  att_new_technology: Enthusiast
+  bfi2_domain_agreeableness: Very high
+  bfi2_facet_respectfulness: Low
+  big5_morality: Average
+  coding_agent_security_expectation: Requires strict security review
+  coding_agent_usage_frequency: Daily
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_learning_source: Peers / mentors
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Never used
+  coding_tool_ai_capability_importance: Low
+  coding_tool_alternative_sensitivity: Major concern
+  coding_tool_ethics_blocker: Hard blocker
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Major concern
+  cog_abstraction: Balanced
+  cog_ambiguity_tolerance: Very high
+  cog_assertiveness: Moderate
+  cog_attention_span: Very long
+  cog_big_picture_vs_detail: Both
+  cog_confidence_calibration: Well-calibrated
+  cog_conflict_approach: Accommodating
+  cog_curiosity: Moderate
+  cog_decision_speed: Agonizes
+  cog_detail_orientation: High
+  cog_directness: Indirect
+  cog_emoji_use: Rare
+  cog_emotional_expressiveness: Very high
+  cog_empathy_expression: Moderate
+  cog_feedback_receptiveness: Moderate
+  cog_formality: Very formal
+  cog_learning_pace: Average
+  cog_open_mindedness: Very high
+  cog_optimism: Moderate
+  cog_patience: Low
+  cog_perfectionism: Moderate
+  cog_politeness: Polite
+  cog_precision_of_language: Vague
+  cog_question_asking: Rarely asks
+  cog_risk_framing: Threat-focused
+  cog_skepticism: Moderate
+  cog_storytelling: Moderate
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Balanced
+  cog_visual_vs_verbal: Visual
+  cult_israel: Visited
+  cultural_background: Mixed / diaspora
+  decision_style: Deliberative
+  demo_children_count: None
+  demo_employment_status: Full-time
+  demo_generation: Gen Z
+  demo_home_language: Heritage language
+  demo_marital_status: Domestic partnership
+  demo_parental_status: New parent
+  demo_relationship_length: Under 1 year
+  demo_religion_affiliation: Sikh
+  developer_help_seeking_preference: Mixed strategy
+  domain: Public Sector
+  dominant_trait: High conscientiousness
+  english_proficiency: Basic (A1-A2)
+  expertise_gap: Teaching the model
+  fam_deep_learning: Familiar
+  fam_ethics: Expert
+  fam_machine_learning: Expert
+  fam_natural_language_processing: Proficient
+  future_developer_skill_belief: Debugging and diagnosis
+  gender_identity: Non-binary
+  highest_education: Some college
+  human_help_boundary_for_ai_coding: When comparing approaches
+  ind_technology: Experienced
+  intent: Verify a claim
+  interpersonal_communion_warmth: Very high
+  lang_english: Basic
+  life_stage: Mid-life
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Largely self-taught
+  lifex_faith_journey: Lapsed / left faith
+  lifex_formative_decade: 2000s
+  lifex_relationship_history: Long-term partnership
+  lstyle_work_schedule: Shift work
+  need_for_cognition: Very low
+  pref_detail_brief_vs_full: Just the gist
+  pref_early_vs_late: Bleeding edge
+  pref_quality_vs_quantity: Quantity first
+  pref_speed_vs_accuracy: Speed first
+  prior_context: Cold start
+  region: North America
+  register: Regional dialect
+  religiosity: Devout
+  risk_tolerance: Balanced
+  safety_sensitivity: Sensitive personal
+  schwartz_value_self_direction: Average
+  schwartz_value_stimulation: Low
+  sdt_need_autonomy: Average
+  sdt_need_competence: Very low
+  seniority: Manager
+  skill_empathy: Master
+  skill_fact_checking: Beginner
+  socioeconomic_band: Upper-middle
+  tech_savviness: Digital native
+  tone_expected: Playful
+  tool_chatgpt: Regular
+  tool_claude: Occasional
+  topic_languages: Indifferent
+  topic_mindfulness: Neutral
+  topic_productivity: Indifferent
+  topic_religion: Passionate
+  topic_self_improvement: Neutral
+  topic_technology: Interested
+  trait_adaptability: Absent
+  trait_curiosity: Strong
+  trait_discipline: Signature
+  trait_empathy: Signature
+  trait_fairness: Strong
+  trait_humility: Moderate
+  trait_kindness: Absent
+  trait_love_of_learning: Signature
+  trait_open_mindedness: Signature
+  trait_prudence: Absent
+  trait_self_regulation: Slight
+  trait_social_intelligence: Signature
+  trust_level: Verifying
+  val_equality: Moderate
+  val_fun_enjoyment: Irrelevant
+  val_helping_others: Irrelevant
+  val_integrity_honesty: Important
+  val_justice_fairness: Minor
+  val_knowledge_truth: Irrelevant
+  val_personal_growth: Core value
+  values_priority: Community
+  years_experience: 3-5

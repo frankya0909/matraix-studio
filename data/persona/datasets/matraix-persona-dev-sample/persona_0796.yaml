@@ -1,0 +1,54 @@
+persona_id: 0796
+version: '1.0'
+source: synthetic
+display_name: Amara Okafor
+dimensions:
+  age_bracket: 18-24
+  att_homeownership: Positive
+  att_online_reviews: Opposed
+  cog_abstraction: Concrete
+  cog_ambiguity_tolerance: High
+  cog_assertiveness: High
+  cog_big_picture_vs_detail: Big-picture
+  cog_confidence_calibration: Underconfident
+  cog_conflict_approach: Compromising
+  cog_curiosity: Low
+  cog_decision_speed: Snap decisions
+  cog_detail_orientation: Low
+  cog_directness: Indirect
+  cog_emotional_expressiveness: Very high
+  cog_empathy_expression: Moderate
+  cog_formality: Very formal
+  cog_humor: Playful
+  cog_numeracy_comfort: Moderate
+  cog_open_mindedness: Moderate
+  cog_optimism: Low
+  cog_patience: Moderate
+  cog_perfectionism: High
+  cog_politeness: Neutral
+  cog_question_asking: Asks constantly
+  cog_risk_framing: Threat-focused
+  cog_skepticism: Moderate
+  cog_storytelling: Low
+  cog_use_of_jargon: Heavy
+  cog_visual_vs_verbal: Strongly verbal
+  decision_style: Directive
+  domain: Agriculture
+  dominant_trait: High extraversion
+  dospert_ethical_risk_tolerance: Very high
+  dospert_social_risk_tolerance: Average
+  gender_identity: Woman
+  health_caregiver_status: Not a caregiver
+  life_stage: Career change
+  lifex_health_journey: Manages chronic condition
+  lifex_parenting_journey: No children
+  lstyle_household_size: 3-4 people
+  major_life_events: Bereavement
+  need_for_closure: Very low
+  pref_quality_vs_quantity: Quantity first
+  region: Latin America
+  risk_tolerance: Risk-averse
+  socioeconomic_band: Middle
+  tech_savviness: Digital native
+  topic_tea: Neutral
+  values_priority: Autonomy

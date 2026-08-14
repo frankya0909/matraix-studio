@@ -1,0 +1,140 @@
+persona_id: '0451'
+version: '1.0'
+source: synthetic
+display_name: Rizal Putra
+dimensions:
+  age_bracket: 45-54
+  cult_united_states: Lived there
+  cult_vietnam: Studied
+  cultural_background: Individualist (Western)
+  demo_citizenship_status: Permanent resident
+  demo_employment_status: Homemaker
+  demo_generation: Gen Alpha
+  dev_professional_status: Student developer
+  domain: Engineering
+  domain_characteristics: Skeptic / critic
+  dominant_trait: 'null'
+  english_proficiency: Basic (A1-A2)
+  gender_identity: Man
+  highest_education: Vocational / cert
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: Veteran
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_education: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: Veteran
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: Veteran
+  ind_hospitality: None
+  ind_insurance: Veteran
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: Veteran
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: Veteran
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: Experienced
+  ind_shipping: Veteran
+  ind_sports: Experienced
+  ind_technology: Experienced
+  ind_telecommunications: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  institution_tier: Self-taught
+  lang_english: Fluent
+  life_stage: Student
+  lifex_career_path_shape: Multiple pivots
+  lifex_cultural_exposure: Lived across cultures
+  lifex_education_journey: Dropped out
+  lifex_entrepreneurship_history: Side hustle
+  lifex_financial_trajectory: Inherited wealth
+  lifex_formative_decade: 1980s
+  lifex_geographic_mobility: Moved nationally
+  lifex_immigration_generation: Returnee / repatriate
+  lifex_languages_lifetime: Polyglot
+  lifex_military_history: Never served
+  lifex_public_recognition: Industry-recognized
+  lifex_travel_breadth: Lived abroad
+  lstyle_exercise_freq: Rarely
+  lstyle_work_schedule: Freelance
+  major_life_events: None notable
+  multilingualism: Bilingual
+  pref_competition_vs_collab: Competitive
+  pref_team_vs_solo: Mixed
+  pref_work_location: Hybrid
+  primary_language: Spanish
+  region: Latin America
+  register: Formal / standard
+  risk_tolerance: Risk-tolerant
+  schwartz_value_achievement: Low
+  sdt_need_competence: Low
+  seniority: Director
+  socioeconomic_band: Lower-middle
+  sport_basketball: Casual
+  topic_fitness: Indifferent
+  topic_sports: Averse
+  trait_adaptability: 'null'
+  trait_ambition: 'null'
+  trait_appreciation_of_beauty: Absent
+  trait_bravery: 'null'
+  trait_capacity_for_love: 'null'
+  trait_competitiveness: 'null'
+  trait_creativity: 'null'
+  trait_curiosity: 'null'
+  trait_discipline: 'null'
+  trait_empathy: 'null'
+  trait_fairness: 'null'
+  trait_forgiveness: 'null'
+  trait_generosity: Absent
+  trait_gratitude: 'null'
+  trait_honesty: 'null'
+  trait_hope_optimism: 'null'
+  trait_humility: Slight
+  trait_kindness: Signature
+  trait_leadership: 'null'
+  trait_love_of_learning: 'null'
+  trait_loyalty: 'null'
+  trait_open_mindedness: 'null'
+  trait_perseverance: Moderate
+  trait_perspective: 'null'
+  trait_playfulness: 'null'
+  trait_prudence: 'null'
+  trait_resilience: 'null'
+  trait_self_regulation: 'null'
+  trait_social_intelligence: 'null'
+  trait_spirituality: 'null'
+  trait_teamwork: 'null'
+  trait_zest: 'null'
+  urbanicity: Small town
+  val_achievement: Important
+  val_career_success: Moderate
+  val_health: Minor
+  values_priority: Novelty
+  years_experience: 20+

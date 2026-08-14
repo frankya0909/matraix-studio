@@ -1,0 +1,64 @@
+persona_id: '0722'
+version: '1.0'
+source: synthetic
+display_name: Arif Hassan
+dimensions:
+  age_bracket: 85+
+  att_ai: Skeptical
+  att_new_technology: Opposed
+  att_open_source: Positive
+  code_dependencies_approach: Use framework defaults
+  code_modularity_preference: Monolithic / simple structure
+  code_type_system_orientation: Dynamic typing preference
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_usage_frequency: Not yet but interested
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Daily
+  demo_employment_status: Full-time
+  demo_generation: Gen Alpha
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Professional developer
+  dev_role_archetype: Data / ML developer
+  domain: Manufacturing
+  domain_characteristics: Hobbyist
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: Familiar
+  fam_computer_networking: Expert
+  fam_databases: Expert
+  fam_devops: Proficient
+  fam_operating_systems: Familiar
+  gender_identity: Man
+  highest_education: Secondary
+  ind_technology: Some exposure
+  lang_english: Native
+  life_stage: Early career
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Returned as adult
+  lifex_formative_decade: 2000s
+  prog_javascript: Proficient
+  region: Eastern Europe
+  risk_tolerance: Risk-tolerant
+  role_function: HR
+  skill_coding: Intermediate
+  skill_public_speaking: Beginner
+  skill_writing: Intermediate
+  socioeconomic_band: Middle
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tech_savviness: Reluctant
+  tool_aws: Regular
+  tool_azure: Never used
+  tool_chatgpt: Never used
+  tool_jetbrains_ides: Regular
+  tool_jira: Never used
+  tool_kubernetes: Never used
+  tool_microsoft_teams: Tried it
+  tool_notion: Tried it
+  tool_vs_code: Regular
+  tool_zoom: Never used
+  trait_adaptability: Absent
+  trait_love_of_learning: Absent
+  values_priority: Tradition
+  years_experience: 11-20

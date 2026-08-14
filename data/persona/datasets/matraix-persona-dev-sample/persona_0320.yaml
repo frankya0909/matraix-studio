@@ -1,0 +1,89 @@
+persona_id: '0320'
+version: '1.0'
+source: synthetic
+display_name: Li Wei Chen
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Plans partial AI use
+  ai_task_testing: Plans mostly AI use
+  att_ai: Opposed
+  att_open_source: Neutral
+  code_comment_style: No comments
+  codebase_onboarding_style: Reads architecture / docs first
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Weekly
+  debugging_strategy: Trial-and-error
+  demo_employment_status: Unemployed
+  demo_generation: Gen Z
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Data / ML developer
+  domain: Public Sector
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: Expert
+  fam_data_science: Expert
+  fam_databases: Familiar
+  fam_devops: Proficient
+  fam_machine_learning: Familiar
+  fam_operating_systems: Aware
+  fam_statistics: Familiar
+  gender_identity: Self-described
+  highest_education: Secondary
+  life_stage: Student
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Advanced degrees
+  lstyle_commute_mode: Public transit
+  lstyle_device_ecosystem: Mixed
+  need_for_cognition: Very high
+  open_source_activity_level: Maintainer / core contributor
+  peeve_being_interrupted: Neutral
+  prog_bash: Proficient
+  prog_lua: Proficient
+  prog_python: Expert
+  prog_r: Familiar
+  prog_rust: Familiar
+  prog_sql: Expert
+  region: Oceania
+  risk_tolerance: Risk-seeking
+  role_function: Research
+  sdt_need_autonomy: Very low
+  sdt_need_competence: High
+  sdt_need_relatedness: Average
+  skill_code_review: Intermediate
+  skill_coding: Intermediate
+  skill_data_analysis: Master
+  skill_debugging: Advanced
+  skill_problem_solving: Beginner
+  socioeconomic_band: Middle
+  stackoverflow_usage_pattern: Rare use
+  subject_specialty: Electrical work
+  tech_savviness: Avoidant
+  tool_aws: Tried it
+  tool_chatgpt: Regular
+  tool_microsoft_teams: Occasional
+  tool_python: Power user
+  tool_r: Power user
+  tool_slack: Regular
+  tool_sql: Power user
+  tool_trello: Never used
+  tool_vim: Power user
+  tool_zoom: Occasional
+  topic_productivity: Interested
+  topic_self_improvement: Neutral
+  trait_adaptability: Signature
+  trait_curiosity: Slight
+  trait_love_of_learning: Moderate
+  val_achievement: Minor
+  val_knowledge_truth: Important
+  val_personal_growth: Minor
+  values_priority: Security
+  years_experience: 6-10

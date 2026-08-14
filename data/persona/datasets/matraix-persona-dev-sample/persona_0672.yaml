@@ -1,0 +1,89 @@
+persona_id: '0672'
+version: '1.0'
+source: synthetic
+display_name: Clara Müller
+dimensions:
+  age_bracket: 45-54
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Currently mostly AI-assisted
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_testing: Does not plan AI use
+  att_ai: Neutral
+  att_open_source: Skeptical
+  code_comment_style: No comments
+  codebase_onboarding_style: Asks teammates / AI for map
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Never used
+  debugging_strategy: Read code / traces first
+  demo_employment_status: Full-time
+  demo_generation: Millennial
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Professional developer
+  dev_role_archetype: DevOps / SRE / infrastructure
+  domain: Education
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Expert
+  fam_data_science: Familiar
+  fam_databases: Proficient
+  fam_devops: Familiar
+  fam_machine_learning: Aware
+  fam_operating_systems: Expert
+  fam_statistics: Aware
+  gender_identity: Self-described
+  highest_education: Primary
+  life_stage: Mid-life
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Vocational / trade
+  lstyle_commute_mode: Remote
+  lstyle_device_ecosystem: Linux
+  need_for_cognition: Average
+  open_source_activity_level: Occasional contributor
+  peeve_being_interrupted: Fine
+  prog_bash: Proficient
+  prog_lua: Familiar
+  prog_python: Expert
+  prog_r: Proficient
+  prog_rust: Expert
+  prog_sql: Proficient
+  region: Southeast Asia
+  risk_tolerance: Risk-averse
+  role_function: Product
+  sdt_need_autonomy: High
+  sdt_need_competence: Very low
+  sdt_need_relatedness: Average
+  skill_code_review: Advanced
+  skill_coding: Intermediate
+  skill_data_analysis: Master
+  skill_debugging: Master
+  skill_problem_solving: Advanced
+  socioeconomic_band: Upper-middle
+  stackoverflow_usage_pattern: Weekly reference
+  subject_specialty: Urban planning
+  tech_savviness: Avoidant
+  tool_aws: Tried it
+  tool_chatgpt: Occasional
+  tool_microsoft_teams: Occasional
+  tool_python: Regular
+  tool_r: Never used
+  tool_slack: Tried it
+  tool_sql: Tried it
+  tool_trello: Occasional
+  tool_vim: Tried it
+  tool_zoom: Never used
+  topic_productivity: Neutral
+  topic_self_improvement: Passionate
+  trait_adaptability: Strong
+  trait_curiosity: Signature
+  trait_love_of_learning: Strong
+  val_achievement: Minor
+  val_knowledge_truth: Moderate
+  val_personal_growth: Important
+  values_priority: Achievement
+  years_experience: 3-5

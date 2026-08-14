@@ -1,0 +1,84 @@
+persona_id: 0836
+version: '1.0'
+source: synthetic
+display_name: Karim Nasser
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Plans mostly AI use
+  ai_task_data_generation_analytics: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_refactoring: Currently mostly AI-assisted
+  ai_task_search_answers: Plans mostly AI use
+  ai_task_testing: Plans mostly AI use
+  att_ai: Neutral
+  att_rapid_change: Skeptical
+  code_error_handling: Minimal error handling
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_failure_tolerance: Very low tolerance
+  coding_agent_usage_frequency: Monthly or infrequent
+  coding_agent_workflow_impact: Small targeted improvement
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  cog_learning_pace: Fast
+  cog_question_asking: Asks often
+  demo_employment_status: Full-time
+  demo_generation: Gen Z
+  demo_household_income: $25k-50k
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Front-end developer
+  developer_help_seeking_preference: Mixed strategy
+  domain: Public Sector
+  domain_characteristics: Educator
+  dominant_trait: Balanced
+  emotional_state: Excited
+  fam_cloud_infrastructure: Proficient
+  fam_data_science: Expert
+  fam_databases: Familiar
+  fam_machine_learning: Aware
+  fam_operating_systems: Expert
+  gender_identity: Self-described
+  highest_education: Secondary
+  ind_technology: Some exposure
+  institution_tier: Top-tier research
+  life_stage: Empty nester
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Traditional track
+  lstyle_commute_mode: Public transit
+  pref_speed_vs_accuracy: Speed first
+  pref_team_vs_solo: Solo-leaning
+  prog_bash: Expert
+  prog_python: Familiar
+  region: Oceania
+  risk_tolerance: Risk-averse
+  role_function: Teaching
+  skill_coding: Advanced
+  skill_data_analysis: Intermediate
+  skill_problem_solving: Master
+  skill_research: Master
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Weekly reference
+  subject_specialty: Cardiology
+  tool_jira: Power user
+  tool_microsoft_teams: Regular
+  tool_python: Occasional
+  topic_productivity: Neutral
+  topic_self_improvement: Passionate
+  trait_adaptability: Strong
+  trait_love_of_learning: Moderate
+  val_achievement: Important
+  val_independence: Core value
+  val_knowledge_truth: Important
+  val_personal_growth: Important
+  values_priority: Community
+  years_experience: 11-20

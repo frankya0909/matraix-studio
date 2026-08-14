@@ -1,0 +1,55 @@
+persona_id: 0239
+version: '1.0'
+source: synthetic
+display_name: Layla Haddad
+dimensions:
+  academic_field: Law
+  age_bracket: 5-12
+  att_ai: Skeptical
+  codebase_onboarding_style: Starts from tests
+  coding_agent_adoption_barrier: Accuracy / reliability concerns
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  company_size: SMB (50-500)
+  debugging_strategy: Reproduce first
+  demo_employment_status: Part-time
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Professional developer
+  dev_role_archetype: Security engineer
+  domain: Business & Management
+  domain_characteristics: Practitioner
+  dominant_trait: High conscientiousness
+  fam_compilers: Aware
+  fam_databases: Expert
+  fam_devops: Proficient
+  fam_operating_systems: Aware
+  gender_identity: Woman
+  highest_education: Postdoc
+  ind_technology: Veteran
+  lang_english: Fluent
+  life_stage: Career change
+  lifex_education_journey: Returned as adult
+  lstyle_commute_mode: Walk
+  lstyle_device_ecosystem: Android/Google
+  lstyle_primary_messenger: iMessage
+  pref_early_vs_late: Early adopter
+  pref_team_vs_solo: Strongly team
+  prog_sql: Familiar
+  region: East Asia
+  risk_tolerance: Cautious
+  role_function: Engineering
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Never used
+  tool_chatgpt: Tried it
+  tool_jetbrains_ides: Regular
+  tool_jira: Regular
+  tool_notion: Occasional
+  tool_python: Power user
+  tool_slack: Never used
+  tool_zoom: Tried it
+  trait_love_of_learning: Moderate
+  values_priority: Security
+  years_experience: 6-10

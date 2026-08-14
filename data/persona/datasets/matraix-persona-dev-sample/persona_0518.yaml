@@ -1,0 +1,72 @@
+persona_id: 0518
+version: '1.0'
+source: synthetic
+display_name: Liam Murphy
+dimensions:
+  age_bracket: 55-64
+  att_ai: Skeptical
+  att_new_technology: Skeptical
+  code_dependencies_approach: Use framework defaults
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Never used
+  company_size: NGO
+  demo_employment_status: Student
+  demo_generation: Gen Alpha
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Back-end developer
+  domain: Software & AI
+  domain_characteristics: Student
+  dominant_trait: High neuroticism
+  fam_cloud_infrastructure: Expert
+  fam_compilers: Proficient
+  fam_databases: Expert
+  fam_devops: Expert
+  fam_game_development: Expert
+  fam_operating_systems: Familiar
+  gender_identity: Man
+  highest_education: Primary
+  life_stage: Retirement
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Returned as adult
+  pref_speed_vs_accuracy: Accuracy first
+  prog_assembly: Expert
+  prog_clojure: None
+  prog_cobol: None
+  prog_dart: None
+  prog_elixir: None
+  prog_erlang: None
+  prog_f: None
+  prog_fortran: None
+  prog_graphql: None
+  prog_haskell: None
+  prog_julia: None
+  prog_kotlin: None
+  prog_lua: None
+  prog_matlab: None
+  prog_objective_c: Familiar
+  prog_ocaml: Proficient
+  prog_perl: Expert
+  prog_php: None
+  prog_r: None
+  prog_ruby: None
+  prog_scala: Proficient
+  prog_solidity: None
+  prog_swift: None
+  region: Latin America
+  risk_tolerance: Risk-tolerant
+  role_function: Research
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Does not participate
+  stackoverflow_usage_pattern: Weekly reference
+  tool_azure: Power user
+  tool_chatgpt: Never used
+  tool_docker: Tried it
+  tool_jupyter: Occasional
+  tool_unity: Tried it
+  trait_adaptability: Moderate
+  trait_love_of_learning: Slight
+  values_priority: Tradition
+  years_experience: 0-2

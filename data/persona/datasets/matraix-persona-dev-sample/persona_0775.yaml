@@ -1,0 +1,87 @@
+persona_id: '0775'
+version: '1.0'
+source: synthetic
+display_name: Siti Rahman
+dimensions:
+  age_bracket: 55-64
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Currently mostly AI-assisted
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Plans partial AI use
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Skeptical
+  att_new_technology: Skeptical
+  att_open_source: Positive
+  codebase_onboarding_style: Reads architecture / docs first
+  coding_agent_tool_integration_preference: No strong preference
+  coding_agent_usage_frequency: Experimental only
+  coding_agent_workflow_impact: Negative / slowdown
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_usage_frequency: Never used
+  coding_tool_alternative_sensitivity: Minor concern
+  coding_tool_obsolescence_blocker: Not a concern
+  coding_tool_open_source_importance: Moderate
+  coding_tool_security_privacy_blocker: Not a concern
+  company_size: Solo / freelance
+  demo_employment_status: Full-time
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Professional developer
+  dev_role_archetype: Data / ML developer
+  dev_toolchain_complexity: Focused small stack
+  domain: Education
+  domain_characteristics: Educator
+  dominant_trait: High neuroticism
+  fam_cloud_infrastructure: Aware
+  fam_computer_networking: Familiar
+  fam_databases: Aware
+  fam_devops: Proficient
+  fam_machine_learning: Expert
+  fam_operating_systems: Aware
+  future_developer_skill_belief: Ethical judgment
+  gender_identity: Man
+  highest_education: Secondary
+  lang_english: Conversational
+  learning_style: Reading / writing
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Just starting
+  lstyle_device_ecosystem: Mixed
+  need_for_cognition: Very high
+  pref_speed_vs_accuracy: Speed first
+  prog_typescript: None
+  region: Latin America
+  risk_tolerance: Risk-seeking
+  role_function: HR
+  sdt_need_autonomy: Very high
+  sdt_need_competence: Low
+  sdt_need_relatedness: Very high
+  skill_time_management: Intermediate
+  socioeconomic_band: Upper-middle
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tech_savviness: Comfortable
+  tool_chatgpt: Regular
+  tool_github_copilot: Regular
+  tool_jetbrains_ides: Regular
+  tool_jira: Tried it
+  tool_microsoft_teams: Tried it
+  tool_python: Occasional
+  tool_trello: Regular
+  tool_vs_code: Occasional
+  tool_zoom: Tried it
+  topic_productivity: Neutral
+  topic_self_improvement: Indifferent
+  topic_technology: Interested
+  trait_adaptability: Slight
+  trait_curiosity: Absent
+  trait_love_of_learning: Signature
+  val_knowledge_truth: Important
+  val_personal_growth: Irrelevant
+  values_priority: Novelty
+  years_experience: 11-20

@@ -1,0 +1,147 @@
+persona_id: '0740'
+version: '1.0'
+source: synthetic
+display_name: Anika Das
+dimensions:
+  acad_biology: Interested
+  acad_environmental_science: Interested
+  acad_philosophy: Averse
+  age_bracket: 65-74
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Plans partial AI use
+  ai_task_search_answers: Currently partially AI-assisted
+  ai_task_testing: Plans partial AI use
+  att_ai: Neutral
+  att_new_technology: Skeptical
+  att_veganism: Enthusiast
+  bfi2_domain_agreeableness: High
+  bfi2_domain_open_mindedness: Average
+  bfi2_facet_compassion: Average
+  bfi2_facet_respectfulness: Average
+  bfi2_facet_responsibility: Low
+  big5_altruism: Average
+  big5_liberalism: Low
+  big5_morality: Very high
+  big5_sympathy: Very high
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Weekly
+  coding_tool_ai_capability_importance: Not a factor
+  coding_tool_ethics_blocker: Minor concern
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Moderate concern
+  cog_abstraction: Abstract
+  cog_assertiveness: Very high
+  cog_big_picture_vs_detail: Detail
+  cog_curiosity: High
+  cog_detail_orientation: Low
+  cog_directness: Blunt
+  cog_emoji_use: Rare
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: Low
+  cog_formality: Formal
+  cog_open_mindedness: Moderate
+  cog_optimism: Low
+  cog_politeness: Very polite
+  cog_precision_of_language: Very precise
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Low
+  cog_storytelling: High
+  cog_use_of_jargon: Heavy
+  cog_verbosity: Concise
+  cuis_seafood: Neutral
+  cuis_vegan: Neutral
+  cuis_vegetarian: Avoid
+  cult_united_kingdom: Unfamiliar
+  cultural_background: South Asian
+  demo_children_count: 1 child
+  demo_employment_status: Gig / freelance
+  demo_ethnicity_broad: Middle Eastern
+  demo_generation: Boomer
+  demo_home_language: Same as primary
+  demo_marital_status: Domestic partnership
+  demo_parental_status: Parent of minors
+  demo_relationship_length: 15+ years
+  demo_religion_affiliation: Spiritual but unaffiliated
+  domain: Agriculture
+  dominant_trait: Balanced
+  english_proficiency: Intermediate (B1-B2)
+  expertise_gap: Novice asking expert
+  fam_deep_learning: Familiar
+  fam_ecology: Expert
+  fam_ethics: Proficient
+  fam_machine_learning: Familiar
+  fam_natural_language_processing: Aware
+  fam_nutrition: Aware
+  future_developer_skill_belief: Communication and collaboration
+  gender_identity: Man
+  health_caregiver_status: Both
+  health_dietary_restriction: Religious
+  highest_education: Secondary
+  human_help_boundary_for_ai_coding: When context is hard to explain
+  ind_fitness_wellness: Experienced
+  ind_food_beverage: Some exposure
+  ind_nonprofit: Veteran
+  ind_technology: Some exposure
+  intent: Learn / explain
+  interpersonal_communion_warmth: Very high
+  lang_english: Fluent
+  life_stage: Empty nester
+  lifex_education_journey: Advanced degrees
+  lifex_faith_journey: Lifelong faith
+  lifex_formative_decade: 1980s
+  lifex_parenting_journey: Grown children
+  lifex_relationship_history: Limited
+  lstyle_diet_type: Vegetarian
+  mft_care_harm: Average
+  need_for_cognition: Average
+  primary_language: Spanish
+  prior_context: Returning user
+  query_complexity: Ambiguous / underspecified
+  region: Southeast Asia
+  register: Formal / standard
+  religiosity: Secular
+  risk_tolerance: Risk-averse
+  safety_sensitivity: Dual-use
+  schwartz_value_benevolence: Very high
+  schwartz_value_security: Low
+  schwartz_value_universalism: Very high
+  seniority: Retired
+  socioeconomic_band: Lower-middle
+  tech_savviness: Reluctant
+  tool_chatgpt: Regular
+  topic_activism: Interested
+  topic_environment: Interested
+  topic_parenting: Averse
+  topic_pets: Interested
+  topic_philosophy: Interested
+  topic_religion: Indifferent
+  topic_sustainability: Averse
+  topic_technology: Interested
+  trait_capacity_for_love: Absent
+  trait_empathy: Absent
+  trait_fairness: Signature
+  trait_hope_optimism: Signature
+  trait_kindness: Slight
+  trait_open_mindedness: Slight
+  trait_perspective: Moderate
+  val_equality: Irrelevant
+  val_family: Important
+  val_helping_others: Irrelevant
+  val_integrity_honesty: Core value
+  val_justice_fairness: Irrelevant
+  val_knowledge_truth: Moderate
+  val_security_stability: Irrelevant
+  val_spirituality_faith: Minor
+  val_sustainability: Core value
+  values_priority: Community
+  years_experience: 11-20

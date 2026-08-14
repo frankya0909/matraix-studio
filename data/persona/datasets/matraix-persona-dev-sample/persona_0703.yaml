@@ -1,0 +1,71 @@
+persona_id: '0703'
+version: '1.0'
+source: synthetic
+display_name: Emma Dubois
+dimensions:
+  age_bracket: 55-64
+  att_ai: Positive
+  att_new_technology: Enthusiast
+  att_open_source: Neutral
+  code_function_length: Varies by context
+  codebase_onboarding_style: Reads architecture / docs first
+  coding_agent_usage_frequency: Daily
+  coding_ai_job_threat_perception: Serious threat concern
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Never used
+  cog_reading_vs_watching: Strongly prefers video
+  company_size: Startup (<50)
+  demo_employment_status: Full-time
+  demo_generation: Gen Alpha
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Learning to code
+  dev_role_archetype: Full-stack developer
+  domain: Arts & Humanities
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High extraversion
+  dospert_ethical_risk_tolerance: Average
+  emotional_state: Anxious
+  fam_cloud_infrastructure: Aware
+  fam_databases: Expert
+  fam_devops: Proficient
+  fam_operating_systems: Proficient
+  gender_identity: Self-described
+  highest_education: Some college
+  human_help_boundary_for_ai_coding: When context is hard to explain
+  ind_retail: Experienced
+  lang_english: Conversational
+  learning_style: Auditory
+  life_stage: Student
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Dropped out
+  lstyle_commute_mode: Remote
+  mft_care_harm: Very low
+  mft_fairness_cheating: Very low
+  mft_liberty_oppression: Very high
+  open_source_activity_level: No coding activity
+  pref_speed_vs_accuracy: Speed first
+  region: East Asia
+  risk_tolerance: Balanced
+  role_function: Finance
+  schwartz_value_achievement: High
+  schwartz_value_self_direction: Very high
+  sdt_need_autonomy: Average
+  sdt_need_competence: Very high
+  sdt_need_relatedness: High
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Asks questions
+  stackoverflow_usage_pattern: Rare use
+  tool_chatgpt: Regular
+  tool_jira: Regular
+  tool_microsoft_teams: Occasional
+  tool_notion: Regular
+  tool_python: Occasional
+  tool_slack: Tried it
+  trait_adaptability: Signature
+  trait_teamwork: Strong
+  val_achievement: Moderate
+  val_community: Important
+  val_knowledge_truth: Core value
+  values_priority: Achievement
+  years_experience: 20+

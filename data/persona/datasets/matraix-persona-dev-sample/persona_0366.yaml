@@ -1,0 +1,270 @@
+persona_id: '0366'
+version: '1.0'
+source: synthetic
+display_name: Karim Nasser
+dimensions:
+  age_bracket: 55-64
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Not applicable
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Not applicable
+  ai_task_project_planning: Not applicable
+  ai_task_refactoring: Not applicable
+  ai_task_search_answers: Not applicable
+  ai_task_testing: Does not plan AI use
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  cult_argentina: Visited
+  cult_australia: Studied
+  cult_bangladesh: Studied
+  cult_brazil: Native
+  cult_canada: Studied
+  cult_china: Native
+  cult_egypt: Visited
+  cult_ethiopia: Visited
+  cult_france: Lived there
+  cult_germany: Lived there
+  cult_greece: Lived there
+  cult_india: Lived there
+  cult_indonesia: Native
+  cult_iran: Visited
+  cult_israel: Visited
+  cult_italy: Visited
+  cult_japan: Native
+  cult_kenya: Native
+  cult_malaysia: Unfamiliar
+  cult_mexico: Studied
+  cult_netherlands: Native
+  cult_new_zealand: Studied
+  cult_nigeria: Unfamiliar
+  cult_pakistan: Studied
+  cult_philippines: Studied
+  cult_poland: Lived there
+  cult_portugal: Lived there
+  cult_russia: Lived there
+  cult_saudi_arabia: Unfamiliar
+  cult_singapore: Unfamiliar
+  cult_south_africa: Unfamiliar
+  cult_south_korea: Lived there
+  cult_spain: Native
+  cult_sweden: Unfamiliar
+  cult_thailand: Visited
+  cult_turkey: Lived there
+  cult_uae: Unfamiliar
+  cult_united_kingdom: Studied
+  cult_united_states: Studied
+  cult_vietnam: Native
+  cultural_background: South Asian
+  demo_ethnicity_broad: White / European
+  demo_generation: Boomer
+  dev_professional_status: Student developer
+  domain: Social Sciences
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High extraversion
+  fam_agronomy: None
+  fam_anthropology: None
+  fam_archaeology: None
+  fam_architecture: None
+  fam_art_history: None
+  fam_brand_marketing: None
+  fam_cloud_infrastructure: None
+  fam_cognitive_science: None
+  fam_comparative_literature: None
+  fam_compilers: None
+  fam_computer_graphics: None
+  fam_computer_networking: None
+  fam_computer_vision: None
+  fam_cryptography: None
+  fam_cybersecurity: None
+  fam_databases: None
+  fam_devops: Familiar
+  fam_distributed_systems: None
+  fam_epidemiology: None
+  fam_ethics: None
+  fam_film_studies: None
+  fam_game_development: None
+  fam_graphic_design: None
+  fam_history: None
+  fam_horticulture: None
+  fam_human_computer_interaction: None
+  fam_industrial_design: None
+  fam_international_relations: Familiar
+  fam_journalism: Proficient
+  fam_landscape_design: None
+  fam_linguistics: None
+  fam_music_theory: None
+  fam_natural_language_processing: None
+  fam_nursing: None
+  fam_nutrition: None
+  fam_operating_systems: None
+  fam_performance_marketing: None
+  fam_pharmacology: None
+  fam_philosophy: None
+  fam_psychology: None
+  fam_public_health: None
+  fam_public_relations: None
+  fam_sales_engineering: None
+  fam_seo: None
+  fam_sociology: None
+  fam_sports_science: None
+  fam_typography: None
+  fam_urban_planning: None
+  fam_ux_research: None
+  fam_veterinary_medicine: None
+  gender_identity: Woman
+  github_contribution_mode: No coding activity
+  ind_accounting: None
+  ind_advertising: Experienced
+  ind_aerospace: None
+  ind_agriculture: Some exposure
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_energy: None
+  ind_entertainment: Veteran
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: Experienced
+  ind_food_beverage: Experienced
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: Experienced
+  ind_music: None
+  ind_nonprofit: Experienced
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: Experienced
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: Veteran
+  ind_technology: Veteran
+  ind_telecommunications: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  issue_engagement_style: No coding activity
+  lang_croatian: Conversational
+  life_stage: Early career
+  lifex_adversity_level: 'null'
+  lifex_career_path_shape: Pivoted once
+  lifex_childhood_environment: Frequently uprooted
+  lifex_cultural_exposure: Third-culture kid
+  lifex_education_journey: 'null'
+  lifex_entrepreneurship_history: 'null'
+  lifex_faith_journey: 'null'
+  lifex_financial_trajectory: 'null'
+  lifex_formative_decade: 1990s
+  lifex_geographic_mobility: Serial relocator
+  lifex_health_journey: No major events
+  lifex_hometown_tie: 'null'
+  lifex_immigration_generation: Second-generation
+  lifex_languages_lifetime: 'null'
+  lifex_loss_experience: 'null'
+  lifex_military_history: 'null'
+  lifex_parenting_journey: 'null'
+  lifex_public_recognition: Private life
+  lifex_relationship_history: 'null'
+  lifex_service_history: None
+  lifex_travel_breadth: Lived abroad
+  lifex_turning_point: No single one
+  lstyle_exercise_freq: Weekly
+  major_life_events: None notable
+  need_for_cognition: Very low
+  open_source_activity_level: Private-only developer
+  pr_collaboration_style: No coding activity
+  pref_competition_vs_collab: Balanced
+  pref_team_vs_solo: Team-leaning
+  primary_language: Hindi
+  region: Southeast Asia
+  release_maintenance_orientation: No coding activity
+  risk_tolerance: Balanced
+  schwartz_value_achievement: High
+  schwartz_value_benevolence: Low
+  schwartz_value_conformity: Very high
+  schwartz_value_hedonism: Low
+  schwartz_value_power: High
+  schwartz_value_security: Low
+  schwartz_value_self_direction: High
+  schwartz_value_stimulation: Very high
+  schwartz_value_tradition: Low
+  schwartz_value_universalism: Very high
+  sdt_need_autonomy: High
+  sdt_need_competence: Low
+  sdt_need_relatedness: Average
+  socioeconomic_band: Middle
+  sport_american_football: None
+  sport_archery: None
+  sport_badminton: None
+  sport_baseball: None
+  sport_basketball: None
+  sport_bowling: None
+  sport_boxing: None
+  sport_climbing: None
+  sport_cricket: None
+  sport_crossfit: None
+  sport_cycling: None
+  sport_darts: None
+  sport_equestrian: None
+  sport_esports: None
+  sport_fencing: None
+  sport_golf: None
+  sport_gymnastics: None
+  sport_hockey: None
+  sport_martial_arts: None
+  sport_mma: None
+  sport_pilates: None
+  sport_rowing: None
+  sport_rugby: None
+  sport_running: None
+  sport_sailing: None
+  sport_skateboarding: None
+  sport_skiing: None
+  sport_snowboarding: None
+  sport_soccer: None
+  sport_squash: None
+  sport_surfing: None
+  sport_swimming: None
+  sport_table_tennis: None
+  sport_tennis: None
+  sport_track_field: None
+  sport_triathlon: None
+  sport_volleyball: None
+  sport_weightlifting: Follow
+  sport_wrestling: Follow
+  sport_yoga: None
+  topic_fitness: Interested
+  topic_sports: Indifferent
+  val_achievement: Moderate
+  val_career_success: Core value
+  val_community: Irrelevant
+  val_health: Moderate
+  val_loyalty: Irrelevant
+  val_patriotism: Important
+  val_personal_growth: Minor
+  val_recognition: Core value
+  val_social_status: Core value
+  values_priority: Autonomy

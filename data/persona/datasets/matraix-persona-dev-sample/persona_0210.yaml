@@ -1,0 +1,161 @@
+persona_id: '0210'
+version: '1.0'
+source: synthetic
+display_name: Rizal Putra
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Plans partial AI use
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_refactoring: Currently mostly AI-assisted
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Plans partial AI use
+  att_ai: Opposed
+  att_higher_education: Enthusiast
+  att_new_technology: Enthusiast
+  bfi2_facet_compassion: Average
+  big5_altruism: Very high
+  big5_emotionality: Very high
+  big5_friendliness: Low
+  big5_sympathy: Very high
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Actively avoids
+  coding_tool_ai_capability_importance: Low
+  coding_tool_alternative_sensitivity: Major concern
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Not a concern
+  cog_abstraction: Balanced
+  cog_ambiguity_tolerance: High
+  cog_big_picture_vs_detail: Big-picture only
+  cog_confidence_calibration: Confident
+  cog_curiosity: Moderate
+  cog_decision_speed: Snap decisions
+  cog_detail_orientation: Low
+  cog_directness: Indirect
+  cog_emotional_expressiveness: Very high
+  cog_empathy_expression: Low
+  cog_feedback_receptiveness: High
+  cog_formality: Casual
+  cog_learning_pace: Fast
+  cog_open_mindedness: Moderate
+  cog_perfectionism: Very high
+  cog_politeness: Brusque
+  cog_precision_of_language: Precise
+  cog_question_asking: Asks constantly
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Low
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Wordy
+  cult_argentina: Native
+  cult_australia: Unfamiliar
+  cult_bangladesh: Studied
+  cult_brazil: Studied
+  cult_canada: Unfamiliar
+  cult_china: Unfamiliar
+  cult_egypt: Studied
+  cult_ethiopia: Visited
+  cult_france: Unfamiliar
+  cult_germany: Visited
+  cult_greece: Unfamiliar
+  cult_india: Unfamiliar
+  cult_indonesia: Lived there
+  cult_iran: Native
+  cult_israel: Studied
+  cult_italy: Visited
+  cult_japan: Visited
+  cult_kenya: Studied
+  cult_malaysia: Studied
+  cult_mexico: Studied
+  cult_netherlands: Unfamiliar
+  cult_new_zealand: Visited
+  cult_nigeria: Native
+  cult_pakistan: Studied
+  cult_philippines: Native
+  cult_poland: Unfamiliar
+  cult_portugal: Native
+  cult_russia: Native
+  cult_saudi_arabia: Lived there
+  cult_singapore: Native
+  cult_south_africa: Visited
+  cult_south_korea: Visited
+  cult_spain: Visited
+  cult_sweden: Native
+  cult_thailand: Lived there
+  cult_turkey: Native
+  cult_uae: Lived there
+  cult_united_kingdom: Studied
+  cult_united_states: Native
+  cult_vietnam: Lived there
+  cultural_background: Indigenous
+  demo_children_count: None
+  demo_employment_status: Full-time
+  demo_generation: Gen Alpha
+  demo_marital_status: Engaged
+  demo_parental_status: New parent
+  demo_relationship_length: 5-15 years
+  demo_religion_affiliation: None
+  domain: Agriculture
+  dominant_trait: High neuroticism
+  english_proficiency: Basic (A1-A2)
+  expertise_gap: Peer-level
+  fam_counseling: Proficient
+  fam_deep_learning: Familiar
+  fam_ethics: Aware
+  fam_human_computer_interaction: Aware
+  fam_machine_learning: Expert
+  fam_natural_language_processing: Expert
+  fam_psychology: Aware
+  fam_social_work: Proficient
+  fam_ux_research: Familiar
+  gender_identity: Self-described
+  highest_education: Associate's
+  human_help_boundary_for_ai_coding: When trust is low
+  ind_technology: Some exposure
+  intent: Vent / support
+  lang_spanish: Native
+  life_stage: Mid-life
+  lifex_adversity_level: Sheltered
+  lifex_career_path_shape: Entrepreneurial
+  lifex_cultural_exposure: Third-culture kid
+  lifex_education_journey: Dropped out
+  lifex_entrepreneurship_history: Serial founder
+  lifex_faith_journey: Lapsed / left faith
+  lifex_formative_decade: 2000s
+  lifex_immigration_generation: Native multi-generational
+  lifex_languages_lifetime: One
+  lifex_parenting_journey: Young children
+  lifex_relationship_history: A few relationships
+  lstyle_work_schedule: Flexible hours
+  primary_language: Mandarin
+  prior_context: Frustrated re-ask
+  query_complexity: Adversarial
+  region: Oceania
+  religiosity: Secular
+  risk_tolerance: Risk-averse
+  safety_sensitivity: Sensitive personal
+  seniority: Founder
+  skill_empathy: Intermediate
+  socioeconomic_band: Upper-middle
+  tech_savviness: Digital native
+  tone_expected: Blunt
+  tool_chatgpt: Regular
+  tool_claude: Never used
+  topic_religion: Neutral
+  topic_technology: Indifferent
+  topic_volunteering: Averse
+  trait_empathy: Strong
+  trait_generosity: Signature
+  trait_kindness: Absent
+  val_integrity_honesty: Minor
+  val_knowledge_truth: Moderate
+  values_priority: Autonomy
+  years_experience: 3-5

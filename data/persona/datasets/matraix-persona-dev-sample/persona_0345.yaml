@@ -1,0 +1,77 @@
+persona_id: '0345'
+version: '1.0'
+source: synthetic
+display_name: Noah Williams
+dimensions:
+  age_bracket: 13-17
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_search_answers: Currently partially AI-assisted
+  ai_task_testing: Does not plan AI use
+  att_ai: Enthusiast
+  att_new_technology: Positive
+  att_open_source: Positive
+  code_comment_style: Self-documenting code preference
+  code_dependencies_approach: Dependency minimalist
+  codebase_onboarding_style: Experiments by changing code
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_job_threat_perception: Moderate threat concern
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Neutral / indifferent
+  coding_tool_api_completeness_importance: Low
+  coding_tool_security_privacy_blocker: Major concern
+  cog_decision_speed: Quick
+  cog_detail_orientation: Very high
+  cog_reading_vs_watching: No preference
+  demo_employment_status: Student
+  demo_generation: Boomer
+  dev_professional_status: Student developer
+  dev_role_archetype: Data / ML developer
+  dev_toolchain_complexity: Minimal toolchain
+  domain: Education
+  domain_characteristics: Educator
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: Expert
+  fam_compilers: Familiar
+  fam_computer_networking: Proficient
+  fam_databases: Expert
+  fam_devops: Proficient
+  fam_operating_systems: Proficient
+  gender_identity: Man
+  highest_education: Doctorate
+  institution_tier: Self-taught
+  life_stage: Mid-life
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Returned as adult
+  lifex_formative_decade: 2000s
+  prog_bash: Proficient
+  prog_sql: Proficient
+  region: MENA
+  risk_tolerance: Risk-averse
+  role_function: HR
+  skill_code_review: Master
+  skill_coding: Master
+  skill_debugging: Intermediate
+  skill_problem_solving: Beginner
+  skill_research: Master
+  skill_system_design: Intermediate
+  skill_writing: Advanced
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Never used
+  tool_github_copilot: Regular
+  trait_adaptability: Signature
+  trait_curiosity: Slight
+  trait_love_of_learning: Absent
+  val_achievement: Irrelevant
+  val_independence: Important
+  val_knowledge_truth: Minor
+  values_priority: Achievement
+  years_experience: 6-10

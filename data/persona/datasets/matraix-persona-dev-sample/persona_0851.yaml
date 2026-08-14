@@ -1,0 +1,182 @@
+persona_id: 0851
+version: '1.0'
+source: synthetic
+display_name: Nisha Iyer
+dimensions:
+  age_bracket: Under 5
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  cult_canada: Visited
+  cult_united_kingdom: Native
+  cultural_background: South Asian
+  demo_citizenship_status: Naturalized citizen
+  demo_ethnicity_broad: South Asian
+  demo_generation: Millennial
+  dev_professional_status: Former / inactive developer
+  domain: Finance & Economics
+  domain_characteristics: Student
+  dominant_trait: High neuroticism
+  english_proficiency: Native
+  gender_identity: Self-described
+  github_contribution_mode: No coding activity
+  health_fitness_level: Fit
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_energy: Veteran
+  ind_entertainment: Veteran
+  ind_finance: Experienced
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: Experienced
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: Veteran
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: Some exposure
+  ind_technology: None
+  ind_telecommunications: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: Experienced
+  issue_engagement_style: No coding activity
+  lang_english: Fluent
+  life_stage: Student
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_cultural_exposure: Third-culture kid
+  lifex_education_journey: Vocational / trade
+  lifex_entrepreneurship_history: Considered it
+  lifex_formative_decade: 1990s
+  lifex_geographic_mobility: Serial relocator
+  lifex_immigration_generation: Second-generation
+  lifex_languages_lifetime: Polyglot
+  lifex_military_history: Served briefly
+  lifex_public_recognition: Private life
+  lifex_service_history: Occasional volunteer
+  lifex_travel_breadth: Well-traveled
+  lstyle_exercise_freq: Daily
+  lstyle_hobby_intensity: Dedicated
+  major_life_events: None notable
+  multilingualism: Trilingual+
+  open_source_activity_level: No coding activity
+  pr_collaboration_style: No coding activity
+  pref_big_group_vs_one_on_one: Either
+  pref_competition_vs_collab: Balanced
+  pref_indoor_vs_outdoor: Strongly indoor
+  pref_lead_vs_follow: Leans lead
+  pref_team_vs_solo: Team-leaning
+  primary_language: French
+  region: Sub-Saharan Africa
+  release_maintenance_orientation: No coding activity
+  risk_tolerance: Risk-tolerant
+  schwartz_value_achievement: Low
+  sdt_need_competence: High
+  socioeconomic_band: Low income
+  sport_american_football: None
+  sport_archery: None
+  sport_badminton: None
+  sport_baseball: None
+  sport_basketball: None
+  sport_bowling: None
+  sport_boxing: Follow
+  sport_climbing: Play
+  sport_cricket: None
+  sport_crossfit: None
+  sport_cycling: None
+  sport_darts: None
+  sport_equestrian: None
+  sport_esports: None
+  sport_fencing: None
+  sport_golf: None
+  sport_gymnastics: None
+  sport_hockey: None
+  sport_martial_arts: None
+  sport_mma: None
+  sport_pilates: None
+  sport_rowing: Casual
+  sport_rugby: None
+  sport_running: Follow
+  sport_sailing: None
+  sport_skateboarding: None
+  sport_skiing: None
+  sport_snowboarding: None
+  sport_soccer: None
+  sport_squash: Casual
+  sport_surfing: None
+  sport_swimming: None
+  sport_table_tennis: None
+  sport_tennis: None
+  sport_track_field: None
+  sport_triathlon: None
+  sport_volleyball: None
+  sport_weightlifting: None
+  sport_wrestling: None
+  sport_yoga: Casual
+  topic_fitness: Indifferent
+  topic_sports: Passionate
+  trait_adaptability: Slight
+  trait_ambition: Strong
+  trait_appreciation_of_beauty: Signature
+  trait_bravery: Signature
+  trait_capacity_for_love: Moderate
+  trait_competitiveness: Moderate
+  trait_creativity: Strong
+  trait_curiosity: Signature
+  trait_discipline: Signature
+  trait_empathy: Slight
+  trait_fairness: Strong
+  trait_forgiveness: Signature
+  trait_generosity: Moderate
+  trait_gratitude: Absent
+  trait_honesty: Signature
+  trait_hope_optimism: Signature
+  trait_humility: Moderate
+  trait_kindness: Signature
+  trait_leadership: Absent
+  trait_love_of_learning: Slight
+  trait_loyalty: Moderate
+  trait_open_mindedness: Strong
+  trait_perseverance: Slight
+  trait_perspective: Strong
+  trait_playfulness: Strong
+  trait_prudence: Strong
+  trait_resilience: Slight
+  trait_self_regulation: Slight
+  trait_social_intelligence: Slight
+  trait_spirituality: Absent
+  trait_teamwork: Slight
+  trait_zest: Slight
+  val_achievement: Minor
+  val_patriotism: Irrelevant
+  val_recognition: Moderate
+  values_priority: Novelty

@@ -1,0 +1,89 @@
+persona_id: 0882
+version: '1.0'
+source: synthetic
+display_name: Priya Sharma
+dimensions:
+  age_bracket: 25-34
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_refactoring: Plans partial AI use
+  ai_task_search_answers: Currently partially AI-assisted
+  ai_task_testing: Plans mostly AI use
+  att_ai: Neutral
+  codebase_onboarding_style: Experiments by changing code
+  coding_agent_usage_frequency: Weekly
+  coding_ai_learning_source: Documentation / tutorials
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Actively avoids
+  cog_detail_orientation: Very high
+  cog_reading_vs_watching: Strongly prefers reading
+  company_size: NGO
+  demo_employment_status: Self-employed
+  demo_generation: Millennial
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Student developer
+  dev_role_archetype: Front-end developer
+  dev_toolchain_complexity: Highly fragmented toolchain
+  developer_help_seeking_preference: Search Stack Overflow / Q&A first
+  domain: Healthcare & Medicine
+  domain_characteristics: Practitioner
+  dominant_trait: High conscientiousness
+  emotional_state: Curious
+  fam_cloud_infrastructure: Familiar
+  fam_compilers: Expert
+  fam_cybersecurity: Aware
+  fam_databases: Familiar
+  fam_devops: Aware
+  fam_machine_learning: Expert
+  fam_operating_systems: Familiar
+  gender_identity: Man
+  highest_education: Secondary
+  ind_technology: Some exposure
+  life_stage: Retirement
+  lifex_education_journey: Largely self-taught
+  lstyle_commute_mode: Public transit
+  lstyle_device_ecosystem: Android/Google
+  pref_speed_vs_accuracy: Speed first
+  prog_bash: Familiar
+  prog_javascript: Familiar
+  prog_powershell: Familiar
+  prog_sql: Expert
+  prog_typescript: Familiar
+  region: North America
+  risk_tolerance: Risk-tolerant
+  role_function: Operations
+  skill_code_review: Intermediate
+  skill_coding: Intermediate
+  skill_critical_thinking: Master
+  skill_debugging: Master
+  skill_logical_reasoning: Advanced
+  skill_problem_solving: Advanced
+  skill_research: Beginner
+  skill_system_design: Intermediate
+  skill_writing: Master
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Votes / bookmarks
+  stackoverflow_usage_pattern: Multiple times daily
+  tech_savviness: Digital native
+  tool_azure: Regular
+  tool_docker: Power user
+  tool_jira: Power user
+  tool_kubernetes: Power user
+  tool_microsoft_teams: Never used
+  tool_sql: Tried it
+  tool_vs_code: Regular
+  trait_adaptability: Strong
+  trait_love_of_learning: Absent
+  val_achievement: Moderate
+  val_independence: Important
+  val_knowledge_truth: Important
+  values_priority: Security
+  years_experience: 20+

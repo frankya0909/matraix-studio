@@ -1,0 +1,86 @@
+persona_id: '0440'
+version: '1.0'
+source: synthetic
+display_name: Mai Tran
+dimensions:
+  age_bracket: 13-17
+  att_consumerism: Skeptical
+  att_online_reviews: Positive
+  cog_abstraction: Very concrete
+  cog_ambiguity_tolerance: Very high
+  cog_assertiveness: Moderate
+  cog_attention_span: Long
+  cog_big_picture_vs_detail: Both
+  cog_confidence_calibration: Cautious
+  cog_conflict_approach: Compromising
+  cog_curiosity: High
+  cog_decision_speed: Snap decisions
+  cog_detail_orientation: High
+  cog_directness: Indirect
+  cog_emotional_expressiveness: Very high
+  cog_empathy_expression: High
+  cog_feedback_receptiveness: Low
+  cog_formality: Casual
+  cog_humor: Sarcastic
+  cog_multitasking: Heavy multitasker
+  cog_open_mindedness: Very high
+  cog_optimism: Low
+  cog_patience: Low
+  cog_perfectionism: Moderate
+  cog_politeness: Neutral
+  cog_question_asking: Rarely asks
+  cog_reading_vs_watching: Prefers reading
+  cog_risk_framing: Balanced
+  cog_skepticism: High
+  cog_storytelling: Moderate
+  cog_verbosity: Wordy
+  cog_visual_vs_verbal: Visual
+  demo_marital_status: Single
+  demo_parental_status: Parent of minors
+  device_context: Accessibility tool
+  domain: Social Sciences
+  dominant_trait: High agreeableness
+  economic_motivation: Cost-sensitive
+  gender_identity: Man
+  habit_reading_before_bed: Rarely
+  health_caregiver_status: Child caregiver
+  health_chronic_condition: Undiagnosed concerns
+  learning_style: Kinesthetic
+  life_stage: Empty nester
+  lifex_health_journey: Major surgery / injury
+  lifex_relationship_history: A few relationships
+  major_life_events: Started a business
+  need_for_cognition: Very high
+  prior_context: Long ongoing project
+  query_complexity: Multi-step
+  region: East Asia
+  risk_tolerance: Risk-averse
+  schwartz_value_achievement: High
+  schwartz_value_benevolence: Very high
+  schwartz_value_conformity: Very low
+  schwartz_value_hedonism: High
+  schwartz_value_power: Low
+  schwartz_value_security: Very low
+  schwartz_value_self_direction: Very low
+  schwartz_value_stimulation: Very low
+  schwartz_value_universalism: High
+  sdt_need_autonomy: Average
+  sdt_need_competence: Average
+  sdt_need_relatedness: Very high
+  skill_critical_thinking: Master
+  skill_editing: Beginner
+  skill_note_taking: Beginner
+  skill_storytelling: Intermediate
+  skill_writing: Advanced
+  socioeconomic_band: Low income
+  sport_baseball: Casual
+  sport_hockey: Follow
+  time_pressure: No rush
+  tone_expected: Concise
+  val_beauty_aesthetics: Irrelevant
+  val_community: Moderate
+  val_family: Irrelevant
+  val_fun_enjoyment: Irrelevant
+  val_health: Important
+  val_order_structure: Important
+  values_priority: Achievement

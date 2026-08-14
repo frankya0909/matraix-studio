@@ -1,0 +1,66 @@
+persona_id: 0496
+version: '1.0'
+source: synthetic
+display_name: Priya Sharma
+dimensions:
+  age_bracket: 65-74
+  att_ai: Opposed
+  att_online_reviews: Enthusiast
+  att_open_source: Skeptical
+  codebase_onboarding_style: Reads architecture / docs first
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_ethics_blocker: Hard blocker
+  debugging_strategy: Trial-and-error
+  demo_employment_status: Gig / freelance
+  demo_generation: Millennial
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Engineering manager / lead
+  domain: Natural Sciences
+  dominant_trait: High neuroticism
+  fam_cloud_infrastructure: Proficient
+  fam_databases: Proficient
+  fam_devops: Familiar
+  fam_machine_learning: Familiar
+  fam_operating_systems: Proficient
+  gender_identity: Self-described
+  highest_education: No formal
+  learning_style: Mixed
+  life_stage: Retirement
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Traditional track
+  lifex_formative_decade: 2000s
+  prog_javascript: Expert
+  prog_php: Proficient
+  prog_sql: Familiar
+  region: Oceania
+  risk_tolerance: Risk-averse
+  role_function: Research
+  skill_code_review: Beginner
+  skill_coding: Advanced
+  skill_debugging: Advanced
+  skill_problem_solving: Master
+  skill_research: Intermediate
+  skill_system_design: Beginner
+  socioeconomic_band: Lower-middle
+  stackoverflow_usage_pattern: Never used
+  tool_chatgpt: Never used
+  tool_jetbrains_ides: Never used
+  tool_microsoft_teams: Regular
+  tool_sql: Never used
+  tool_wordpress: Tried it
+  tool_zoom: Never used
+  trait_adaptability: Moderate
+  trait_curiosity: Moderate
+  trait_love_of_learning: Moderate
+  trait_open_mindedness: Moderate
+  trait_perspective: Absent
+  val_community: Core value
+  val_integrity_honesty: Core value
+  val_justice_fairness: Minor
+  val_knowledge_truth: Irrelevant
+  val_personal_growth: Minor
+  val_security_stability: Irrelevant
+  values_priority: Community
+  years_experience: 20+

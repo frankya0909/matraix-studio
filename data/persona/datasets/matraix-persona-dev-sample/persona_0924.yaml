@@ -1,0 +1,259 @@
+persona_id: 0924
+version: '1.0'
+source: synthetic
+display_name: Sienna Carter
+dimensions:
+  acad_political_theory: Indifferent
+  age_bracket: 13-17
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Currently mostly AI-assisted
+  ai_task_refactoring: Does not plan AI use
+  ai_task_search_answers: Plans mostly AI use
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Neutral
+  att_consumerism: Opposed
+  att_four_day_work_week: Skeptical
+  att_higher_education: Skeptical
+  att_minimalism: Positive
+  att_new_technology: Enthusiast
+  att_organized_religion: Opposed
+  att_rapid_change: Skeptical
+  att_remote_work: Neutral
+  att_risk_taking: Positive
+  bfi2_domain_agreeableness: Very low
+  bfi2_domain_conscientiousness: Low
+  bfi2_domain_extraversion: High
+  bfi2_domain_negative_emotionality: Very high
+  bfi2_domain_open_mindedness: Average
+  bfi2_facet_aesthetic_sensitivity: Low
+  bfi2_facet_anxiety: Very high
+  bfi2_facet_compassion: Low
+  bfi2_facet_creative_imagination: Average
+  bfi2_facet_depression: Average
+  bfi2_facet_emotional_volatility: Low
+  bfi2_facet_energy_level: Low
+  bfi2_facet_intellectual_curiosity: Very low
+  bfi2_facet_organization: Very low
+  bfi2_facet_productiveness: Average
+  bfi2_facet_respectfulness: Average
+  bfi2_facet_responsibility: Low
+  bfi2_facet_sociability: Low
+  bfi2_facet_trust: Average
+  big5_achievement_striving: Very low
+  big5_activity_level: High
+  big5_adventurousness: Very high
+  big5_altruism: Average
+  big5_anxiety: Very low
+  big5_artistic_interest: Low
+  big5_cautiousness: Very low
+  big5_cheerfulness: Very high
+  big5_cooperation: Low
+  big5_depression: High
+  big5_dutifulness: High
+  big5_emotionality: High
+  big5_excitement_seeking: Very high
+  big5_friendliness: Low
+  big5_gregariousness: Average
+  big5_imagination: Low
+  big5_immoderation: High
+  big5_intellect: Very low
+  big5_modesty: Low
+  big5_morality: High
+  big5_orderliness: Very low
+  big5_self_discipline: Low
+  big5_self_efficacy: Average
+  big5_sympathy: Low
+  big5_trust: High
+  coding_agent_adoption_barrier: Learning / setup effort
+  coding_agent_autonomy_preference: Autonomous execution
+  coding_agent_context_sharing_comfort: Shares natural-language descriptions only
+  coding_agent_control_expectation: Approval before risky edits only
+  coding_agent_explanation_preference: Detailed step-by-step reasoning
+  coding_agent_memory_preference: Unsure
+  coding_agent_security_expectation: Security review only for sensitive areas
+  coding_agent_usage_frequency: Experimental only
+  coding_agent_workflow_impact: Negative / slowdown
+  coding_ai_complexity_comfort: Only simple / boilerplate tasks
+  coding_ai_learning_source: AI-enabled coding tools
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Daily
+  coding_tool_ai_capability_importance: Low
+  coding_tool_ethics_blocker: Minor concern
+  coding_tool_reliability_latency_importance: Moderate
+  coding_tool_security_privacy_blocker: Not a concern
+  cog_abstraction: Highly abstract
+  cog_ambiguity_tolerance: Low
+  cog_assertiveness: Moderate
+  cog_attention_span: Average
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_confidence_calibration: Well-calibrated
+  cog_conflict_approach: Accommodating
+  cog_curiosity: Moderate
+  cog_decision_speed: Quick
+  cog_detail_orientation: Very high
+  cog_directness: Indirect
+  cog_emoji_use: Rare
+  cog_emotional_expressiveness: Low
+  cog_empathy_expression: Moderate
+  cog_feedback_receptiveness: High
+  cog_formality: Slangy
+  cog_humor: Wholesome
+  cog_open_mindedness: Very high
+  cog_optimism: Moderate
+  cog_patience: Very high
+  cog_perfectionism: Very high
+  cog_politeness: Polite
+  cog_precision_of_language: Average
+  cog_question_asking: Rarely asks
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Very high
+  cog_storytelling: Very high
+  cog_use_of_jargon: Heavy
+  cog_verbosity: Balanced
+  cult_united_states: Lived there
+  cultural_background: Indigenous
+  demo_children_count: None
+  demo_disability_status: Sensory
+  demo_employment_status: Unemployed
+  demo_ethnicity_broad: White / European
+  demo_generation: Gen Z
+  demo_home_language: Heritage language
+  demo_marital_status: Widowed
+  demo_parental_status: Not a parent
+  demo_relationship_length: Under 1 year
+  demo_religion_affiliation: None
+  device_context: Voice assistant
+  domain: Finance & Economics
+  dominant_trait: High neuroticism
+  dospert_health_safety_risk_tolerance: Low
+  emotional_state: Frustrated
+  english_proficiency: Fluent (C1-C2)
+  expertise_gap: Peer-level
+  fam_deep_learning: Familiar
+  fam_ethics: Aware
+  fam_human_computer_interaction: Familiar
+  fam_machine_learning: Aware
+  fam_natural_language_processing: Expert
+  fam_philosophy: Aware
+  fam_psychology: Familiar
+  future_developer_skill_belief: Communication and collaboration
+  gender_identity: Self-described
+  highest_education: Secondary
+  human_help_boundary_for_ai_coding: When security / ethics matter
+  ind_technology: Veteran
+  intent: Brainstorm
+  interpersonal_agency_dominance: Low
+  interpersonal_communion_warmth: Average
+  lang_english: Fluent
+  life_stage: Student
+  lifex_adversity_level: Sheltered
+  lifex_career_path_shape: Pivoted once
+  lifex_cultural_exposure: Some exposure
+  lifex_education_journey: Largely self-taught
+  lifex_entrepreneurship_history: Considered it
+  lifex_faith_journey: Always secular
+  lifex_formative_decade: 2010s
+  lifex_immigration_generation: Third+ generation
+  lifex_languages_lifetime: Three
+  lifex_parenting_journey: Young children
+  lifex_relationship_history: Limited
+  lifex_turning_point: Mentor encounter
+  lstyle_hobby_intensity: Dabbler
+  lstyle_work_schedule: Shift work
+  major_life_events: None notable
+  mft_care_harm: Low
+  mft_fairness_cheating: Average
+  mft_liberty_oppression: Low
+  need_for_cognition: Average
+  peeve_condescension: Major peeve
+  pref_competition_vs_collab: Balanced
+  pref_detail_brief_vs_full: Balanced
+  pref_early_vs_late: Early adopter
+  pref_quality_vs_quantity: Quantity-leaning
+  pref_speed_vs_accuracy: Speed-leaning
+  pref_stability_vs_change: Craves change
+  primary_language: French
+  prior_context: Long ongoing project
+  query_complexity: Multi-step
+  region: Eastern Europe
+  register: Regional dialect
+  religiosity: Devout
+  risk_tolerance: Risk-tolerant
+  safety_sensitivity: Potentially harmful
+  schwartz_value_achievement: Very low
+  schwartz_value_benevolence: High
+  schwartz_value_conformity: Very low
+  schwartz_value_hedonism: Low
+  schwartz_value_security: Low
+  schwartz_value_self_direction: Very low
+  schwartz_value_stimulation: Low
+  schwartz_value_tradition: Average
+  schwartz_value_universalism: Very high
+  sdt_need_autonomy: High
+  sdt_need_relatedness: High
+  skill_empathy: Advanced
+  skill_fact_checking: Advanced
+  socioeconomic_band: Upper-middle
+  tech_savviness: Avoidant
+  tone_expected: Playful
+  tool_chatgpt: Regular
+  tool_claude: Never used
+  topic_mindfulness: Averse
+  topic_philosophy: Indifferent
+  topic_productivity: Interested
+  topic_religion: Passionate
+  topic_self_improvement: Passionate
+  topic_spirituality: Neutral
+  topic_technology: Interested
+  topic_volunteering: Indifferent
+  trait_adaptability: Slight
+  trait_ambition: Moderate
+  trait_appreciation_of_beauty: Moderate
+  trait_capacity_for_love: Slight
+  trait_competitiveness: Moderate
+  trait_creativity: Moderate
+  trait_curiosity: Signature
+  trait_discipline: Moderate
+  trait_empathy: Moderate
+  trait_forgiveness: Moderate
+  trait_generosity: Slight
+  trait_honesty: Signature
+  trait_hope_optimism: Moderate
+  trait_humility: Moderate
+  trait_kindness: Strong
+  trait_love_of_learning: Slight
+  trait_open_mindedness: Slight
+  trait_perseverance: Moderate
+  trait_perspective: Strong
+  trait_playfulness: Strong
+  trait_prudence: Signature
+  trait_self_regulation: Slight
+  trait_social_intelligence: Signature
+  trait_zest: Strong
+  trust_level: Verifying
+  val_achievement: Moderate
+  val_adventure: Important
+  val_career_success: Important
+  val_community: Minor
+  val_creativity_self_expression: Moderate
+  val_family: Irrelevant
+  val_fun_enjoyment: Minor
+  val_helping_others: Irrelevant
+  val_independence: Important
+  val_integrity_honesty: Important
+  val_knowledge_truth: Irrelevant
+  val_order_structure: Moderate
+  val_personal_freedom: Core value
+  val_personal_growth: Important
+  val_security_stability: Irrelevant
+  val_spirituality_faith: Core value
+  val_wealth: Irrelevant
+  values_priority: Community

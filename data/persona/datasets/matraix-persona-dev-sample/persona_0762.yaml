@@ -1,0 +1,55 @@
+persona_id: '0762'
+version: '1.0'
+source: synthetic
+display_name: Sam Okafor
+dimensions:
+  academic_field: Medicine
+  age_bracket: 5-12
+  att_ai: Opposed
+  codebase_onboarding_style: Reads architecture / docs first
+  coding_agent_adoption_barrier: Accuracy / reliability concerns
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Never used
+  company_size: Enterprise (5k+)
+  debugging_strategy: Read code / traces first
+  demo_employment_status: Unemployed
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Security engineer
+  domain: Engineering
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High conscientiousness
+  fam_compilers: Aware
+  fam_databases: Aware
+  fam_devops: Aware
+  fam_operating_systems: Aware
+  gender_identity: Man
+  highest_education: Doctorate
+  ind_technology: Experienced
+  lang_english: Native
+  life_stage: Empty nester
+  lifex_education_journey: Traditional track
+  lstyle_commute_mode: Bike
+  lstyle_device_ecosystem: Windows
+  lstyle_primary_messenger: WhatsApp
+  pref_early_vs_late: Early adopter
+  pref_team_vs_solo: Strongly team
+  prog_sql: Proficient
+  region: Southeast Asia
+  risk_tolerance: Balanced
+  role_function: Operations
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Answers questions
+  stackoverflow_usage_pattern: Rare use
+  tool_chatgpt: Never used
+  tool_jetbrains_ides: Power user
+  tool_jira: Never used
+  tool_notion: Power user
+  tool_python: Tried it
+  tool_slack: Occasional
+  tool_zoom: Never used
+  trait_love_of_learning: Signature
+  values_priority: Achievement
+  years_experience: 11-20

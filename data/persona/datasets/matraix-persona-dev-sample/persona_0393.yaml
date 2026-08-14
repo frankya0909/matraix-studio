@@ -1,0 +1,71 @@
+persona_id: 0393
+version: '1.0'
+source: synthetic
+display_name: Omar Khalil
+dimensions:
+  age_bracket: Under 5
+  att_ai: Enthusiast
+  att_new_technology: Skeptical
+  att_open_source: Enthusiast
+  code_function_length: Varies by context
+  codebase_onboarding_style: Reads architecture / docs first
+  coding_agent_usage_frequency: Not yet but interested
+  coding_ai_job_threat_perception: No perceived threat
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Tried but not active
+  cog_reading_vs_watching: Prefers video
+  company_size: NGO
+  demo_employment_status: Gig / freelance
+  demo_generation: Millennial
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Learning to code
+  dev_role_archetype: Back-end developer
+  domain: Arts & Humanities
+  domain_characteristics: Hobbyist
+  dominant_trait: High agreeableness
+  dospert_ethical_risk_tolerance: High
+  emotional_state: Anxious
+  fam_cloud_infrastructure: Proficient
+  fam_databases: Expert
+  fam_devops: Proficient
+  fam_operating_systems: Proficient
+  gender_identity: Woman
+  highest_education: Doctorate
+  human_help_boundary_for_ai_coding: When trust is low
+  ind_retail: Veteran
+  lang_english: Native
+  learning_style: Visual
+  life_stage: Retirement
+  lifex_career_path_shape: Pivoted once
+  lifex_education_journey: Vocational / trade
+  lstyle_commute_mode: Rideshare
+  mft_care_harm: Very low
+  mft_fairness_cheating: Average
+  mft_liberty_oppression: Very high
+  open_source_activity_level: No coding activity
+  pref_speed_vs_accuracy: Speed first
+  region: Western Europe
+  risk_tolerance: Risk-tolerant
+  role_function: Operations
+  schwartz_value_achievement: High
+  schwartz_value_self_direction: Very high
+  sdt_need_autonomy: Very low
+  sdt_need_competence: Very high
+  sdt_need_relatedness: Low
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Multiple times daily
+  tool_chatgpt: Tried it
+  tool_jira: Tried it
+  tool_microsoft_teams: Tried it
+  tool_notion: Regular
+  tool_python: Regular
+  tool_slack: Power user
+  trait_adaptability: Moderate
+  trait_teamwork: Slight
+  val_achievement: Irrelevant
+  val_community: Core value
+  val_knowledge_truth: Important
+  values_priority: Novelty
+  years_experience: 6-10

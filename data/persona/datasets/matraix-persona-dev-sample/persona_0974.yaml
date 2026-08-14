@@ -1,0 +1,120 @@
+persona_id: 0974
+version: '1.0'
+source: synthetic
+display_name: Casey Brooks
+dimensions:
+  age_bracket: 35-44
+  ai_task_code_generation: Not applicable
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Not applicable
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Not applicable
+  ai_task_refactoring: Not applicable
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Not applicable
+  att_ai: Opposed
+  att_authority: Skeptical
+  att_data_privacy: Positive
+  att_higher_education: Skeptical
+  att_new_technology: Positive
+  att_privacy_vs_security: Neutral
+  att_surveillance: Opposed
+  bfi2_facet_trust: Average
+  big5_trust: Average
+  coding_agent_autonomy_preference: No agent autonomy
+  coding_agent_control_expectation: Approval before risky edits only
+  coding_agent_explanation_preference: Minimal explanation unless asked
+  coding_agent_failure_tolerance: Very low tolerance
+  coding_agent_memory_preference: Wants explicit opt-in memory
+  coding_agent_security_expectation: Not a priority
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_complexity_comfort: Only simple / boilerplate tasks
+  coding_ai_learning_source: Self-experimentation
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_ai_capability_importance: High
+  coding_tool_ethics_blocker: Hard blocker
+  coding_tool_reliability_latency_importance: High
+  coding_tool_security_privacy_blocker: Hard blocker
+  cog_abstraction: Abstract
+  cog_assertiveness: Low
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_confidence_calibration: Cautious
+  cog_curiosity: High
+  cog_decision_speed: Quick
+  cog_detail_orientation: High
+  cog_directness: Evasive
+  cog_emoji_use: Moderate
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: Very high
+  cog_formality: Casual
+  cog_humor: Playful
+  cog_learning_pace: Fast
+  cog_open_mindedness: High
+  cog_optimism: Moderate
+  cog_politeness: Brusque
+  cog_precision_of_language: Average
+  cog_risk_framing: Balanced
+  cog_skepticism: Very high
+  cog_storytelling: High
+  cog_use_of_jargon: Light
+  cog_verbosity: Concise
+  cult_united_states: Visited
+  cultural_background: Collectivist (East Asian)
+  demo_employment_status: Unemployed
+  demo_ethnicity_broad: Black / African
+  demo_generation: Silent
+  demo_home_language: Heritage language
+  demo_marital_status: Widowed
+  demo_religion_affiliation: Spiritual but unaffiliated
+  developer_help_seeking_preference: Search docs first
+  domain: Business & Management
+  dominant_trait: High agreeableness
+  english_proficiency: Basic (A1-A2)
+  expertise_gap: Peer-level
+  fam_deep_learning: Proficient
+  fam_ethics: Expert
+  fam_machine_learning: Aware
+  fam_natural_language_processing: Expert
+  fam_theology: Familiar
+  future_developer_skill_belief: Communication and collaboration
+  gender_identity: Man
+  highest_education: Associate's
+  human_help_boundary_for_ai_coding: When security / ethics matter
+  ind_technology: Experienced
+  interpersonal_agency_dominance: High
+  interpersonal_communion_warmth: Very high
+  lang_english: Conversational
+  life_stage: Mid-life
+  lifex_education_journey: Traditional track
+  lifex_faith_journey: Still searching
+  lifex_formative_decade: 1980s
+  lifex_languages_lifetime: Four+
+  lifex_relationship_history: Long-term partnership
+  lstyle_work_schedule: Unemployed
+  need_for_cognition: Average
+  primary_language: French
+  prior_context: Returning user
+  region: Southeast Asia
+  register: Regional dialect
+  religiosity: Secular
+  risk_tolerance: Balanced
+  safety_sensitivity: Sensitive personal
+  seniority: VP
+  socioeconomic_band: Middle
+  tech_savviness: Reluctant
+  tone_expected: Concise
+  tool_chatgpt: Tried it
+  tool_claude: Never used
+  topic_religion: Indifferent
+  topic_technology: Indifferent
+  trust_level: Trusting
+  val_integrity_honesty: Important
+  val_spirituality_faith: Irrelevant
+  values_priority: Achievement
+  years_experience: 11-20

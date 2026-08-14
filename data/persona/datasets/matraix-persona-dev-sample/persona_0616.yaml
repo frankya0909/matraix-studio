@@ -1,0 +1,92 @@
+persona_id: '0616'
+version: '1.0'
+source: synthetic
+display_name: Noah Williams
+dimensions:
+  age_bracket: 25-34
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Does not plan AI use
+  ai_task_search_answers: Plans mostly AI use
+  ai_task_testing: Does not plan AI use
+  att_ai: Enthusiast
+  code_dependencies_approach: Balance of libraries and custom
+  code_error_handling: Explicit error returns/validation
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_agent_adoption_barrier: Cost
+  coding_agent_autonomy_preference: Suggest-only assistant
+  coding_agent_control_expectation: Approval before risky edits only
+  coding_agent_security_expectation: Not a priority
+  coding_agent_usage_frequency: Daily
+  coding_agent_workflow_impact: No clear change
+  coding_ai_complexity_comfort: Only simple / boilerplate tasks
+  coding_ai_job_threat_perception: Serious threat concern
+  coding_ai_learning_source: Peers / mentors
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Weekly
+  coding_tool_ai_capability_importance: Critical
+  coding_tool_alternative_sensitivity: Minor concern
+  coding_tool_api_completeness_importance: Moderate
+  coding_tool_ethics_blocker: Hard blocker
+  coding_tool_obsolescence_blocker: Major concern
+  coding_tool_open_source_importance: Critical
+  coding_tool_reliability_latency_importance: Moderate
+  coding_tool_security_privacy_blocker: Minor concern
+  cog_curiosity: Very high
+  cog_skepticism: Low
+  debugging_strategy: Read code / traces first
+  demo_employment_status: Homemaker
+  demo_generation: Millennial
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Student developer
+  dev_role_archetype: Front-end developer
+  dev_toolchain_complexity: Moderate multi-tool workflow
+  domain: Finance & Economics
+  domain_characteristics: Educator
+  dominant_trait: High openness
+  emotional_state: Frustrated
+  fam_databases: Proficient
+  fam_machine_learning: Familiar
+  fam_product_management: Expert
+  fam_supply_chain: Expert
+  gender_identity: Non-binary
+  highest_education: No formal
+  human_help_boundary_for_ai_coding: When trust is low
+  ind_travel_tourism: Some exposure
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Largely self-taught
+  lstyle_commute_mode: Remote
+  lstyle_device_ecosystem: Linux
+  need_for_closure: Average
+  pref_early_vs_late: Bleeding edge
+  pref_speed_vs_accuracy: Balanced
+  prog_sql: Expert
+  prog_typescript: Familiar
+  region: East Asia
+  risk_tolerance: Risk-averse
+  role_function: HR
+  seniority: Entry
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Moderates / curates
+  tech_savviness: Digital native
+  tool_chatgpt: Power user
+  tool_jira: Occasional
+  trait_adaptability: Strong
+  trait_love_of_learning: Signature
+  trust_level: Trusting
+  val_independence: Important
+  val_knowledge_truth: Core value
+  val_personal_growth: Moderate
+  val_privacy: Minor
+  val_security_stability: Minor
+  values_priority: Achievement
+  years_experience: 20+

@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-base-950 text-slate-200 antialiased;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-base-700 rounded;
+}
+::-webkit-scrollbar-track {
+  @apply bg-base-900;
+}
+
+.card {
+  @apply bg-base-900 border border-base-700 rounded-xl;
+}
+
+.btn {
+  @apply px-3 py-1.5 rounded-lg text-sm font-medium transition-colors disabled:opacity-40 disabled:cursor-not-allowed;
+}
+.btn-primary {
+  @apply btn bg-accent-500 hover:bg-accent-600 text-white;
+}
+.btn-ghost {
+  @apply btn bg-base-800 hover:bg-base-700 text-slate-300 border border-base-700;
+}
+
+.input {
+  @apply bg-base-850 border border-base-700 rounded-lg px-3 py-1.5 text-sm text-slate-200
+    focus:outline-none focus:border-accent-500 placeholder:text-slate-500;
+}
+
+.label {
+  @apply text-xs text-slate-400 mb-1 block;
+}
+
+.chip {
+  @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-xs font-medium;
+}
+
+.markdown-body {
+  @apply text-sm leading-relaxed text-slate-300 whitespace-pre-wrap;
+}

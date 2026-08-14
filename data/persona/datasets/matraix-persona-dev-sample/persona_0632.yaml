@@ -1,0 +1,161 @@
+persona_id: '0632'
+version: '1.0'
+source: synthetic
+display_name: Noah Williams
+dimensions:
+  age_bracket: 25-34
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Plans mostly AI use
+  ai_task_data_generation_analytics: Plans mostly AI use
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Does not plan AI use
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Currently partially AI-assisted
+  att_ai: Positive
+  att_higher_education: Opposed
+  att_new_technology: Enthusiast
+  bfi2_facet_compassion: High
+  big5_altruism: Very low
+  big5_emotionality: Low
+  big5_friendliness: Low
+  big5_sympathy: Low
+  coding_agent_usage_frequency: Monthly or infrequent
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Daily
+  coding_tool_ai_capability_importance: Critical
+  coding_tool_alternative_sensitivity: Hard blocker
+  coding_tool_reliability_latency_importance: Not a factor
+  coding_tool_security_privacy_blocker: Moderate concern
+  cog_abstraction: Abstract
+  cog_ambiguity_tolerance: Low
+  cog_big_picture_vs_detail: Big-picture
+  cog_confidence_calibration: Well-calibrated
+  cog_curiosity: Low
+  cog_decision_speed: Deliberate
+  cog_detail_orientation: High
+  cog_directness: Direct
+  cog_emotional_expressiveness: Moderate
+  cog_empathy_expression: Moderate
+  cog_feedback_receptiveness: Moderate
+  cog_formality: Casual
+  cog_learning_pace: Very fast
+  cog_open_mindedness: Moderate
+  cog_perfectionism: Low
+  cog_politeness: Very polite
+  cog_precision_of_language: Very precise
+  cog_question_asking: Asks often
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: High
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Concise
+  cult_argentina: Visited
+  cult_australia: Native
+  cult_bangladesh: Studied
+  cult_brazil: Unfamiliar
+  cult_canada: Unfamiliar
+  cult_china: Unfamiliar
+  cult_egypt: Visited
+  cult_ethiopia: Visited
+  cult_france: Visited
+  cult_germany: Studied
+  cult_greece: Visited
+  cult_india: Unfamiliar
+  cult_indonesia: Visited
+  cult_iran: Studied
+  cult_israel: Native
+  cult_italy: Lived there
+  cult_japan: Studied
+  cult_kenya: Lived there
+  cult_malaysia: Native
+  cult_mexico: Native
+  cult_netherlands: Lived there
+  cult_new_zealand: Visited
+  cult_nigeria: Studied
+  cult_pakistan: Native
+  cult_philippines: Visited
+  cult_poland: Lived there
+  cult_portugal: Lived there
+  cult_russia: Unfamiliar
+  cult_saudi_arabia: Unfamiliar
+  cult_singapore: Studied
+  cult_south_africa: Visited
+  cult_south_korea: Native
+  cult_spain: Lived there
+  cult_sweden: Lived there
+  cult_thailand: Studied
+  cult_turkey: Lived there
+  cult_uae: Studied
+  cult_united_kingdom: Studied
+  cult_united_states: Visited
+  cult_vietnam: Lived there
+  cultural_background: African
+  demo_children_count: None
+  demo_employment_status: Gig / freelance
+  demo_generation: Gen Alpha
+  demo_marital_status: Widowed
+  demo_parental_status: Parent of minors
+  demo_relationship_length: 5-15 years
+  demo_religion_affiliation: None
+  domain: Software & AI
+  dominant_trait: High extraversion
+  english_proficiency: Basic (A1-A2)
+  expertise_gap: Teaching the model
+  fam_counseling: Aware
+  fam_deep_learning: Proficient
+  fam_ethics: Expert
+  fam_human_computer_interaction: Proficient
+  fam_machine_learning: Expert
+  fam_natural_language_processing: Expert
+  fam_psychology: Aware
+  fam_social_work: Expert
+  fam_ux_research: Familiar
+  gender_identity: Man
+  highest_education: Primary
+  human_help_boundary_for_ai_coding: When learning deeply
+  ind_technology: Veteran
+  intent: Debug / troubleshoot
+  lang_spanish: Conversational
+  life_stage: Career change
+  lifex_adversity_level: Minor setbacks
+  lifex_career_path_shape: Just starting
+  lifex_cultural_exposure: Multicultural upbringing
+  lifex_education_journey: Vocational / trade
+  lifex_entrepreneurship_history: Considered it
+  lifex_faith_journey: Always secular
+  lifex_formative_decade: 1960s-70s
+  lifex_immigration_generation: Third+ generation
+  lifex_languages_lifetime: One
+  lifex_parenting_journey: Grown children
+  lifex_relationship_history: Long-term partnership
+  lstyle_work_schedule: Shift work
+  primary_language: Spanish
+  prior_context: Cold start
+  query_complexity: Simple factual
+  region: Latin America
+  religiosity: Devout
+  risk_tolerance: Balanced
+  safety_sensitivity: Sensitive personal
+  seniority: Student / intern
+  skill_empathy: Advanced
+  socioeconomic_band: High income
+  tech_savviness: Comfortable
+  tone_expected: Warm / empathetic
+  tool_chatgpt: Occasional
+  tool_claude: Occasional
+  topic_religion: Interested
+  topic_technology: Averse
+  topic_volunteering: Neutral
+  trait_empathy: Absent
+  trait_generosity: Strong
+  trait_kindness: Moderate
+  val_integrity_honesty: Important
+  val_knowledge_truth: Minor
+  values_priority: Security
+  years_experience: 3-5

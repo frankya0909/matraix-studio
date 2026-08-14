@@ -1,0 +1,73 @@
+persona_id: '0644'
+version: '1.0'
+source: synthetic
+display_name: Maya Patel
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_testing: Does not plan AI use
+  att_ai: Enthusiast
+  att_new_technology: Positive
+  att_open_source: Enthusiast
+  code_comment_style: Mixed approach
+  code_dependencies_approach: Prefer custom implementations
+  codebase_onboarding_style: Experiments by changing code
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Very favorable
+  cog_big_picture_vs_detail: Detail
+  cog_reading_vs_watching: Strongly prefers reading
+  company_size: Public sector
+  debugging_strategy: Read code / traces first
+  demo_employment_status: Gig / freelance
+  demo_generation: Gen Z
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Student developer
+  dev_role_archetype: Mobile developer
+  domain: Engineering
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: Proficient
+  fam_databases: Aware
+  fam_devops: Proficient
+  fam_operating_systems: Expert
+  gender_identity: Woman
+  highest_education: No formal
+  ind_technology: Veteran
+  life_stage: Retirement
+  lifex_career_path_shape: Pivoted once
+  lifex_education_journey: Vocational / trade
+  lstyle_device_ecosystem: Apple
+  lstyle_primary_messenger: WeChat
+  need_for_closure: High
+  open_source_activity_level: Watcher / fork-only user
+  peeve_being_interrupted: Annoys
+  pref_team_vs_solo: Mixed
+  region: South Asia
+  risk_tolerance: Cautious
+  role_function: HR
+  skill_code_review: Advanced
+  skill_coding: Beginner
+  skill_debugging: Intermediate
+  skill_problem_solving: Intermediate
+  skill_research: Beginner
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Asks questions
+  stackoverflow_usage_pattern: Multiple times daily
+  tech_savviness: Avoidant
+  tool_chatgpt: Never used
+  tool_github_copilot: Power user
+  tool_zoom: Power user
+  topic_productivity: Passionate
+  topic_self_improvement: Averse
+  trait_adaptability: Strong
+  trait_curiosity: Strong
+  trait_love_of_learning: Slight
+  values_priority: Achievement
+  years_experience: 0-2

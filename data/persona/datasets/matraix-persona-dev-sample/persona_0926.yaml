@@ -1,0 +1,133 @@
+persona_id: 0926
+version: '1.0'
+source: synthetic
+display_name: Riley Chen
+dimensions:
+  age_bracket: 25-34
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_search_answers: Plans partial AI use
+  att_organized_religion: Opposed
+  bfi2_domain_agreeableness: High
+  bfi2_domain_open_mindedness: Very low
+  bfi2_facet_compassion: Low
+  bfi2_facet_creative_imagination: Very high
+  bfi2_facet_intellectual_curiosity: High
+  bfi2_facet_respectfulness: Average
+  bfi2_facet_trust: Very low
+  big5_altruism: Very high
+  big5_morality: Very high
+  big5_trust: Very low
+  coding_agent_usage_frequency: No plans
+  coding_ai_complexity_comfort: Comfortable delegating complex tasks
+  coding_ai_learning_source: Self-experimentation
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Daily
+  coding_tool_ai_capability_importance: Low
+  coding_tool_reliability_latency_importance: Not a factor
+  coding_tool_security_privacy_blocker: Moderate concern
+  cog_abstraction: Very concrete
+  cog_assertiveness: High
+  cog_attention_span: Short
+  cog_big_picture_vs_detail: Big-picture only
+  cog_confidence_calibration: Overconfident
+  cog_conflict_approach: Accommodating
+  cog_curiosity: High
+  cog_decision_speed: Quick
+  cog_detail_orientation: High
+  cog_directness: Indirect
+  cog_emoji_use: Moderate
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: Moderate
+  cog_feedback_receptiveness: High
+  cog_formality: Formal
+  cog_humor: Dry
+  cog_learning_pace: Very fast
+  cog_open_mindedness: High
+  cog_optimism: Moderate
+  cog_patience: Moderate
+  cog_politeness: Neutral
+  cog_precision_of_language: Vague
+  cog_question_asking: Sometimes
+  cog_risk_framing: Threat-focused
+  cog_skepticism: Moderate
+  cog_storytelling: Very high
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Terse
+  cog_visual_vs_verbal: Verbal
+  cult_japan: Native
+  cultural_background: Middle Eastern
+  demo_children_count: None
+  demo_employment_status: Full-time
+  demo_ethnicity_broad: Pacific Islander
+  demo_generation: Millennial
+  demo_marital_status: Engaged
+  demo_parental_status: Parent of adults
+  demo_relationship_length: 5-15 years
+  demo_religion_affiliation: Sikh
+  domain: Media & Journalism
+  dominant_trait: High agreeableness
+  english_proficiency: Intermediate (B1-B2)
+  expertise_gap: Novice asking expert
+  fam_deep_learning: Aware
+  fam_ethics: Expert
+  fam_machine_learning: Proficient
+  fam_natural_language_processing: Proficient
+  fam_religious_studies: Aware
+  fam_theology: Aware
+  future_developer_skill_belief: Security and privacy judgment
+  gender_identity: Non-binary
+  highest_education: Vocational / cert
+  human_help_boundary_for_ai_coding: When trust is low
+  ind_technology: Veteran
+  intent: Verify a claim
+  interpersonal_communion_warmth: Very high
+  lang_english: Conversational
+  life_stage: Empty nester
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Largely self-taught
+  lifex_entrepreneurship_history: Exited a company
+  lifex_faith_journey: Lifelong faith
+  lifex_formative_decade: 2020s
+  lifex_languages_lifetime: Four+
+  lifex_relationship_history: A few relationships
+  lstyle_giving: Never
+  mft_care_harm: Very low
+  prior_context: Cold start
+  query_complexity: Ambiguous / underspecified
+  region: East Asia
+  religiosity: Secular
+  risk_tolerance: Risk-averse
+  schwartz_value_benevolence: High
+  seniority: Lead / Principal
+  socioeconomic_band: Middle
+  tech_savviness: Avoidant
+  tone_expected: Playful
+  tool_chatgpt: Regular
+  topic_activism: Averse
+  topic_languages: Neutral
+  topic_mindfulness: Averse
+  topic_philosophy: Passionate
+  topic_productivity: Indifferent
+  topic_religion: Neutral
+  topic_self_improvement: Indifferent
+  topic_technology: Passionate
+  topic_volunteering: Interested
+  trait_capacity_for_love: Moderate
+  trait_creativity: Slight
+  trait_curiosity: Strong
+  trait_empathy: Absent
+  trait_fairness: Signature
+  trait_generosity: Signature
+  trait_gratitude: Moderate
+  trait_honesty: Slight
+  trait_hope_optimism: Strong
+  trait_humility: Moderate
+  trait_kindness: Absent
+  trait_open_mindedness: Moderate
+  val_creativity_self_expression: Core value
+  val_helping_others: Core value
+  val_justice_fairness: Moderate
+  val_spirituality_faith: Important
+  values_priority: Novelty
+  years_experience: 0-2

@@ -1,0 +1,86 @@
+persona_id: '0521'
+version: '1.0'
+source: synthetic
+display_name: Layla Haddad
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Does not plan AI use
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_documentation: Plans partial AI use
+  ai_task_testing: Plans partial AI use
+  att_ai: Positive
+  att_new_technology: Neutral
+  att_open_source: Opposed
+  att_rapid_change: Skeptical
+  bfi2_facet_organization: Very high
+  code_comment_style: Self-documenting code preference
+  code_modularity_preference: Highly modular small components
+  code_type_system_orientation: Gradual typing preference
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Daily
+  cog_reading_vs_watching: Strongly prefers reading
+  company_size: Public sector
+  debugging_strategy: Read code / traces first
+  demo_generation: Gen Alpha
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Mobile developer
+  dev_toolchain_complexity: Focused small stack
+  domain: Law & Policy
+  domain_characteristics: Practitioner
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Aware
+  fam_databases: Aware
+  fam_devops: Aware
+  fam_operating_systems: Familiar
+  gender_identity: Woman
+  highest_education: Master's
+  ind_technology: Experienced
+  interpersonal_communion_warmth: Very low
+  life_stage: Retirement
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Traditional track
+  lstyle_device_ecosystem: Mixed
+  lstyle_reading_freq: Monthly
+  need_for_closure: Very high
+  need_for_cognition: Low
+  pref_early_vs_late: Mainstream
+  pref_team_vs_solo: Mixed
+  prog_javascript: Proficient
+  prog_typescript: Proficient
+  region: Oceania
+  risk_tolerance: Risk-tolerant
+  role_function: Research
+  sdt_need_competence: Average
+  sdt_need_relatedness: Average
+  skill_coding: Intermediate
+  skill_problem_solving: Intermediate
+  skill_research: Advanced
+  skill_system_design: Beginner
+  skill_time_management: Intermediate
+  socioeconomic_band: Low income
+  stackoverflow_usage_pattern: Weekly reference
+  tech_savviness: Comfortable
+  tool_aws: Occasional
+  tool_chatgpt: Power user
+  tool_docker: Tried it
+  tool_github_copilot: Tried it
+  tool_jira: Occasional
+  tool_notion: Power user
+  tool_slack: Power user
+  tool_vim: Tried it
+  tool_vs_code: Occasional
+  tool_zoom: Power user
+  topic_entrepreneurship: Averse
+  topic_productivity: Indifferent
+  trait_adaptability: Strong
+  trait_love_of_learning: Absent
+  trait_teamwork: Moderate
+  val_career_success: Core value
+  val_independence: Irrelevant
+  val_knowledge_truth: Irrelevant
+  values_priority: Achievement
+  years_experience: 6-10

@@ -1,0 +1,67 @@
+persona_id: 0308
+version: '1.0'
+source: synthetic
+display_name: Aiko Nakamura
+dimensions:
+  age_bracket: 25-34
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Currently mostly AI-assisted
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_testing: Plans partial AI use
+  att_new_technology: Neutral
+  att_online_reviews: Enthusiast
+  codebase_onboarding_style: Starts from tests
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Weekly
+  debugging_strategy: Add logging / instrumentation
+  demo_employment_status: Gig / freelance
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Other developer
+  domain: Media & Journalism
+  domain_characteristics: Hobbyist
+  dominant_trait: High agreeableness
+  fam_cloud_infrastructure: Expert
+  fam_compilers: Aware
+  fam_computer_graphics: Proficient
+  fam_databases: Familiar
+  gender_identity: Man
+  highest_education: Vocational / cert
+  lang_english: Conversational
+  life_stage: Career change
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Returned as adult
+  lstyle_commute_mode: Rideshare
+  lstyle_device_ecosystem: Android/Google
+  pref_speed_vs_accuracy: Accuracy-leaning
+  prog_c: Proficient
+  prog_javascript: Expert
+  prog_python: Familiar
+  prog_rust: Familiar
+  region: Western Europe
+  risk_tolerance: Cautious
+  role_function: Legal
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tool_chatgpt: Power user
+  tool_jetbrains_ides: Power user
+  tool_python: Never used
+  tool_r: Occasional
+  tool_sql: Tried it
+  tool_vs_code: Power user
+  topic_productivity: Indifferent
+  topic_self_improvement: Averse
+  trait_adaptability: Moderate
+  trait_love_of_learning: Strong
+  val_achievement: Core value
+  val_independence: Important
+  val_knowledge_truth: Important
+  val_personal_growth: Irrelevant
+  values_priority: Achievement
+  years_experience: 11-20

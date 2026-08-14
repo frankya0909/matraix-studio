@@ -1,0 +1,269 @@
+persona_id: 0996
+version: '1.0'
+source: synthetic
+display_name: Rizal Putra
+dimensions:
+  age_bracket: 45-54
+  att_traditional_gender_roles: 'null'
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  company_size: Solo / freelance
+  cult_japan: Unfamiliar
+  cultural_background: Latin
+  demo_birth_order: 'null'
+  demo_children_count: 'null'
+  demo_citizenship_status: Undocumented
+  demo_disability_status: Chronic illness
+  demo_driver_status: 'null'
+  demo_employment_status: Self-employed
+  demo_ethnicity_broad: South Asian
+  demo_generation: Boomer
+  demo_home_language: Heritage language
+  demo_household_income: $50k-100k
+  demo_housing_status: 'null'
+  demo_marital_status: 'null'
+  demo_parental_status: 'null'
+  demo_political_engagement: Disengaged
+  demo_relationship_length: 'null'
+  demo_religion_affiliation: 'null'
+  demo_sexual_orientation: Bisexual
+  demo_veteran_status: Veteran
+  dev_contribution_context: 'null'
+  dev_ic_manager_orientation: 'null'
+  dev_primary_work_surface: 'null'
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Student / learner
+  dev_toolchain_complexity: 'null'
+  domain: Public Sector
+  domain_characteristics: Hobbyist
+  dominant_trait: High extraversion
+  english_proficiency: None
+  fam_agronomy: Familiar
+  fam_anthropology: None
+  fam_archaeology: None
+  fam_architecture: None
+  fam_art_history: None
+  fam_brand_marketing: None
+  fam_cloud_infrastructure: None
+  fam_cognitive_science: None
+  fam_comparative_literature: None
+  fam_compilers: None
+  fam_computer_graphics: None
+  fam_computer_networking: None
+  fam_computer_vision: None
+  fam_cryptography: None
+  fam_cybersecurity: Proficient
+  fam_databases: None
+  fam_devops: None
+  fam_distributed_systems: None
+  fam_epidemiology: None
+  fam_ethics: None
+  fam_film_studies: None
+  fam_game_development: None
+  fam_graphic_design: Aware
+  fam_history: None
+  fam_horticulture: None
+  fam_human_computer_interaction: None
+  fam_industrial_design: None
+  fam_international_relations: None
+  fam_journalism: None
+  fam_landscape_design: None
+  fam_linguistics: None
+  fam_music_theory: None
+  fam_natural_language_processing: Expert
+  fam_nursing: None
+  fam_nutrition: None
+  fam_operating_systems: None
+  fam_performance_marketing: None
+  fam_pharmacology: None
+  fam_philosophy: Proficient
+  fam_political_science: Aware
+  fam_psychology: None
+  fam_public_health: None
+  fam_public_relations: None
+  fam_religious_studies: None
+  fam_sales_engineering: None
+  fam_seo: None
+  fam_sociology: Aware
+  fam_sports_science: None
+  fam_typography: None
+  fam_urban_planning: None
+  fam_ux_research: None
+  fam_veterinary_medicine: None
+  gender_identity: Self-described
+  github_contribution_mode: No coding activity
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: Some exposure
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: Some exposure
+  ind_consulting: None
+  ind_consumer_electronics: Experienced
+  ind_defense: None
+  ind_e_commerce: Veteran
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: Veteran
+  ind_healthcare: Some exposure
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: Some exposure
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: None
+  ind_technology: None
+  ind_telecommunications: Experienced
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  issue_engagement_style: No coding activity
+  lang_afrikaans: Native
+  lang_amharic: None
+  lang_arabic: None
+  lang_bengali: None
+  lang_cantonese: None
+  lang_czech: None
+  lang_danish: None
+  lang_dutch: None
+  lang_english: None
+  lang_finnish: None
+  lang_french: None
+  lang_german: None
+  lang_greek: None
+  lang_gujarati: None
+  lang_hausa: None
+  lang_hebrew: Conversational
+  lang_hindi: None
+  lang_hungarian: None
+  lang_igbo: Native
+  lang_indonesian: Conversational
+  lang_italian: None
+  lang_japanese: Basic
+  lang_korean: None
+  lang_malay: None
+  lang_mandarin: None
+  lang_marathi: None
+  lang_norwegian: None
+  lang_persian: None
+  lang_polish: None
+  lang_portuguese: None
+  lang_punjabi: None
+  lang_romanian: None
+  lang_russian: Native
+  lang_serbian: Native
+  lang_spanish: None
+  lang_swahili: None
+  lang_swedish: None
+  lang_tagalog: None
+  lang_tamil: None
+  lang_telugu: None
+  lang_thai: None
+  lang_turkish: None
+  lang_ukrainian: Basic
+  lang_urdu: None
+  lang_vietnamese: None
+  lang_yoruba: Conversational
+  lang_zulu: None
+  life_stage: Mid-life
+  lifex_career_path_shape: Entrepreneurial
+  lifex_geographic_mobility: Moved internationally
+  lifex_public_recognition: Private life
+  lifex_service_history: Occasional volunteer
+  lifex_travel_breadth: Well-traveled
+  major_life_events: None notable
+  mft_care_harm: Low
+  multilingualism: Monolingual
+  open_source_activity_level: No coding activity
+  political_lean: Center-right
+  pr_collaboration_style: No coding activity
+  primary_language: Hindi
+  region: Latin America
+  register: Regional dialect
+  release_maintenance_orientation: No coding activity
+  risk_tolerance: Balanced
+  role_function: Sales / GTM
+  safety_sensitivity: Sensitive personal
+  schwartz_value_achievement: Low
+  schwartz_value_benevolence: Very high
+  schwartz_value_conformity: High
+  schwartz_value_power: Average
+  schwartz_value_self_direction: Very high
+  sdt_need_autonomy: Very high
+  sdt_need_competence: Very low
+  sdt_need_relatedness: High
+  seniority: Lead / Principal
+  socioeconomic_band: Lower-middle
+  subject_specialty: Robotics
+  topic_activism: Indifferent
+  topic_investing: Passionate
+  topic_parenting: Averse
+  topic_politics: Averse
+  topic_spirituality: Averse
+  trait_adaptability: Strong
+  trait_ambition: Signature
+  trait_appreciation_of_beauty: Slight
+  trait_bravery: Strong
+  trait_capacity_for_love: Strong
+  trait_competitiveness: Moderate
+  trait_creativity: Absent
+  trait_curiosity: Moderate
+  trait_discipline: Absent
+  trait_empathy: Signature
+  trait_fairness: Signature
+  trait_forgiveness: Strong
+  trait_generosity: Signature
+  trait_gratitude: Absent
+  trait_honesty: Strong
+  trait_hope_optimism: Moderate
+  trait_humility: Slight
+  trait_kindness: Moderate
+  trait_leadership: Strong
+  trait_love_of_learning: Absent
+  trait_loyalty: Slight
+  trait_open_mindedness: Slight
+  trait_perseverance: Signature
+  trait_perspective: Strong
+  trait_playfulness: Signature
+  trait_prudence: Strong
+  trait_resilience: Absent
+  trait_self_regulation: Slight
+  trait_social_intelligence: Signature
+  trait_spirituality: Strong
+  trait_teamwork: Signature
+  trait_zest: Strong
+  urbanicity: Nomadic / remote
+  val_achievement: Minor
+  val_career_success: Moderate
+  val_community: Important
+  val_family: Core value
+  val_helping_others: Core value
+  val_independence: Core value
+  val_power_influence: Minor
+  val_social_status: Irrelevant
+  values_priority: Security
+  years_experience: 0-2

@@ -1,0 +1,60 @@
+persona_id: '0310'
+version: '1.0'
+source: synthetic
+display_name: Tomas Horvat
+dimensions:
+  age_bracket: Under 5
+  att_consumerism: Enthusiast
+  att_online_reviews: Opposed
+  att_social_media: Opposed
+  cog_abstraction: Balanced
+  cog_ambiguity_tolerance: High
+  cog_assertiveness: High
+  cog_attention_span: Very long
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_confidence_calibration: Confident
+  cog_conflict_approach: Confronting
+  cog_curiosity: Very high
+  cog_decision_speed: Balanced
+  cog_detail_orientation: Moderate
+  cog_directness: Indirect
+  cog_emoji_use: Never
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: High
+  cog_feedback_receptiveness: Very high
+  cog_formality: Formal
+  cog_humor: Serious
+  cog_numeracy_comfort: Very high
+  cog_open_mindedness: Moderate
+  cog_optimism: Moderate
+  cog_patience: Low
+  cog_perfectionism: High
+  cog_politeness: Neutral
+  cog_question_asking: Sometimes
+  cog_risk_framing: Balanced
+  cog_skepticism: Low
+  cog_storytelling: Moderate
+  cog_use_of_jargon: Light
+  cog_verbosity: Balanced
+  cog_visual_vs_verbal: Verbal
+  decision_style: Directive
+  domain: Engineering
+  dominant_trait: High openness
+  fam_aviation: Aware
+  fam_photography: Proficient
+  gender_identity: Non-binary
+  life_stage: Parent of young kids
+  lstyle_primary_social: Reddit
+  need_for_closure: Average
+  region: Sub-Saharan Africa
+  risk_tolerance: Balanced
+  skill_diy_repair: Advanced
+  skill_logical_reasoning: Beginner
+  skill_problem_solving: Advanced
+  skill_research: Beginner
+  socioeconomic_band: Upper-middle
+  sport_boxing: Casual
+  topic_fitness: Neutral
+  topic_sustainability: Interested
+  trust_level: Hostile
+  values_priority: Tradition

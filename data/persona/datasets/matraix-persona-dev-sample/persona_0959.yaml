@@ -1,0 +1,89 @@
+persona_id: 0959
+version: '1.0'
+source: synthetic
+display_name: Clara Müller
+dimensions:
+  age_bracket: 45-54
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Currently mostly AI-assisted
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_testing: Plans mostly AI use
+  att_ai: Skeptical
+  att_open_source: Enthusiast
+  code_comment_style: Extensive inline comments
+  codebase_onboarding_style: Asks teammates / AI for map
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  debugging_strategy: Search / ask externally
+  demo_employment_status: Self-employed
+  demo_generation: Millennial
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Student / learner
+  domain: Social Sciences
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Familiar
+  fam_data_science: Proficient
+  fam_databases: Expert
+  fam_devops: Familiar
+  fam_machine_learning: Proficient
+  fam_operating_systems: Familiar
+  fam_statistics: Familiar
+  gender_identity: Non-binary
+  highest_education: Associate's
+  life_stage: Student
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Traditional track
+  lstyle_commute_mode: Remote
+  lstyle_device_ecosystem: Apple
+  need_for_cognition: Average
+  open_source_activity_level: Regular contributor
+  peeve_being_interrupted: Neutral
+  prog_bash: Familiar
+  prog_lua: Proficient
+  prog_python: Proficient
+  prog_r: Proficient
+  prog_rust: Expert
+  prog_sql: Proficient
+  region: Latin America
+  risk_tolerance: Risk-averse
+  role_function: Teaching
+  sdt_need_autonomy: Very low
+  sdt_need_competence: Average
+  sdt_need_relatedness: Low
+  skill_code_review: Master
+  skill_coding: Master
+  skill_data_analysis: Beginner
+  skill_debugging: Master
+  skill_problem_solving: Intermediate
+  socioeconomic_band: Upper-middle
+  stackoverflow_usage_pattern: Multiple times daily
+  subject_specialty: Constitutional law
+  tech_savviness: Digital native
+  tool_aws: Regular
+  tool_chatgpt: Tried it
+  tool_microsoft_teams: Power user
+  tool_python: Regular
+  tool_r: Regular
+  tool_slack: Occasional
+  tool_sql: Power user
+  tool_trello: Regular
+  tool_vim: Regular
+  tool_zoom: Never used
+  topic_productivity: Passionate
+  topic_self_improvement: Interested
+  trait_adaptability: Strong
+  trait_curiosity: Strong
+  trait_love_of_learning: Moderate
+  val_achievement: Important
+  val_knowledge_truth: Minor
+  val_personal_growth: Irrelevant
+  values_priority: Tradition
+  years_experience: 0-2

@@ -1,0 +1,338 @@
+persona_id: 0479
+version: '1.0'
+source: synthetic
+display_name: Marco Rossi
+dimensions:
+  age_bracket: Under 5
+  ai_task_code_generation: Not applicable
+  ai_task_code_review: Not applicable
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Not applicable
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Not applicable
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Not applicable
+  ai_task_testing: Not applicable
+  att_ai: Opposed
+  att_data_privacy: Neutral
+  att_free_speech: Neutral
+  att_new_technology: Enthusiast
+  att_organized_religion: Positive
+  att_privacy_vs_security: Neutral
+  att_rapid_change: Enthusiast
+  att_risk_taking: Positive
+  bfi2_domain_agreeableness: Very high
+  bfi2_domain_conscientiousness: Low
+  bfi2_facet_compassion: Average
+  bfi2_facet_respectfulness: Average
+  bfi2_facet_responsibility: Very low
+  bfi2_facet_trust: Very high
+  big5_altruism: Low
+  big5_cautiousness: Low
+  big5_cooperation: Low
+  big5_dutifulness: High
+  big5_friendliness: High
+  big5_morality: Low
+  big5_sympathy: Very low
+  big5_trust: Average
+  coding_agent_adoption_barrier: Accuracy / reliability concerns
+  coding_agent_autonomy_preference: Step-by-step pair programming
+  coding_agent_context_sharing_comfort: Shares selected files only
+  coding_agent_control_expectation: Agent may run broad tasks autonomously
+  coding_agent_explanation_preference: Show diffs / tests first
+  coding_agent_failure_tolerance: Does not use agents
+  coding_agent_memory_preference: Prefers stateless interactions
+  coding_agent_security_expectation: Not a priority
+  coding_agent_tool_integration_preference: Chat / browser integrated
+  coding_agent_usage_frequency: Weekly
+  coding_agent_workflow_impact: No clear change
+  coding_ai_learning_source: AI-enabled coding tools
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_ai_capability_importance: Not a factor
+  coding_tool_ethics_blocker: Minor concern
+  coding_tool_reliability_latency_importance: Moderate
+  coding_tool_security_privacy_blocker: Hard blocker
+  cog_ambiguity_tolerance: High
+  cog_attention_span: Very short
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_confidence_calibration: Cautious
+  cog_decision_speed: Deliberate
+  cog_detail_orientation: High
+  cog_directness: Indirect
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: Low
+  cog_formality: Slangy
+  cog_humor: Wholesome
+  cog_learning_pace: Very fast
+  cog_optimism: Moderate
+  cog_patience: Moderate
+  cog_perfectionism: Moderate
+  cog_politeness: Polite
+  cog_precision_of_language: Average
+  cog_skepticism: Very high
+  cog_use_of_jargon: Avoids jargon
+  cog_verbosity: Rambling
+  cult_argentina: Native
+  cult_australia: Lived there
+  cult_bangladesh: Unfamiliar
+  cult_brazil: Native
+  cult_canada: Unfamiliar
+  cult_china: Studied
+  cult_egypt: Visited
+  cult_ethiopia: Studied
+  cult_france: Unfamiliar
+  cult_germany: Native
+  cult_greece: Native
+  cult_india: Unfamiliar
+  cult_indonesia: Unfamiliar
+  cult_iran: Lived there
+  cult_israel: Lived there
+  cult_italy: Unfamiliar
+  cult_japan: Native
+  cult_kenya: Visited
+  cult_malaysia: Unfamiliar
+  cult_mexico: Unfamiliar
+  cult_netherlands: Studied
+  cult_new_zealand: Visited
+  cult_nigeria: Lived there
+  cult_pakistan: Unfamiliar
+  cult_philippines: Visited
+  cult_poland: Studied
+  cult_portugal: Native
+  cult_russia: Visited
+  cult_saudi_arabia: Native
+  cult_singapore: Unfamiliar
+  cult_south_africa: Studied
+  cult_south_korea: Unfamiliar
+  cult_spain: Visited
+  cult_sweden: Studied
+  cult_thailand: Native
+  cult_turkey: Native
+  cult_uae: Studied
+  cult_united_kingdom: Native
+  cult_united_states: Studied
+  cult_vietnam: Visited
+  cultural_background: Middle Eastern
+  decision_style: Directive
+  demo_disability_status: Physical
+  demo_employment_status: Part-time
+  demo_ethnicity_broad: Multiracial
+  demo_generation: Gen Z
+  demo_home_language: Same as primary
+  demo_marital_status: Engaged
+  demo_parental_status: Not a parent
+  demo_relationship_length: 15+ years
+  demo_religion_affiliation: Muslim
+  domain: Arts & Humanities
+  dominant_trait: Balanced
+  dospert_ethical_risk_tolerance: Very high
+  dospert_social_risk_tolerance: Very high
+  english_proficiency: Intermediate (B1-B2)
+  expertise_gap: Novice asking expert
+  fam_3d_modeling: None
+  fam_actuarial_science: None
+  fam_animation: None
+  fam_aviation: Aware
+  fam_cinematography: None
+  fam_counseling: None
+  fam_culinary_arts: Expert
+  fam_curriculum_design: Expert
+  fam_deep_learning: None
+  fam_diplomacy: None
+  fam_ethics: Familiar
+  fam_fashion_design: None
+  fam_forestry: None
+  fam_geographic_information_systems: None
+  fam_hospitality_management: None
+  fam_human_resources: Expert
+  fam_insurance: None
+  fam_lean_manufacturing: None
+  fam_library_science: Proficient
+  fam_logistics: None
+  fam_machine_learning: None
+  fam_marine_biology: None
+  fam_maritime_navigation: None
+  fam_materials_science: None
+  fam_meteorology: None
+  fam_military_strategy: None
+  fam_mining: None
+  fam_music_production: None
+  fam_nanotechnology: None
+  fam_nuclear_engineering: None
+  fam_operations_management: Familiar
+  fam_organizational_psychology: None
+  fam_paleontology: Proficient
+  fam_pedagogy: Aware
+  fam_pediatrics: Proficient
+  fam_petroleum_engineering: None
+  fam_philosophy: Aware
+  fam_photography: None
+  fam_political_science: None
+  fam_private_equity: None
+  fam_product_management: Proficient
+  fam_project_management: Familiar
+  fam_quality_assurance: None
+  fam_real_estate: None
+  fam_religious_studies: Familiar
+  fam_renewable_energy: Familiar
+  fam_social_work: None
+  fam_sommelier_knowledge: None
+  fam_sound_engineering: Familiar
+  fam_special_education: None
+  fam_supply_chain: Familiar
+  fam_textiles: None
+  fam_theology: Expert
+  fam_venture_capital: Proficient
+  gender_identity: Non-binary
+  highest_education: Master's
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: Veteran
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_education: Experienced
+  ind_energy: None
+  ind_entertainment: Experienced
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: Veteran
+  ind_government: None
+  ind_healthcare: Veteran
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: Veteran
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: Some exposure
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: None
+  ind_technology: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  intent: Vent / support
+  interpersonal_agency_dominance: Low
+  interpersonal_communion_warmth: Very low
+  lang_english: Basic
+  life_stage: Parent of young kids
+  lifex_adversity_level: Minor setbacks
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Returned as adult
+  lifex_entrepreneurship_history: Exited a company
+  lifex_faith_journey: Converted
+  lifex_formative_decade: 2000s
+  lifex_immigration_generation: Returnee / repatriate
+  lifex_languages_lifetime: Two
+  lifex_loss_experience: Lost a partner / child
+  lifex_parenting_journey: No children
+  lifex_relationship_history: Married once
+  lstyle_work_schedule: Shift work
+  major_life_events: Migration / immigration
+  mft_care_harm: High
+  mft_fairness_cheating: Average
+  mft_loyalty_betrayal: Low
+  need_for_closure: Average
+  need_for_cognition: Very high
+  pref_competition_vs_collab: Collaborative
+  pref_detail_brief_vs_full: Balanced
+  pref_early_vs_late: Mainstream
+  pref_novelty_vs_familiarity: Always novel
+  pref_quality_vs_quantity: Quantity-leaning
+  pref_speed_vs_accuracy: Speed first
+  pref_stability_vs_change: Craves change
+  primary_language: French
+  prior_context: Long ongoing project
+  query_complexity: Simple factual
+  region: Sub-Saharan Africa
+  register: Technical jargon
+  religiosity: Observant
+  risk_tolerance: Balanced
+  safety_sensitivity: Sensitive personal
+  schwartz_value_benevolence: High
+  schwartz_value_conformity: Low
+  schwartz_value_security: Very low
+  schwartz_value_tradition: High
+  schwartz_value_universalism: Very high
+  sdt_need_competence: Very low
+  sdt_need_relatedness: High
+  seniority: Director
+  skill_empathy: Advanced
+  skill_fact_checking: Master
+  skill_networking: Intermediate
+  socioeconomic_band: High income
+  subject_specialty: Comparative literature
+  tech_savviness: Comfortable
+  tone_expected: Detailed
+  tool_airtable: Power user
+  tool_asana: Never used
+  tool_chatgpt: Regular
+  tool_claude: Tried it
+  tool_github_copilot: Power user
+  tool_linux_cli: Power user
+  tool_midjourney: Regular
+  tool_postman: Never used
+  tool_quickbooks: Power user
+  tool_shopify: Never used
+  tool_stripe: Regular
+  tool_trello: Never used
+  tool_unity: Power user
+  tool_unreal_engine: Never used
+  tool_webflow: Tried it
+  tool_wordpress: Regular
+  tool_xero: Occasional
+  tool_zapier: Never used
+  tool_zoom: Never used
+  topic_parenting: Indifferent
+  topic_philosophy: Passionate
+  topic_religion: Indifferent
+  topic_spirituality: Indifferent
+  topic_technology: Passionate
+  trait_empathy: Absent
+  trait_honesty: Absent
+  trait_kindness: Absent
+  trait_loyalty: Strong
+  trait_playfulness: Strong
+  trait_prudence: Strong
+  trust_level: Trusting
+  val_community: Minor
+  val_equality: Core value
+  val_fun_enjoyment: Irrelevant
+  val_helping_others: Important
+  val_integrity_honesty: Minor
+  val_justice_fairness: Irrelevant
+  val_knowledge_truth: Minor
+  val_loyalty: Moderate
+  val_order_structure: Minor
+  val_security_stability: Core value
+  val_spirituality_faith: Moderate
+  val_tradition: Moderate
+  values_priority: Security
+  years_experience: 3-5

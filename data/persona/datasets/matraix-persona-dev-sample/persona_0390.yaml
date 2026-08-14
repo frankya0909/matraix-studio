@@ -1,0 +1,335 @@
+persona_id: 0390
+version: '1.0'
+source: synthetic
+display_name: Emma Dubois
+dimensions:
+  age_bracket: Under 5
+  att_authority: Positive
+  att_new_technology: Skeptical
+  att_risk_taking: Neutral
+  att_traditional_gender_roles: 'null'
+  big5_achievement_striving: Very low
+  big5_adventurousness: Low
+  big5_cautiousness: Low
+  big5_dutifulness: Average
+  big5_excitement_seeking: Low
+  big5_self_efficacy: Very high
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  company_size: NGO
+  cult_argentina: Studied
+  cult_australia: Studied
+  cult_bangladesh: Studied
+  cult_brazil: Native
+  cult_canada: Unfamiliar
+  cult_china: Lived there
+  cult_egypt: Studied
+  cult_ethiopia: Lived there
+  cult_france: Visited
+  cult_germany: Studied
+  cult_greece: Studied
+  cult_india: Lived there
+  cult_indonesia: Visited
+  cult_iran: Visited
+  cult_israel: Unfamiliar
+  cult_italy: Unfamiliar
+  cult_japan: Lived there
+  cult_kenya: Visited
+  cult_malaysia: Visited
+  cult_mexico: Native
+  cult_netherlands: Studied
+  cult_new_zealand: Unfamiliar
+  cult_nigeria: Unfamiliar
+  cult_pakistan: Studied
+  cult_philippines: Native
+  cult_poland: Unfamiliar
+  cult_portugal: Visited
+  cult_russia: Native
+  cult_saudi_arabia: Visited
+  cult_singapore: Visited
+  cult_south_africa: Native
+  cult_south_korea: Studied
+  cult_spain: Lived there
+  cult_sweden: Native
+  cult_thailand: Native
+  cult_turkey: Native
+  cult_uae: Lived there
+  cult_united_kingdom: Studied
+  cult_united_states: Visited
+  cult_vietnam: Visited
+  cultural_background: Mixed / diaspora
+  decision_style: Directive
+  demo_birth_order: Youngest
+  demo_children_count: 1 child
+  demo_citizenship_status: Visa holder
+  demo_disability_status: Prefers not to say
+  demo_driver_status: 'null'
+  demo_employment_status: Student
+  demo_ethnicity_broad: Pacific Islander
+  demo_generation: Gen Alpha
+  demo_home_language: 'null'
+  demo_household_income: 'null'
+  demo_housing_status: 'null'
+  demo_marital_status: 'null'
+  demo_parental_status: New parent
+  demo_political_engagement: 'null'
+  demo_relationship_length: 'null'
+  demo_religion_affiliation: 'null'
+  demo_sexual_orientation: 'null'
+  demo_veteran_status: Reserve / guard
+  domain: Arts & Humanities
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High neuroticism
+  dospert_health_safety_risk_tolerance: Low
+  english_proficiency: Intermediate (B1-B2)
+  fam_aviation: Familiar
+  fam_military_strategy: Proficient
+  gender_identity: Non-binary
+  github_contribution_mode: No coding activity
+  health_assistive_tech: None
+  health_attention_condition: None
+  health_caregiver_status: Child caregiver
+  health_chronic_condition: None
+  health_cognitive_load_capacity: Very high
+  health_color_vision: Color-blind
+  health_contrast_need: 'No'
+  health_dexterity: Full
+  health_dietary_restriction: 'null'
+  health_energy_level: Very high
+  health_fitness_level: Average
+  health_general_health: Excellent
+  health_health_literacy: High
+  health_hearing: Mild loss
+  health_insurance_status: 'null'
+  health_medication_use: 'null'
+  health_mental_health: In crisis
+  health_mobility: Full
+  health_motion_sensitivity: None
+  health_neurodivergence: ADHD
+  health_pain_level: Mild
+  health_sleep_quality: 'null'
+  health_stress_level: Moderate
+  health_text_size_need: Requires
+  health_vision: Blind
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: Veteran
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: Experienced
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: Some exposure
+  ind_e_commerce: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: Some exposure
+  ind_gaming: None
+  ind_government: Veteran
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: Veteran
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: Experienced
+  ind_technology: None
+  ind_telecommunications: Experienced
+  ind_textiles: Veteran
+  ind_transportation: Veteran
+  ind_travel_tourism: None
+  ind_utilities: None
+  issue_engagement_style: No coding activity
+  lang_afrikaans: Fluent
+  lang_amharic: None
+  lang_arabic: Native
+  lang_bengali: None
+  lang_cantonese: None
+  lang_czech: Fluent
+  lang_danish: None
+  lang_dutch: None
+  lang_english: Native
+  lang_finnish: Fluent
+  lang_french: Conversational
+  lang_german: None
+  lang_greek: None
+  lang_gujarati: None
+  lang_hausa: None
+  lang_hebrew: None
+  lang_hindi: Conversational
+  lang_hungarian: None
+  lang_igbo: None
+  lang_indonesian: None
+  lang_italian: None
+  lang_japanese: None
+  lang_korean: None
+  lang_malay: Fluent
+  lang_mandarin: None
+  lang_marathi: None
+  lang_norwegian: None
+  lang_persian: None
+  lang_polish: None
+  lang_portuguese: None
+  lang_punjabi: None
+  lang_romanian: None
+  lang_russian: Fluent
+  lang_serbian: None
+  lang_spanish: None
+  lang_swahili: None
+  lang_swedish: None
+  lang_tagalog: None
+  lang_tamil: Fluent
+  lang_telugu: None
+  lang_thai: None
+  lang_turkish: None
+  lang_ukrainian: Native
+  lang_urdu: None
+  lang_vietnamese: None
+  lang_yoruba: None
+  lang_zulu: None
+  life_stage: Student
+  lifex_adversity_level: Minor setbacks
+  lifex_career_path_shape: Entrepreneurial
+  lifex_formative_decade: 1960s-70s
+  lifex_geographic_mobility: Moved within region
+  lifex_languages_lifetime: Two
+  lifex_military_history: Served briefly
+  lifex_public_recognition: Industry-recognized
+  lifex_service_history: Public office
+  lifex_travel_breadth: A few countries
+  lifex_turning_point: Career break
+  major_life_events: Caregiving
+  multilingualism: Bilingual
+  need_for_cognition: High
+  open_source_activity_level: No coding activity
+  pr_collaboration_style: No coding activity
+  primary_language: Russian
+  region: Eastern Europe
+  register: 'null'
+  release_maintenance_orientation: No coding activity
+  risk_tolerance: Risk-seeking
+  role_function: Design
+  schwartz_value_achievement: Very high
+  schwartz_value_benevolence: High
+  schwartz_value_conformity: Very low
+  schwartz_value_hedonism: Average
+  schwartz_value_power: Average
+  schwartz_value_security: Very high
+  schwartz_value_self_direction: Very low
+  schwartz_value_stimulation: Very low
+  schwartz_value_tradition: Very high
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: Very high
+  sdt_need_competence: Very high
+  sdt_need_relatedness: High
+  skill_audio_production: None
+  skill_baking: None
+  skill_budgeting: None
+  skill_coaching: None
+  skill_code_review: Beginner
+  skill_coding: None
+  skill_conflict_resolution: None
+  skill_cooking: None
+  skill_copywriting: None
+  skill_critical_thinking: Intermediate
+  skill_data_analysis: None
+  skill_data_visualization: None
+  skill_debugging: None
+  skill_design_thinking: None
+  skill_diy_repair: None
+  skill_drawing: None
+  skill_driving: None
+  skill_editing: None
+  skill_financial_modeling: None
+  skill_gardening: None
+  skill_interpretation: None
+  skill_investing: None
+  skill_language_learning: None
+  skill_leadership: Advanced
+  skill_logical_reasoning: Beginner
+  skill_mathematics: Beginner
+  skill_mental_arithmetic: Advanced
+  skill_mentoring: None
+  skill_negotiation: None
+  skill_painting: None
+  skill_people_management: None
+  skill_photography: Master
+  skill_prioritization: None
+  skill_problem_solving: Intermediate
+  skill_product_strategy: None
+  skill_project_management: None
+  skill_prototyping: None
+  skill_public_speaking: None
+  skill_research: None
+  skill_sketching: None
+  skill_spreadsheet_modeling: None
+  skill_statistical_modeling: None
+  skill_storytelling: None
+  skill_system_design: None
+  skill_technical_writing: None
+  skill_time_management: Intermediate
+  skill_translation: None
+  skill_video_editing: None
+  skill_videography: None
+  skill_writing: None
+  socioeconomic_band: 'null'
+  trait_adaptability: Signature
+  trait_ambition: Strong
+  trait_appreciation_of_beauty: Moderate
+  trait_bravery: Slight
+  trait_capacity_for_love: Moderate
+  trait_competitiveness: Signature
+  trait_creativity: Signature
+  trait_curiosity: Strong
+  trait_discipline: Moderate
+  trait_empathy: Signature
+  trait_fairness: Absent
+  trait_forgiveness: Moderate
+  trait_generosity: Signature
+  trait_gratitude: Absent
+  trait_honesty: Moderate
+  trait_hope_optimism: Signature
+  trait_humility: Absent
+  trait_kindness: Moderate
+  trait_leadership: Strong
+  trait_love_of_learning: Absent
+  trait_loyalty: Moderate
+  trait_open_mindedness: Moderate
+  trait_perseverance: Slight
+  trait_perspective: Moderate
+  trait_playfulness: Slight
+  trait_prudence: Moderate
+  trait_resilience: Slight
+  trait_self_regulation: Strong
+  trait_social_intelligence: Slight
+  trait_spirituality: Strong
+  trait_teamwork: Strong
+  trait_zest: Signature
+  urbanicity: 'null'
+  val_achievement: Core value
+  val_adventure: Irrelevant
+  val_career_success: Important
+  val_patriotism: Moderate
+  val_recognition: Irrelevant
+  values_priority: Novelty

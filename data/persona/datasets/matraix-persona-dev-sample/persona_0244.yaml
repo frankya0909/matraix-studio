@@ -1,0 +1,89 @@
+persona_id: '0244'
+version: '1.0'
+source: synthetic
+display_name: Anika Das
+dimensions:
+  age_bracket: Under 5
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Plans partial AI use
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Plans partial AI use
+  att_ai: Positive
+  codebase_onboarding_style: Experiments by changing code
+  coding_agent_usage_frequency: Daily
+  coding_ai_learning_source: Peers / mentors
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Tried but not active
+  cog_detail_orientation: Low
+  cog_reading_vs_watching: Prefers reading
+  company_size: Academia
+  demo_employment_status: Part-time
+  demo_generation: Boomer
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Embedded / systems developer
+  dev_toolchain_complexity: Highly fragmented toolchain
+  developer_help_seeking_preference: Search docs first
+  domain: Social Sciences
+  domain_characteristics: Skeptic / critic
+  dominant_trait: Balanced
+  emotional_state: Urgent
+  fam_cloud_infrastructure: Proficient
+  fam_compilers: Expert
+  fam_cybersecurity: Aware
+  fam_databases: Proficient
+  fam_devops: Proficient
+  fam_machine_learning: Aware
+  fam_operating_systems: Expert
+  gender_identity: Self-described
+  highest_education: Master's
+  ind_technology: Veteran
+  life_stage: Career change
+  lifex_education_journey: Advanced degrees
+  lstyle_commute_mode: Remote
+  lstyle_device_ecosystem: Mixed
+  pref_speed_vs_accuracy: Speed-leaning
+  prog_bash: Expert
+  prog_javascript: Expert
+  prog_powershell: Familiar
+  prog_sql: Proficient
+  prog_typescript: Familiar
+  region: Sub-Saharan Africa
+  risk_tolerance: Balanced
+  role_function: Operations
+  skill_code_review: Intermediate
+  skill_coding: Master
+  skill_critical_thinking: Beginner
+  skill_debugging: Intermediate
+  skill_logical_reasoning: Intermediate
+  skill_problem_solving: Master
+  skill_research: Intermediate
+  skill_system_design: Beginner
+  skill_writing: Beginner
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Asks questions
+  stackoverflow_usage_pattern: Weekly reference
+  tech_savviness: Comfortable
+  tool_azure: Never used
+  tool_docker: Power user
+  tool_jira: Power user
+  tool_kubernetes: Occasional
+  tool_microsoft_teams: Power user
+  tool_sql: Regular
+  tool_vs_code: Regular
+  trait_adaptability: Slight
+  trait_love_of_learning: Absent
+  val_achievement: Irrelevant
+  val_independence: Moderate
+  val_knowledge_truth: Irrelevant
+  values_priority: Achievement
+  years_experience: 0-2

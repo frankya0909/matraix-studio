@@ -1,0 +1,55 @@
+persona_id: 0892
+version: '1.0'
+source: synthetic
+display_name: Petra Jansen
+dimensions:
+  age_bracket: Under 5
+  att_online_reviews: Enthusiast
+  demo_children_count: 3+ children
+  demo_generation: Millennial
+  demo_parental_status: Parent of adults
+  domain: Skilled Trades
+  domain_characteristics: Educator
+  dominant_trait: High conscientiousness
+  economic_motivation: Cost-sensitive
+  fam_textiles: Aware
+  gender_identity: Self-described
+  health_dietary_restriction: Medical
+  life_stage: Parent of young kids
+  lifex_adversity_level: Sheltered
+  lifex_parenting_journey: Grown children
+  lstyle_diet_type: Omnivore
+  major_life_events: Military service
+  region: North America
+  risk_tolerance: Risk-seeking
+  skill_cooking: Intermediate
+  skill_critical_thinking: Beginner
+  skill_empathy: Intermediate
+  skill_research: Intermediate
+  skill_storytelling: Intermediate
+  skill_writing: Beginner
+  socioeconomic_band: Low income
+  sport_swimming: Play
+  topic_fitness: Neutral
+  topic_interior_design: Averse
+  topic_spirituality: Averse
+  trait_adaptability: Slight
+  trait_ambition: Slight
+  trait_bravery: Absent
+  trait_creativity: Absent
+  trait_curiosity: Strong
+  trait_forgiveness: Strong
+  trait_hope_optimism: Absent
+  trait_humility: Absent
+  trait_kindness: Slight
+  trait_love_of_learning: Slight
+  trait_loyalty: Moderate
+  trait_perseverance: Moderate
+  trait_playfulness: Strong
+  trait_self_regulation: Signature
+  trait_spirituality: Strong
+  trust_level: Skeptical
+  val_creativity_self_expression: Core value
+  val_family: Irrelevant
+  val_health: Moderate
+  values_priority: Community

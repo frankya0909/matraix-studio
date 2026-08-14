@@ -1,0 +1,73 @@
+persona_id: '0772'
+version: '1.0'
+source: synthetic
+display_name: Arif Hassan
+dimensions:
+  age_bracket: 13-17
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Plans mostly AI use
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_testing: Does not plan AI use
+  att_ai: Neutral
+  att_new_technology: Enthusiast
+  att_open_source: Enthusiast
+  code_comment_style: No comments
+  code_dependencies_approach: Prefer custom implementations
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very unfavorable
+  cog_big_picture_vs_detail: Both
+  cog_reading_vs_watching: Strongly prefers video
+  company_size: NGO
+  debugging_strategy: Trial-and-error
+  demo_employment_status: Retired
+  demo_generation: Boomer
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Student developer
+  dev_role_archetype: Back-end developer
+  domain: Law & Policy
+  dominant_trait: High openness
+  fam_cloud_infrastructure: Familiar
+  fam_databases: Proficient
+  fam_devops: Familiar
+  fam_operating_systems: Expert
+  gender_identity: Woman
+  highest_education: Vocational / cert
+  ind_technology: Experienced
+  life_stage: Mid-life
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Advanced degrees
+  lstyle_device_ecosystem: Linux
+  lstyle_primary_messenger: WeChat
+  need_for_closure: Very low
+  open_source_activity_level: Regular contributor
+  peeve_being_interrupted: Fine
+  pref_team_vs_solo: Strongly solo
+  region: MENA
+  risk_tolerance: Risk-seeking
+  role_function: Research
+  skill_code_review: Beginner
+  skill_coding: Advanced
+  skill_debugging: Beginner
+  skill_problem_solving: Advanced
+  skill_research: Master
+  socioeconomic_band: Middle
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Weekly reference
+  tech_savviness: Comfortable
+  tool_chatgpt: Regular
+  tool_github_copilot: Tried it
+  tool_zoom: Never used
+  topic_productivity: Passionate
+  topic_self_improvement: Passionate
+  trait_adaptability: Strong
+  trait_curiosity: Moderate
+  trait_love_of_learning: Moderate
+  values_priority: Achievement
+  years_experience: 20+

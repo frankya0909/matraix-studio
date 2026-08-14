@@ -1,0 +1,55 @@
+persona_id: 0852
+version: '1.0'
+source: synthetic
+display_name: Avery Kim
+dimensions:
+  academic_field: Humanities
+  age_bracket: 85+
+  att_ai: Positive
+  codebase_onboarding_style: Asks teammates / AI for map
+  coding_agent_adoption_barrier: Learning / setup effort
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Never used
+  company_size: Mid (500-5k)
+  debugging_strategy: Trial-and-error
+  demo_employment_status: Part-time
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Student developer
+  dev_role_archetype: Front-end developer
+  domain: Skilled Trades
+  domain_characteristics: Student
+  dominant_trait: High neuroticism
+  fam_compilers: Aware
+  fam_databases: Familiar
+  fam_devops: Aware
+  fam_operating_systems: Familiar
+  gender_identity: Woman
+  highest_education: Postdoc
+  ind_technology: Some exposure
+  lang_english: Conversational
+  life_stage: Retirement
+  lifex_education_journey: Vocational / trade
+  lstyle_commute_mode: Bike
+  lstyle_device_ecosystem: Linux
+  lstyle_primary_messenger: WeChat
+  pref_early_vs_late: Bleeding edge
+  pref_team_vs_solo: Strongly team
+  prog_sql: Expert
+  region: Western Europe
+  risk_tolerance: Cautious
+  role_function: Marketing
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Never used
+  tool_chatgpt: Power user
+  tool_jetbrains_ides: Power user
+  tool_jira: Tried it
+  tool_notion: Regular
+  tool_python: Power user
+  tool_slack: Occasional
+  tool_zoom: Power user
+  trait_love_of_learning: Moderate
+  values_priority: Tradition
+  years_experience: 6-10

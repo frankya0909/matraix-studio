@@ -1,0 +1,84 @@
+persona_id: '0223'
+version: '1.0'
+source: synthetic
+display_name: Yuki Sato
+dimensions:
+  age_bracket: 65-74
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Does not plan AI use
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Plans mostly AI use
+  ai_task_testing: Does not plan AI use
+  att_ai: Positive
+  att_rapid_change: Enthusiast
+  code_error_handling: Minimal error handling
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_agent_failure_tolerance: High tolerance for experimental work
+  coding_agent_usage_frequency: Not yet but interested
+  coding_agent_workflow_impact: Major productivity increase
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Actively avoids
+  cog_learning_pace: Deliberate
+  cog_question_asking: Asks often
+  demo_employment_status: Unemployed
+  demo_generation: Gen Alpha
+  demo_household_income: $100k-200k
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Student developer
+  dev_role_archetype: Engineering manager / lead
+  developer_help_seeking_preference: Experiment / debug first
+  domain: Finance & Economics
+  domain_characteristics: Hobbyist
+  dominant_trait: High conscientiousness
+  emotional_state: Excited
+  fam_cloud_infrastructure: Aware
+  fam_data_science: Expert
+  fam_databases: Aware
+  fam_machine_learning: Aware
+  fam_operating_systems: Aware
+  gender_identity: Woman
+  highest_education: Associate's
+  ind_technology: Experienced
+  institution_tier: Online / bootcamp
+  life_stage: Early career
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Advanced degrees
+  lstyle_commute_mode: Car
+  pref_speed_vs_accuracy: Speed first
+  pref_team_vs_solo: Team-leaning
+  prog_bash: Familiar
+  prog_python: Expert
+  region: Eastern Europe
+  risk_tolerance: Risk-averse
+  role_function: Engineering
+  skill_coding: Master
+  skill_data_analysis: Beginner
+  skill_problem_solving: Master
+  skill_research: Beginner
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Answers questions
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  subject_specialty: Structural engineering
+  tool_jira: Tried it
+  tool_microsoft_teams: Regular
+  tool_python: Tried it
+  topic_productivity: Indifferent
+  topic_self_improvement: Averse
+  trait_adaptability: Strong
+  trait_love_of_learning: Signature
+  val_achievement: Important
+  val_independence: Moderate
+  val_knowledge_truth: Important
+  val_personal_growth: Moderate
+  values_priority: Autonomy
+  years_experience: 6-10

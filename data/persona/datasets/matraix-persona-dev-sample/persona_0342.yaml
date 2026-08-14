@@ -1,0 +1,67 @@
+persona_id: '0342'
+version: '1.0'
+source: synthetic
+display_name: Rohan Kapoor
+dimensions:
+  age_bracket: 18-24
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Plans mostly AI use
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Plans partial AI use
+  ai_task_testing: Currently mostly AI-assisted
+  att_new_technology: Enthusiast
+  att_online_reviews: Skeptical
+  codebase_onboarding_style: Reads architecture / docs first
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Tried but not active
+  debugging_strategy: Add logging / instrumentation
+  demo_employment_status: Student
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Game developer
+  domain: Education
+  domain_characteristics: Educator
+  dominant_trait: High openness
+  fam_cloud_infrastructure: Proficient
+  fam_compilers: Aware
+  fam_computer_graphics: Aware
+  fam_databases: Expert
+  gender_identity: Non-binary
+  highest_education: Primary
+  lang_english: Fluent
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Pivoted once
+  lifex_education_journey: Largely self-taught
+  lstyle_commute_mode: Bike
+  lstyle_device_ecosystem: Android/Google
+  pref_speed_vs_accuracy: Accuracy first
+  prog_c: Familiar
+  prog_javascript: Expert
+  prog_python: Expert
+  prog_rust: Familiar
+  region: East Asia
+  risk_tolerance: Risk-tolerant
+  role_function: Clinical
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Does not participate
+  stackoverflow_usage_pattern: Rare use
+  tool_chatgpt: Power user
+  tool_jetbrains_ides: Tried it
+  tool_python: Tried it
+  tool_r: Never used
+  tool_sql: Never used
+  tool_vs_code: Power user
+  topic_productivity: Indifferent
+  topic_self_improvement: Neutral
+  trait_adaptability: Moderate
+  trait_love_of_learning: Slight
+  val_achievement: Core value
+  val_independence: Minor
+  val_knowledge_truth: Minor
+  val_personal_growth: Minor
+  values_priority: Security
+  years_experience: 11-20

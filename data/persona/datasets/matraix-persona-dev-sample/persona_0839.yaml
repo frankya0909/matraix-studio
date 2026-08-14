@@ -1,0 +1,89 @@
+persona_id: 0839
+version: '1.0'
+source: synthetic
+display_name: Amina Diallo
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Currently mostly AI-assisted
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Enthusiast
+  att_open_source: Positive
+  code_comment_style: Self-documenting code preference
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Tried but not active
+  debugging_strategy: Read code / traces first
+  demo_employment_status: Homemaker
+  demo_generation: Boomer
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Security engineer
+  domain: Business & Management
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Proficient
+  fam_data_science: Familiar
+  fam_databases: Expert
+  fam_devops: Proficient
+  fam_machine_learning: Aware
+  fam_operating_systems: Proficient
+  fam_statistics: Aware
+  gender_identity: Man
+  highest_education: Doctorate
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Advanced degrees
+  lstyle_commute_mode: Public transit
+  lstyle_device_ecosystem: Linux
+  need_for_cognition: Very high
+  open_source_activity_level: Regular contributor
+  peeve_being_interrupted: Neutral
+  prog_bash: Expert
+  prog_lua: Expert
+  prog_python: Proficient
+  prog_r: Expert
+  prog_rust: Expert
+  prog_sql: Expert
+  region: Oceania
+  risk_tolerance: Risk-averse
+  role_function: Clinical
+  sdt_need_autonomy: Very high
+  sdt_need_competence: Low
+  sdt_need_relatedness: Average
+  skill_code_review: Master
+  skill_coding: Advanced
+  skill_data_analysis: Advanced
+  skill_debugging: Advanced
+  skill_problem_solving: Intermediate
+  socioeconomic_band: High income
+  stackoverflow_usage_pattern: Multiple times daily
+  subject_specialty: Electrical work
+  tech_savviness: Cautious adopter
+  tool_aws: Occasional
+  tool_chatgpt: Regular
+  tool_microsoft_teams: Regular
+  tool_python: Tried it
+  tool_r: Power user
+  tool_slack: Never used
+  tool_sql: Occasional
+  tool_trello: Regular
+  tool_vim: Regular
+  tool_zoom: Power user
+  topic_productivity: Neutral
+  topic_self_improvement: Averse
+  trait_adaptability: Absent
+  trait_curiosity: Signature
+  trait_love_of_learning: Slight
+  val_achievement: Core value
+  val_knowledge_truth: Minor
+  val_personal_growth: Core value
+  values_priority: Novelty
+  years_experience: 20+

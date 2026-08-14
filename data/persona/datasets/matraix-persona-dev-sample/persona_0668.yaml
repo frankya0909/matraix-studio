@@ -1,0 +1,120 @@
+persona_id: 0668
+version: '1.0'
+source: synthetic
+display_name: Li Wei Chen
+dimensions:
+  age_bracket: 65-74
+  ai_task_code_generation: Not applicable
+  ai_task_code_review: Not applicable
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Not applicable
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Not applicable
+  ai_task_refactoring: Not applicable
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Plans mostly AI use
+  att_ai: Neutral
+  att_authority: Positive
+  att_data_privacy: Skeptical
+  att_higher_education: Positive
+  att_new_technology: Neutral
+  att_privacy_vs_security: Enthusiast
+  att_surveillance: Skeptical
+  bfi2_facet_trust: Very low
+  big5_trust: Very low
+  coding_agent_autonomy_preference: Suggest-only assistant
+  coding_agent_control_expectation: Agent may run broad tasks autonomously
+  coding_agent_explanation_preference: Explain decisions and tradeoffs
+  coding_agent_failure_tolerance: High tolerance for experimental work
+  coding_agent_memory_preference: Wants explicit opt-in memory
+  coding_agent_security_expectation: Not a priority
+  coding_agent_usage_frequency: No plans
+  coding_ai_complexity_comfort: Comfortable delegating complex tasks
+  coding_ai_learning_source: Self-experimentation
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Never used
+  coding_tool_ai_capability_importance: High
+  coding_tool_ethics_blocker: Not a concern
+  coding_tool_reliability_latency_importance: High
+  coding_tool_security_privacy_blocker: Moderate concern
+  cog_abstraction: Balanced
+  cog_assertiveness: High
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_confidence_calibration: Underconfident
+  cog_curiosity: Very high
+  cog_decision_speed: Agonizes
+  cog_detail_orientation: Low
+  cog_directness: Evasive
+  cog_emoji_use: Never
+  cog_emotional_expressiveness: Moderate
+  cog_empathy_expression: Very high
+  cog_formality: Neutral
+  cog_humor: Sarcastic
+  cog_learning_pace: Slow
+  cog_open_mindedness: Moderate
+  cog_optimism: High
+  cog_politeness: Rude
+  cog_precision_of_language: Average
+  cog_risk_framing: Threat-focused
+  cog_skepticism: Low
+  cog_storytelling: Very high
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Wordy
+  cult_united_states: Studied
+  cultural_background: Individualist (Western)
+  demo_employment_status: Self-employed
+  demo_ethnicity_broad: White / European
+  demo_generation: Millennial
+  demo_home_language: Mixed languages
+  demo_marital_status: Married
+  demo_religion_affiliation: Hindu
+  developer_help_seeking_preference: Mixed strategy
+  domain: Agriculture
+  dominant_trait: High openness
+  english_proficiency: Fluent (C1-C2)
+  expertise_gap: Peer-level
+  fam_deep_learning: Aware
+  fam_ethics: Familiar
+  fam_machine_learning: Proficient
+  fam_natural_language_processing: Expert
+  fam_theology: Expert
+  future_developer_skill_belief: Problem decomposition
+  gender_identity: Non-binary
+  highest_education: Master's
+  human_help_boundary_for_ai_coding: When context is hard to explain
+  ind_technology: Veteran
+  interpersonal_agency_dominance: Very high
+  interpersonal_communion_warmth: Very high
+  lang_english: Basic
+  life_stage: Mid-life
+  lifex_education_journey: Traditional track
+  lifex_faith_journey: Returned to faith
+  lifex_formative_decade: 1990s
+  lifex_languages_lifetime: Three
+  lifex_relationship_history: Limited
+  lstyle_work_schedule: Freelance
+  need_for_cognition: Low
+  primary_language: Spanish
+  prior_context: Frustrated re-ask
+  region: Latin America
+  register: Formal / standard
+  religiosity: Devout
+  risk_tolerance: Risk-averse
+  safety_sensitivity: Benign
+  seniority: Entry
+  socioeconomic_band: High income
+  tech_savviness: Reluctant
+  tone_expected: Detailed
+  tool_chatgpt: Power user
+  tool_claude: Regular
+  topic_religion: Interested
+  topic_technology: Averse
+  trust_level: Hostile
+  val_integrity_honesty: Important
+  val_spirituality_faith: Core value
+  values_priority: Novelty
+  years_experience: 0-2

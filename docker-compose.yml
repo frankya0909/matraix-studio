@@ -1,0 +1,32 @@
+services:
+  matraix-studio:
+    build: .
+    image: matraix-studio:latest
+    container_name: matraix-studio
+    ports:
+      - "8765:8765"
+    environment:
+      # ---- LLM（OpenAI 兼容接口，留空则自动降级 mock 模式）----
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
+      LLM_MODEL: ${LLM_MODEL:-gpt-4o-mini}
+      JUDGE_MODEL: ${JUDGE_MODEL:-}
+      # ---- LangSmith 可观测性（可选）----
+      LANGSMITH_API_KEY: ${LANGSMITH_API_KEY:-}
+      LANGSMITH_PROJECT: ${LANGSMITH_PROJECT:-matraix-studio}
+      # ---- 运行时 ----
+      MATRAIX_HOST: 0.0.0.0
+      MATRAIX_PORT: "8765"
+      MATRAIX_MAX_CONCURRENT_TRIALS: ${MATRAIX_MAX_CONCURRENT_TRIALS:-4}
+      # ---- 可选：Persona 1M DuckDB 采样 ----
+      # PERSONA_1M_DB: /app/data/persona.duckdb
+    volumes:
+      # 本地 data/（persona 池、任务定义、运行产物）挂载进容器，持久化运行历史
+      - ./data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", ".venv/bin/python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8765/api/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s

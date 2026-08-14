@@ -1,0 +1,72 @@
+persona_id: '0707'
+version: '1.0'
+source: synthetic
+display_name: Sam Okafor
+dimensions:
+  age_bracket: 13-17
+  ai_task_code_generation: Plans partial AI use
+  ai_task_learning_concepts: Does not plan AI use
+  att_ai: Neutral
+  att_open_source: Opposed
+  code_comment_style: Docstring/documentation blocks only
+  code_dependencies_approach: Use framework defaults
+  code_function_length: Small functions (10-30 lines)
+  code_modularity_preference: Highly modular small components
+  code_type_system_orientation: Dynamic typing preference
+  coding_agent_usage_frequency: No plans
+  coding_agent_workflow_impact: Small targeted improvement
+  coding_ai_learning_source: Peers / mentors
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Daily
+  coding_tool_ai_capability_importance: Critical
+  coding_tool_reliability_latency_importance: Critical
+  cog_learning_pace: Average
+  company_size: SMB (50-500)
+  debugging_strategy: Add logging / instrumentation
+  demo_employment_status: Unemployed
+  demo_generation: Boomer
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Student developer
+  dev_role_archetype: Front-end developer
+  domain: Finance & Economics
+  dominant_trait: Balanced
+  fam_cloud_infrastructure: Expert
+  fam_databases: Expert
+  fam_devops: Aware
+  fam_operating_systems: Familiar
+  gender_identity: Self-described
+  highest_education: Master's
+  ind_technology: Some exposure
+  lang_english: Conversational
+  life_stage: Mid-life
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Vocational / trade
+  open_source_activity_level: Occasional contributor
+  peeve_being_interrupted: Neutral
+  prog_javascript: Expert
+  prog_typescript: Expert
+  region: South Asia
+  risk_tolerance: Risk-seeking
+  role_function: Sales / GTM
+  skill_coding: Beginner
+  skill_mentoring: Master
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Asks questions
+  stackoverflow_usage_pattern: Never used
+  tech_savviness: Avoidant
+  tool_chatgpt: Power user
+  tool_docker: Tried it
+  tool_google_cloud: Occasional
+  tool_microsoft_teams: Tried it
+  tool_slack: Never used
+  tool_terraform: Power user
+  tool_trello: Power user
+  topic_productivity: Passionate
+  topic_self_improvement: Indifferent
+  trait_love_of_learning: Strong
+  val_knowledge_truth: Irrelevant
+  val_personal_growth: Moderate
+  values_priority: Novelty
+  years_experience: 11-20

@@ -1,0 +1,76 @@
+persona_id: 0937
+version: '1.0'
+source: synthetic
+display_name: Nadia Rahman
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Opposed
+  att_online_reviews: Positive
+  att_open_source: Positive
+  code_comment_style: Mixed approach
+  code_modularity_preference: Moderately modular
+  codebase_onboarding_style: Starts from tests
+  coding_agent_failure_tolerance: Does not use agents
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_usage_frequency: Daily
+  cog_detail_orientation: High
+  cog_reading_vs_watching: No preference
+  company_size: Startup (<50)
+  demo_employment_status: Self-employed
+  demo_generation: Silent
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Professional developer
+  dev_role_archetype: Security engineer
+  domain: Healthcare & Medicine
+  domain_characteristics: Student
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: Aware
+  fam_computer_networking: Expert
+  fam_databases: Proficient
+  fam_devops: Aware
+  fam_operating_systems: Proficient
+  gender_identity: Woman
+  highest_education: Secondary
+  life_stage: Empty nester
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Traditional track
+  lstyle_commute_mode: Public transit
+  lstyle_device_ecosystem: Apple
+  multilingualism: Bilingual
+  pref_speed_vs_accuracy: Balanced
+  region: Western Europe
+  risk_tolerance: Risk-tolerant
+  role_function: Sales / GTM
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Rare use
+  tool_aws: Regular
+  tool_chatgpt: Power user
+  tool_docker: Never used
+  tool_jetbrains_ides: Never used
+  tool_jira: Power user
+  tool_microsoft_teams: Power user
+  tool_slack: Regular
+  tool_sql: Never used
+  tool_terraform: Tried it
+  tool_trello: Regular
+  tool_vim: Power user
+  tool_vs_code: Tried it
+  tool_zoom: Regular
+  topic_self_improvement: Passionate
+  trait_adaptability: Signature
+  trait_love_of_learning: Moderate
+  values_priority: Tradition
+  years_experience: 20+

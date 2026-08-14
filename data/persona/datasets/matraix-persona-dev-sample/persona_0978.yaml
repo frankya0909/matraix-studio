@@ -1,0 +1,48 @@
+persona_id: 0978
+version: '1.0'
+source: synthetic
+display_name: Mei Lin Tan
+dimensions:
+  age_bracket: 18-24
+  att_minimalism: Enthusiast
+  att_online_reviews: Enthusiast
+  cog_abstraction: Abstract
+  cog_attention_span: Very short
+  cog_big_picture_vs_detail: Big-picture only
+  cog_conflict_approach: Compromising
+  cog_detail_orientation: High
+  cog_humor: Serious
+  cog_patience: Moderate
+  dev_contribution_context: Employee work
+  dev_primary_work_surface: Browser / cloud workspace
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Data / ML developer
+  dev_toolchain_complexity: Focused small stack
+  domain: Natural Sciences
+  dominant_trait: High openness
+  expertise_gap: Novice asking expert
+  gender_identity: Man
+  learning_style: Reading / writing
+  life_stage: Student
+  lstyle_morning_routine: Highly structured
+  lstyle_sleep_schedule: Irregular
+  lstyle_tidiness: Lived-in
+  media_diet: Minimal
+  modality_pref: Visual / diagram
+  need_for_cognition: Low
+  pref_competition_vs_collab: Collaborative
+  pref_detail_brief_vs_full: Detail-leaning
+  pref_lead_vs_follow: Always leads
+  pref_logic_vs_intuition: Pure logic
+  pref_routine_vs_variety: Craves variety
+  pref_speed_vs_accuracy: Accuracy first
+  pref_team_vs_solo: Strongly team
+  region: North America
+  risk_tolerance: Risk-tolerant
+  socioeconomic_band: Middle
+  tech_savviness: Avoidant
+  tone_expected: Blunt
+  val_beauty_aesthetics: Minor
+  val_fun_enjoyment: Important
+  val_order_structure: Minor
+  values_priority: Autonomy

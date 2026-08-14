@@ -1,0 +1,193 @@
+persona_id: 0398
+version: '1.0'
+source: synthetic
+display_name: Clara Müller
+dimensions:
+  age_bracket: Under 5
+  ai_task_code_generation: Not applicable
+  ai_task_code_review: Not applicable
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Not applicable
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Not applicable
+  ai_task_refactoring: Not applicable
+  ai_task_search_answers: Plans mostly AI use
+  ai_task_testing: Not applicable
+  att_ai: Neutral
+  att_new_technology: Enthusiast
+  att_organized_religion: Positive
+  bfi2_domain_agreeableness: High
+  bfi2_facet_compassion: Very low
+  bfi2_facet_respectfulness: Low
+  bfi2_facet_trust: Average
+  big5_altruism: Average
+  big5_morality: Very low
+  big5_sympathy: Very high
+  big5_trust: Very high
+  coding_agent_adoption_barrier: Learning / setup effort
+  coding_agent_context_sharing_comfort: Shares sanitized snippets
+  coding_agent_control_expectation: Approval before risky edits only
+  coding_agent_explanation_preference: Minimal explanation unless asked
+  coding_agent_failure_tolerance: Does not use agents
+  coding_agent_memory_preference: Wants task-scoped memory
+  coding_agent_security_expectation: Not a priority
+  coding_tool_ethics_blocker: Not a concern
+  cog_abstraction: Abstract
+  cog_ambiguity_tolerance: High
+  cog_assertiveness: Moderate
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_curiosity: Moderate
+  cog_detail_orientation: Very high
+  cog_directness: Balanced
+  cog_emotional_expressiveness: Moderate
+  cog_empathy_expression: Moderate
+  cog_formality: Casual
+  cog_open_mindedness: Low
+  cog_optimism: Low
+  cog_patience: Moderate
+  cog_perfectionism: Low
+  cog_politeness: Rude
+  cog_precision_of_language: Average
+  cog_risk_framing: Threat-focused
+  cog_skepticism: High
+  cog_use_of_jargon: Heavy
+  cog_verbosity: Balanced
+  cult_united_states: Lived there
+  cultural_background: Collectivist (East Asian)
+  demo_employment_status: Full-time
+  demo_ethnicity_broad: Southeast Asian
+  demo_generation: Gen Z
+  demo_home_language: Heritage language
+  demo_marital_status: Engaged
+  demo_parental_status: New parent
+  demo_relationship_length: 5-15 years
+  demo_religion_affiliation: Muslim
+  domain: Natural Sciences
+  dominant_trait: High extraversion
+  dospert_health_safety_risk_tolerance: High
+  english_proficiency: Native
+  expertise_gap: Teaching the model
+  fam_deep_learning: Expert
+  fam_ethics: Proficient
+  fam_machine_learning: Expert
+  fam_natural_language_processing: Proficient
+  fam_philosophy: Aware
+  fam_religious_studies: Expert
+  fam_theology: Proficient
+  gender_identity: Man
+  highest_education: Primary
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: Experienced
+  ind_agriculture: Veteran
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: Veteran
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: Veteran
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: Experienced
+  ind_semiconductors: None
+  ind_shipping: Veteran
+  ind_sports: None
+  ind_technology: None
+  ind_textiles: None
+  ind_transportation: Veteran
+  ind_travel_tourism: None
+  ind_utilities: None
+  intent: Decide
+  interpersonal_communion_warmth: Very low
+  lang_english: Fluent
+  life_stage: Parent of young kids
+  lifex_education_journey: Largely self-taught
+  lifex_faith_journey: Converted
+  lifex_formative_decade: 1990s
+  lifex_languages_lifetime: Polyglot
+  lifex_parenting_journey: Teenagers
+  lifex_relationship_history: Long-term partnership
+  lstyle_work_schedule: Flexible hours
+  mft_authority_subversion: Very high
+  mft_care_harm: High
+  mft_fairness_cheating: Average
+  mft_sanctity_degradation: Low
+  multilingualism: Monolingual
+  need_for_cognition: Average
+  pref_competition_vs_collab: Balanced
+  pref_detail_brief_vs_full: Just the gist
+  pref_early_vs_late: Bleeding edge
+  pref_quality_vs_quantity: Quality first
+  pref_speed_vs_accuracy: Speed first
+  pref_stability_vs_change: Stability-leaning
+  primary_language: Mandarin
+  prior_context: Cold start
+  region: Southeast Asia
+  religiosity: Secular
+  risk_tolerance: Cautious
+  safety_sensitivity: Dual-use
+  schwartz_value_benevolence: Low
+  schwartz_value_conformity: Very low
+  schwartz_value_security: High
+  schwartz_value_tradition: Low
+  schwartz_value_universalism: Average
+  sdt_need_competence: High
+  sdt_need_relatedness: High
+  skill_empathy: Master
+  skill_fact_checking: Advanced
+  socioeconomic_band: Middle
+  tech_savviness: Cautious adopter
+  tone_expected: Warm / empathetic
+  tool_chatgpt: Tried it
+  topic_parenting: Indifferent
+  topic_religion: Passionate
+  topic_spirituality: Interested
+  topic_technology: Indifferent
+  trait_capacity_for_love: Slight
+  trait_empathy: Slight
+  trait_honesty: Strong
+  trait_kindness: Strong
+  trait_spirituality: Slight
+  trust_level: Verifying
+  val_community: Moderate
+  val_equality: Moderate
+  val_family: Irrelevant
+  val_helping_others: Moderate
+  val_integrity_honesty: Minor
+  val_justice_fairness: Irrelevant
+  val_knowledge_truth: Core value
+  val_loyalty: Important
+  val_security_stability: Irrelevant
+  val_spirituality_faith: Minor
+  val_tradition: Irrelevant
+  values_priority: Community

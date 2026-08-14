@@ -1,0 +1,181 @@
+persona_id: '0502'
+version: '1.0'
+source: synthetic
+display_name: Clara Müller
+dimensions:
+  age_bracket: 55-64
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_search_answers: Plans partial AI use
+  att_ai: Opposed
+  att_climate_action: Positive
+  att_consumerism: Skeptical
+  att_fast_fashion: Enthusiast
+  att_free_speech: Opposed
+  att_higher_education: Neutral
+  att_minimalism: Skeptical
+  att_new_technology: Positive
+  att_organized_religion: Neutral
+  bfi2_domain_agreeableness: High
+  bfi2_domain_conscientiousness: Low
+  bfi2_domain_open_mindedness: Very high
+  bfi2_facet_compassion: High
+  bfi2_facet_intellectual_curiosity: Low
+  bfi2_facet_respectfulness: Low
+  bfi2_facet_responsibility: Low
+  bfi2_facet_trust: Average
+  big5_altruism: High
+  big5_immoderation: Very high
+  big5_intellect: Very low
+  big5_morality: Average
+  big5_sympathy: Low
+  big5_trust: Very high
+  coding_agent_explanation_preference: Minimal explanation unless asked
+  coding_agent_security_expectation: Relies on human review
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Actively avoids
+  coding_tool_ai_capability_importance: High
+  coding_tool_ethics_blocker: Hard blocker
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Moderate concern
+  cog_abstraction: Concrete
+  cog_ambiguity_tolerance: Low
+  cog_assertiveness: Very high
+  cog_attention_span: Very long
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_confidence_calibration: Underconfident
+  cog_conflict_approach: Avoidant
+  cog_curiosity: Very high
+  cog_decision_speed: Snap decisions
+  cog_detail_orientation: Low
+  cog_directness: Blunt
+  cog_emoji_use: Never
+  cog_emotional_expressiveness: Low
+  cog_empathy_expression: Very high
+  cog_feedback_receptiveness: Moderate
+  cog_formality: Casual
+  cog_humor: Playful
+  cog_learning_pace: Fast
+  cog_open_mindedness: Moderate
+  cog_optimism: High
+  cog_patience: Moderate
+  cog_perfectionism: Low
+  cog_politeness: Polite
+  cog_precision_of_language: Precise
+  cog_question_asking: Asks constantly
+  cog_reading_vs_watching: Prefers reading
+  cog_risk_framing: Balanced
+  cog_skepticism: Moderate
+  cog_storytelling: Moderate
+  cog_use_of_jargon: Light
+  cog_verbosity: Balanced
+  cog_visual_vs_verbal: Visual
+  cult_united_kingdom: Unfamiliar
+  cultural_background: Indigenous
+  demo_employment_status: Gig / freelance
+  demo_ethnicity_broad: Pacific Islander
+  demo_generation: Gen X
+  demo_home_language: Heritage language
+  demo_marital_status: Engaged
+  demo_parental_status: Grandparent
+  demo_relationship_length: Not in one
+  demo_religion_affiliation: None
+  domain: Arts & Humanities
+  dominant_trait: High conscientiousness
+  economic_motivation: Premium-seeking
+  english_proficiency: Native
+  expertise_gap: Teaching the model
+  fam_deep_learning: Familiar
+  fam_ethics: Expert
+  fam_machine_learning: Familiar
+  future_developer_skill_belief: Problem decomposition
+  gender_identity: Non-binary
+  highest_education: Master's
+  human_help_boundary_for_ai_coding: When learning deeply
+  ind_technology: Experienced
+  intent: Debug / troubleshoot
+  lang_english: Native
+  life_stage: Student
+  lifex_education_journey: Advanced degrees
+  lifex_faith_journey: Returned to faith
+  lifex_formative_decade: 1960s-70s
+  lifex_languages_lifetime: Polyglot
+  lifex_parenting_journey: No children
+  lifex_relationship_history: A few relationships
+  lstyle_frugality: Splurger
+  lstyle_shopping_style: Researcher
+  lstyle_work_schedule: On-call
+  mft_care_harm: Average
+  mft_fairness_cheating: Average
+  need_for_cognition: Very high
+  peeve_unexplained_jargon: Major peeve
+  pref_city_vs_nature: Prefers city
+  pref_detail_brief_vs_full: Balanced
+  pref_early_vs_late: Early adopter
+  pref_indoor_vs_outdoor: Strongly indoor
+  pref_logic_vs_intuition: Pure intuition
+  pref_quality_vs_quantity: Quantity-leaning
+  pref_save_vs_spend: Saver-leaning
+  pref_speed_vs_accuracy: Speed first
+  pref_stability_vs_change: Stability-leaning
+  primary_language: German
+  prior_context: Long ongoing project
+  query_complexity: Open-ended creative
+  region: East Asia
+  religiosity: Devout
+  risk_tolerance: Risk-averse
+  safety_sensitivity: Potentially harmful
+  schwartz_value_achievement: Average
+  schwartz_value_benevolence: Very low
+  schwartz_value_conformity: Average
+  schwartz_value_hedonism: Very high
+  schwartz_value_self_direction: High
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: Low
+  sdt_need_competence: Very low
+  seniority: VP
+  skill_empathy: Master
+  skill_fact_checking: Master
+  socioeconomic_band: Upper-middle
+  tech_savviness: Digital native
+  tone_expected: Playful
+  tool_chatgpt: Occasional
+  topic_activism: Passionate
+  topic_environment: Averse
+  topic_history: Neutral
+  topic_mindfulness: Passionate
+  topic_pets: Passionate
+  topic_philosophy: Interested
+  topic_productivity: Neutral
+  topic_religion: Passionate
+  topic_science: Interested
+  topic_self_improvement: Indifferent
+  topic_spirituality: Passionate
+  topic_sustainability: Interested
+  topic_technology: Indifferent
+  topic_travel: Averse
+  topic_volunteering: Averse
+  trait_adaptability: Signature
+  trait_capacity_for_love: Moderate
+  trait_discipline: Signature
+  trait_empathy: Signature
+  trait_fairness: Strong
+  trait_honesty: Moderate
+  trait_kindness: Moderate
+  trait_open_mindedness: Slight
+  trait_perspective: Absent
+  trait_prudence: Moderate
+  trait_self_regulation: Signature
+  trait_social_intelligence: Absent
+  val_equality: Irrelevant
+  val_helping_others: Moderate
+  val_integrity_honesty: Irrelevant
+  val_justice_fairness: Moderate
+  val_knowledge_truth: Moderate
+  val_personal_growth: Irrelevant
+  val_sustainability: Important
+  val_tradition: Important
+  values_priority: Tradition
+  years_experience: 6-10

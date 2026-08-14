@@ -1,0 +1,181 @@
+persona_id: 0922
+version: '1.0'
+source: synthetic
+display_name: Kwame Mensah
+dimensions:
+  age_bracket: 35-44
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  company_size: Academia
+  cult_argentina: Visited
+  cult_australia: Unfamiliar
+  cult_bangladesh: Visited
+  cult_brazil: Visited
+  cult_canada: Visited
+  cult_china: Native
+  cult_egypt: Unfamiliar
+  cult_ethiopia: Studied
+  cult_france: Native
+  cult_germany: Visited
+  cult_greece: Lived there
+  cult_india: Unfamiliar
+  cult_indonesia: Unfamiliar
+  cult_iran: Lived there
+  cult_israel: Studied
+  cult_italy: Studied
+  cult_japan: Visited
+  cult_kenya: Lived there
+  cult_malaysia: Visited
+  cult_mexico: Native
+  cult_netherlands: Studied
+  cult_new_zealand: Studied
+  cult_nigeria: Visited
+  cult_pakistan: Lived there
+  cult_philippines: Lived there
+  cult_poland: Unfamiliar
+  cult_portugal: Studied
+  cult_russia: Studied
+  cult_saudi_arabia: Native
+  cult_singapore: Lived there
+  cult_south_africa: Studied
+  cult_south_korea: Visited
+  cult_spain: Unfamiliar
+  cult_sweden: Visited
+  cult_thailand: Studied
+  cult_turkey: Studied
+  cult_uae: Native
+  cult_united_kingdom: Native
+  cult_united_states: Visited
+  cult_vietnam: Studied
+  cultural_background: Indigenous
+  demo_children_count: None
+  demo_citizenship_status: Undocumented
+  demo_disability_status: No disability
+  demo_employment_status: Student
+  demo_ethnicity_broad: Indigenous
+  demo_generation: Millennial
+  demo_home_language: Same as primary
+  demo_parental_status: Not a parent
+  demo_veteran_status: Military family
+  dev_professional_status: Learning to code
+  domain: Social Sciences
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High agreeableness
+  gender_identity: Woman
+  github_contribution_mode: No coding activity
+  health_assistive_tech: None
+  health_attention_condition: None
+  health_caregiver_status: Both
+  health_chronic_condition: None
+  health_cognitive_load_capacity: None
+  health_color_vision: Typical
+  health_contrast_need: 'No'
+  health_dexterity: Limited
+  health_dietary_restriction: None
+  health_energy_level: Low
+  health_fitness_level: Athlete
+  health_general_health: Poor
+  health_health_literacy: None
+  health_hearing: Normal
+  health_insurance_status: None
+  health_medication_use: None
+  health_mental_health: Thriving
+  health_mobility: Moderate limitation
+  health_motion_sensitivity: Strong (reduced motion)
+  health_neurodivergence: Neurotypical
+  health_pain_level: None
+  health_sleep_quality: None
+  health_stress_level: Moderate
+  health_text_size_need: Prefers
+  health_vision: Normal
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: Experienced
+  ind_banking: None
+  ind_beauty_cosmetics: Some exposure
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: Veteran
+  ind_technology: None
+  ind_telecommunications: None
+  ind_textiles: Veteran
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  issue_engagement_style: No coding activity
+  life_stage: Mid-life
+  lifex_career_path_shape: Multiple pivots
+  lifex_cultural_exposure: Lived across cultures
+  lifex_entrepreneurship_history: Founded once
+  lifex_formative_decade: 1960s-70s
+  lifex_geographic_mobility: Moved internationally
+  lifex_immigration_generation: Returnee / repatriate
+  lifex_languages_lifetime: Four+
+  lifex_military_history: Military family
+  lifex_parenting_journey: Teenagers
+  lifex_public_recognition: Publicly notable
+  lifex_travel_breadth: Never left country
+  linkedin_activity: 'null'
+  lstyle_exercise_freq: Monthly
+  lstyle_work_schedule: Unemployed
+  major_life_events: None notable
+  open_source_activity_level: No coding activity
+  pr_collaboration_style: No coding activity
+  pref_competition_vs_collab: Balanced
+  pref_team_vs_solo: Strongly solo
+  pref_work_location: Office-leaning
+  region: South Asia
+  register: Formal / standard
+  release_maintenance_orientation: No coding activity
+  research_output: None
+  risk_tolerance: Risk-seeking
+  role_function: Operations
+  safety_sensitivity: Potentially harmful
+  schwartz_value_achievement: High
+  sdt_need_competence: High
+  seniority: Lead / Principal
+  socioeconomic_band: Lower-middle
+  sport_soccer: Play
+  topic_fitness: Passionate
+  topic_sports: Indifferent
+  urbanicity: Small town
+  val_achievement: Irrelevant
+  val_career_success: Moderate
+  val_health: Moderate
+  values_priority: Autonomy
+  years_experience: 6-10

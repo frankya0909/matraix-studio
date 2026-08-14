@@ -1,0 +1,92 @@
+persona_id: '0774'
+version: '1.0'
+source: synthetic
+display_name: Luka Petrov
+dimensions:
+  age_bracket: 18-24
+  att_ai: Positive
+  att_new_technology: Opposed
+  att_open_source: Opposed
+  coding_agent_adoption_barrier: Learning / setup effort
+  coding_agent_usage_frequency: Monthly or infrequent
+  coding_ai_job_threat_perception: Moderate threat concern
+  coding_ai_learning_source: Not learning AI tooling
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_api_completeness_importance: Critical
+  coding_tool_ethics_blocker: Hard blocker
+  coding_tool_open_source_importance: Critical
+  coding_tool_security_privacy_blocker: Hard blocker
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_question_asking: Sometimes
+  cog_reading_vs_watching: Strongly prefers video
+  company_size: SMB (50-500)
+  decision_style: Analytical
+  demo_employment_status: Full-time
+  demo_generation: Gen Alpha
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Learning to code
+  dev_role_archetype: Mobile developer
+  dev_toolchain_complexity: Moderate multi-tool workflow
+  developer_help_seeking_preference: Experiment / debug first
+  domain: Healthcare & Medicine
+  dominant_trait: Balanced
+  fam_cloud_infrastructure: Expert
+  fam_computer_networking: Proficient
+  fam_databases: Proficient
+  fam_devops: Expert
+  fam_operating_systems: Familiar
+  future_developer_skill_belief: Ethical judgment
+  gender_identity: Woman
+  highest_education: No formal
+  ind_technology: Some exposure
+  learning_style: Reading / writing
+  life_stage: Empty nester
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Returned as adult
+  lifex_formative_decade: 1980s
+  lstyle_commute_mode: Walk
+  lstyle_device_ecosystem: Mixed
+  lstyle_work_schedule: On-call
+  mft_care_harm: Average
+  mft_fairness_cheating: Low
+  open_source_activity_level: Maintainer / core contributor
+  pref_team_vs_solo: Team-leaning
+  region: Western Europe
+  risk_tolerance: Balanced
+  role_function: Teaching
+  schwartz_value_achievement: Very high
+  schwartz_value_security: Very high
+  schwartz_value_self_direction: Very low
+  sdt_need_autonomy: High
+  sdt_need_competence: Very high
+  sdt_need_relatedness: Very low
+  skill_coding: Advanced
+  skill_debugging: Beginner
+  skill_problem_solving: Master
+  skill_research: Advanced
+  skill_system_design: Beginner
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Answers questions
+  stackoverflow_usage_pattern: Weekly reference
+  tool_aws: Power user
+  tool_azure: Occasional
+  tool_docker: Occasional
+  tool_jetbrains_ides: Occasional
+  tool_jupyter: Tried it
+  tool_kubernetes: Regular
+  tool_wordpress: Never used
+  tool_zoom: Tried it
+  topic_self_improvement: Neutral
+  trait_adaptability: Moderate
+  trait_curiosity: Moderate
+  trait_love_of_learning: Moderate
+  trait_teamwork: Strong
+  val_community: Irrelevant
+  val_independence: Core value
+  val_justice_fairness: Core value
+  val_knowledge_truth: Irrelevant
+  val_personal_growth: Irrelevant
+  values_priority: Tradition
+  years_experience: 3-5

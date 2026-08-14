@@ -1,0 +1,193 @@
+persona_id: 0879
+version: '1.0'
+source: synthetic
+display_name: Karim Nasser
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Not applicable
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Not applicable
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Not applicable
+  att_ai: Positive
+  att_new_technology: Opposed
+  att_organized_religion: Neutral
+  bfi2_domain_agreeableness: High
+  bfi2_facet_compassion: Very high
+  bfi2_facet_respectfulness: Average
+  bfi2_facet_trust: High
+  big5_altruism: Low
+  big5_morality: Average
+  big5_sympathy: High
+  big5_trust: Low
+  coding_agent_adoption_barrier: Integration with existing tools
+  coding_agent_context_sharing_comfort: Shares natural-language descriptions only
+  coding_agent_control_expectation: Agent may edit within scoped files
+  coding_agent_explanation_preference: Explain decisions and tradeoffs
+  coding_agent_failure_tolerance: Very low tolerance
+  coding_agent_memory_preference: Unsure
+  coding_agent_security_expectation: Expects basic secret / privacy checks
+  coding_tool_ethics_blocker: Major concern
+  cog_abstraction: Abstract
+  cog_ambiguity_tolerance: Low
+  cog_assertiveness: Moderate
+  cog_big_picture_vs_detail: Big-picture only
+  cog_curiosity: High
+  cog_detail_orientation: Moderate
+  cog_directness: Evasive
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: High
+  cog_formality: Neutral
+  cog_open_mindedness: Moderate
+  cog_optimism: Moderate
+  cog_patience: Low
+  cog_perfectionism: High
+  cog_politeness: Brusque
+  cog_precision_of_language: Average
+  cog_risk_framing: Balanced
+  cog_skepticism: Moderate
+  cog_use_of_jargon: Light
+  cog_verbosity: Terse
+  cult_united_states: Unfamiliar
+  cultural_background: African
+  demo_employment_status: Retired
+  demo_ethnicity_broad: Middle Eastern
+  demo_generation: Gen X
+  demo_home_language: Bilingual home
+  demo_marital_status: Widowed
+  demo_parental_status: Parent of adults
+  demo_relationship_length: Under 1 year
+  demo_religion_affiliation: Jewish
+  domain: Hospitality
+  dominant_trait: Balanced
+  dospert_health_safety_risk_tolerance: Very low
+  english_proficiency: Basic (A1-A2)
+  expertise_gap: Peer-level
+  fam_deep_learning: Familiar
+  fam_ethics: Expert
+  fam_machine_learning: Proficient
+  fam_natural_language_processing: Aware
+  fam_philosophy: Proficient
+  fam_religious_studies: Familiar
+  fam_theology: Expert
+  gender_identity: Man
+  highest_education: Master's
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: Some exposure
+  ind_beauty_cosmetics: None
+  ind_biotech: Some exposure
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: Experienced
+  ind_fitness_wellness: None
+  ind_food_beverage: Experienced
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: Some exposure
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: Experienced
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: Experienced
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: Experienced
+  ind_restaurants: None
+  ind_retail: Veteran
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: None
+  ind_technology: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: Experienced
+  ind_utilities: Some exposure
+  intent: Vent / support
+  interpersonal_communion_warmth: High
+  lang_english: Basic
+  life_stage: Retirement
+  lifex_education_journey: Vocational / trade
+  lifex_faith_journey: Converted
+  lifex_formative_decade: 1990s
+  lifex_languages_lifetime: One
+  lifex_parenting_journey: No children
+  lifex_relationship_history: Married once
+  lstyle_work_schedule: 9-to-5
+  mft_authority_subversion: Low
+  mft_care_harm: Average
+  mft_fairness_cheating: Very high
+  mft_sanctity_degradation: Average
+  multilingualism: Monolingual
+  need_for_cognition: Low
+  pref_competition_vs_collab: Highly collaborative
+  pref_detail_brief_vs_full: Detail-leaning
+  pref_early_vs_late: Bleeding edge
+  pref_quality_vs_quantity: Balanced
+  pref_speed_vs_accuracy: Accuracy first
+  pref_stability_vs_change: Craves change
+  primary_language: Swahili
+  prior_context: Long ongoing project
+  region: Sub-Saharan Africa
+  religiosity: Devout
+  risk_tolerance: Risk-seeking
+  safety_sensitivity: Benign
+  schwartz_value_benevolence: Low
+  schwartz_value_conformity: Very low
+  schwartz_value_security: Low
+  schwartz_value_tradition: High
+  schwartz_value_universalism: High
+  sdt_need_competence: Average
+  sdt_need_relatedness: Average
+  skill_empathy: Beginner
+  skill_fact_checking: Master
+  socioeconomic_band: High income
+  tech_savviness: Comfortable
+  tone_expected: Formal
+  tool_chatgpt: Never used
+  topic_parenting: Averse
+  topic_religion: Averse
+  topic_spirituality: Passionate
+  topic_technology: Averse
+  trait_capacity_for_love: Absent
+  trait_empathy: Strong
+  trait_honesty: Absent
+  trait_kindness: Moderate
+  trait_spirituality: Strong
+  trust_level: Verifying
+  val_community: Important
+  val_equality: Moderate
+  val_family: Irrelevant
+  val_helping_others: Important
+  val_integrity_honesty: Moderate
+  val_justice_fairness: Important
+  val_knowledge_truth: Irrelevant
+  val_loyalty: Minor
+  val_security_stability: Moderate
+  val_spirituality_faith: Core value
+  val_tradition: Minor
+  values_priority: Novelty

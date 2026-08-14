@@ -1,0 +1,1295 @@
+persona_id: 0585
+version: '1.0'
+source: synthetic
+display_name: Arif Hassan
+dimensions:
+  acad_algebra: Interested
+  acad_anthropology: Interested
+  acad_astronomy: Interested
+  acad_biology: Interested
+  acad_business_studies: Interested
+  acad_calculus: Neutral
+  acad_chemistry: Indifferent
+  acad_civics: Indifferent
+  acad_computer_science: Passionate
+  acad_creative_writing: Indifferent
+  acad_drama: Neutral
+  acad_earth_science: Neutral
+  acad_economics: Interested
+  acad_environmental_science: Neutral
+  acad_foreign_languages: Passionate
+  acad_geography: Averse
+  acad_geometry: Indifferent
+  acad_health_science: Neutral
+  acad_literature: Passionate
+  acad_logic: Passionate
+  acad_music: Neutral
+  acad_philosophy: Passionate
+  acad_physical_education: Interested
+  acad_physics: Passionate
+  acad_political_theory: Indifferent
+  acad_psychology: Interested
+  acad_sociology: Indifferent
+  acad_statistics: Passionate
+  acad_visual_art: Indifferent
+  acad_world_history: Indifferent
+  academic_field: Business
+  accessibility_needs: None
+  age_bracket: Under 5
+  ai_task_code_generation: Not applicable
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Not applicable
+  ai_task_project_planning: Not applicable
+  ai_task_refactoring: Plans mostly AI use
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Not applicable
+  att_advertising: Skeptical
+  att_ai: Enthusiast
+  att_alternative_medicine: Positive
+  att_authority: Positive
+  att_automation: Skeptical
+  att_brand_loyalty: Positive
+  att_capital_punishment: Opposed
+  att_climate_action: Neutral
+  att_consumerism: Skeptical
+  att_cryptocurrency: Neutral
+  att_data_privacy: Opposed
+  att_electric_vehicles: Opposed
+  att_fast_fashion: Enthusiast
+  att_four_day_work_week: Neutral
+  att_free_markets: Enthusiast
+  att_free_speech: Neutral
+  att_genetic_engineering: Positive
+  att_gentrification: Enthusiast
+  att_globalization: Skeptical
+  att_globalized_supply_chains: Positive
+  att_government_regulation: Enthusiast
+  att_gun_ownership: Opposed
+  att_higher_education: Enthusiast
+  att_homeownership: Positive
+  att_immigration: Skeptical
+  att_influencers: Positive
+  att_labor_unions: Opposed
+  att_minimalism: Neutral
+  att_new_technology: Enthusiast
+  att_nuclear_energy: Opposed
+  att_online_reviews: Positive
+  att_open_source: Skeptical
+  att_organized_religion: Neutral
+  att_performance_reviews: Skeptical
+  att_privacy_vs_security: Skeptical
+  att_public_transit: Neutral
+  att_rapid_change: Skeptical
+  att_remote_work: Enthusiast
+  att_renewable_energy: Enthusiast
+  att_risk_taking: Positive
+  att_self_driving_cars: Opposed
+  att_social_media: Opposed
+  att_space_exploration: Neutral
+  att_standardized_testing: Skeptical
+  att_subscription_services: Enthusiast
+  att_surveillance: Opposed
+  att_taking_on_debt: Skeptical
+  att_the_gig_economy: Positive
+  att_tipping_culture: Neutral
+  att_traditional_gender_roles: Neutral
+  att_universal_basic_income: Enthusiast
+  att_urban_density: Positive
+  att_vaccines: Enthusiast
+  att_veganism: Skeptical
+  att_working_from_office: Skeptical
+  attachment_anxiety: Very low
+  attachment_avoidance: Average
+  bfi2_domain_agreeableness: Very high
+  bfi2_domain_conscientiousness: Very low
+  bfi2_domain_extraversion: Very low
+  bfi2_domain_negative_emotionality: High
+  bfi2_domain_open_mindedness: Very low
+  bfi2_facet_aesthetic_sensitivity: Very high
+  bfi2_facet_anxiety: Very high
+  bfi2_facet_assertiveness: High
+  bfi2_facet_compassion: High
+  bfi2_facet_creative_imagination: High
+  bfi2_facet_depression: Very low
+  bfi2_facet_emotional_volatility: Very low
+  bfi2_facet_energy_level: Very high
+  bfi2_facet_intellectual_curiosity: Average
+  bfi2_facet_organization: Very high
+  bfi2_facet_productiveness: High
+  bfi2_facet_respectfulness: Very high
+  bfi2_facet_responsibility: Average
+  bfi2_facet_sociability: Average
+  bfi2_facet_trust: Low
+  big5_achievement_striving: High
+  big5_activity_level: Low
+  big5_adventurousness: Average
+  big5_altruism: Low
+  big5_anger: Very low
+  big5_anxiety: Very high
+  big5_artistic_interest: Very low
+  big5_assertiveness: Average
+  big5_cautiousness: Very high
+  big5_cheerfulness: High
+  big5_cooperation: Very high
+  big5_depression: Very low
+  big5_dutifulness: High
+  big5_emotionality: Average
+  big5_excitement_seeking: Very low
+  big5_friendliness: High
+  big5_gregariousness: High
+  big5_imagination: Average
+  big5_immoderation: Very low
+  big5_intellect: Average
+  big5_liberalism: Very high
+  big5_modesty: Low
+  big5_morality: Low
+  big5_orderliness: Low
+  big5_self_consciousness: High
+  big5_self_discipline: Average
+  big5_self_efficacy: Very low
+  big5_sympathy: Average
+  big5_trust: Very high
+  big5_vulnerability: Very high
+  bookg_biography: Neutral
+  bookg_business: Love
+  bookg_cookbooks: Dislike
+  bookg_essays: Dislike
+  bookg_fantasy: Love
+  bookg_graphic_novels: Neutral
+  bookg_historical_fiction: Love
+  bookg_history: Dislike
+  bookg_horror: Love
+  bookg_literary_fiction: Neutral
+  bookg_memoir: Like
+  bookg_mystery: Like
+  bookg_philosophy: Like
+  bookg_poetry: Neutral
+  bookg_popular_science: Like
+  bookg_romance: Dislike
+  bookg_science_fiction: Love
+  bookg_self_help: Dislike
+  bookg_thriller: Dislike
+  bookg_travel_writing: Dislike
+  bookg_true_crime: Neutral
+  bookg_young_adult: Like
+  bug_fix_scope_preference: Temporary workaround
+  bug_fix_test_behavior: Adds tests for critical bugs
+  code_abstraction_level: Mixed approach
+  code_api_design_orientation: Internal ergonomics first
+  code_comment_style: Self-documenting code preference
+  code_complexity_tolerance: Low
+  code_dependencies_approach: Prefer custom implementations
+  code_error_handling: Defensive with try/catch everywhere
+  code_function_length: Large functions (100+ lines)
+  code_indentation_style: 4 spaces
+  code_modularity_preference: Feature-file oriented
+  code_naming_verbosity: Highly verbose (long descriptive names)
+  code_observability_habit: Not applicable
+  code_performance_priority: Balanced consideration
+  code_refactoring_frequency: Rarely refactors
+  code_review_participation_level: Occasional reviewer
+  code_security_review_habit: Reviews only sensitive changes
+  code_structure_preference: Data-driven
+  code_summary_documentation: Includes TLDR for complex functions only
+  code_testing_approach: Mix of unit and integration tests
+  code_type_system_orientation: Strong static typing preference
+  codebase_onboarding_style: Starts from tests
+  coding_agent_adoption_barrier: Security / privacy / compliance
+  coding_agent_autonomy_preference: Step-by-step pair programming
+  coding_agent_context_sharing_comfort: Avoids sharing proprietary code
+  coding_agent_control_expectation: Read-only assistance preferred
+  coding_agent_explanation_preference: Minimal explanation unless asked
+  coding_agent_failure_tolerance: High tolerance for experimental work
+  coding_agent_memory_preference: Unsure
+  coding_agent_security_expectation: Not a priority
+  coding_agent_tool_integration_preference: CI/CD integrated
+  coding_agent_usage_frequency: Experimental only
+  coding_agent_workflow_impact: Small targeted improvement
+  coding_ai_complexity_comfort: Comfortable delegating complex tasks
+  coding_ai_job_threat_perception: No perceived threat
+  coding_ai_learning_source: Self-experimentation
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_ai_capability_importance: Critical
+  coding_tool_alternative_sensitivity: Not a concern
+  coding_tool_api_completeness_importance: Critical
+  coding_tool_ethics_blocker: Hard blocker
+  coding_tool_obsolescence_blocker: Moderate concern
+  coding_tool_open_source_importance: Critical
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Hard blocker
+  cog_abstraction: Balanced
+  cog_ambiguity_tolerance: Moderate
+  cog_assertiveness: Low
+  cog_attention_span: Very long
+  cog_big_picture_vs_detail: Both
+  cog_confidence_calibration: Underconfident
+  cog_conflict_approach: Accommodating
+  cog_curiosity: High
+  cog_decision_speed: Balanced
+  cog_detail_orientation: Moderate
+  cog_directness: Indirect
+  cog_emoji_use: Moderate
+  cog_emotional_expressiveness: Moderate
+  cog_empathy_expression: High
+  cog_feedback_receptiveness: Very high
+  cog_formality: Casual
+  cog_humor: Dry
+  cog_learning_pace: Slow
+  cog_multitasking: Prefers single-task
+  cog_numeracy_comfort: Low
+  cog_open_mindedness: High
+  cog_optimism: Low
+  cog_patience: High
+  cog_perfectionism: Very high
+  cog_politeness: Polite
+  cog_precision_of_language: Precise
+  cog_procrastination: Moderate
+  cog_question_asking: Sometimes
+  cog_reading_vs_watching: No preference
+  cog_risk_framing: Threat-focused
+  cog_skepticism: High
+  cog_storytelling: High
+  cog_use_of_jargon: Avoids jargon
+  cog_verbosity: Concise
+  cog_visual_vs_verbal: Mixed
+  commit_cadence_style: Large infrequent commits
+  company_size: SMB (50-500)
+  cuis_american_bbq: Like
+  cuis_brazilian: Neutral
+  cuis_cajun: Love
+  cuis_cantonese: Love
+  cuis_caribbean: Neutral
+  cuis_chinese: Avoid
+  cuis_ethiopian: Like
+  cuis_french: Neutral
+  cuis_german: Neutral
+  cuis_greek: Love
+  cuis_indian: Love
+  cuis_italian: Love
+  cuis_japanese: Love
+  cuis_korean: Like
+  cuis_lebanese: Love
+  cuis_mexican: Like
+  cuis_middle_eastern: Neutral
+  cuis_moroccan: Neutral
+  cuis_nigerian: Avoid
+  cuis_pakistani: Like
+  cuis_peruvian: Neutral
+  cuis_ramen: Like
+  cuis_russian: Love
+  cuis_scandinavian: Like
+  cuis_seafood: Love
+  cuis_sichuan: Love
+  cuis_southern_soul_food: Avoid
+  cuis_spanish: Avoid
+  cuis_spanish_tapas: Like
+  cuis_sushi: Love
+  cuis_thai: Avoid
+  cuis_turkish: Love
+  cuis_vegan: Avoid
+  cuis_vegetarian: Love
+  cuis_vietnamese: Love
+  cult_argentina: Visited
+  cult_australia: Lived there
+  cult_bangladesh: Native
+  cult_brazil: Visited
+  cult_canada: Lived there
+  cult_china: Studied
+  cult_egypt: Native
+  cult_ethiopia: Studied
+  cult_france: Unfamiliar
+  cult_germany: Studied
+  cult_greece: Native
+  cult_india: Lived there
+  cult_indonesia: Studied
+  cult_iran: Studied
+  cult_israel: Visited
+  cult_italy: Studied
+  cult_japan: Native
+  cult_kenya: Visited
+  cult_malaysia: Visited
+  cult_mexico: Unfamiliar
+  cult_netherlands: Studied
+  cult_new_zealand: Native
+  cult_nigeria: Studied
+  cult_pakistan: Visited
+  cult_philippines: Studied
+  cult_poland: Lived there
+  cult_portugal: Lived there
+  cult_russia: Unfamiliar
+  cult_saudi_arabia: Lived there
+  cult_singapore: Unfamiliar
+  cult_south_africa: Studied
+  cult_south_korea: Unfamiliar
+  cult_spain: Lived there
+  cult_sweden: Unfamiliar
+  cult_thailand: Lived there
+  cult_turkey: Lived there
+  cult_uae: Lived there
+  cult_united_kingdom: Native
+  cult_united_states: Lived there
+  cult_vietnam: Unfamiliar
+  cultural_background: South Asian
+  debugging_strategy: Search / ask externally
+  decision_style: Intuitive
+  demo_birth_order: Only child
+  demo_children_count: None
+  demo_citizenship_status: Undocumented
+  demo_disability_status: Multiple
+  demo_driver_status: Licensed, rarely drives
+  demo_employment_status: Full-time
+  demo_ethnicity_broad: Black / African
+  demo_generation: Gen Z
+  demo_home_language: Mixed languages
+  demo_household_income: $200k+
+  demo_housing_status: Living with family
+  demo_marital_status: Widowed
+  demo_parental_status: Parent of adults
+  demo_political_engagement: Non-voter
+  demo_relationship_length: 1-5 years
+  demo_religion_affiliation: Christian
+  demo_sexual_orientation: Heterosexual
+  demo_veteran_status: Active duty
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: People manager
+  dev_primary_work_surface: Browser / cloud workspace
+  dev_professional_status: Student developer
+  dev_role_archetype: Engineering manager / lead
+  dev_toolchain_complexity: Moderate multi-tool workflow
+  developer_help_seeking_preference: Ask teammates first
+  developer_problem_profile: Security / compliance
+  device_context: Low-bandwidth
+  domain: Social Sciences
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High openness
+  dospert_ethical_risk_tolerance: Low
+  dospert_financial_risk_tolerance: High
+  dospert_health_safety_risk_tolerance: Very high
+  dospert_recreational_risk_tolerance: Low
+  dospert_social_risk_tolerance: High
+  economic_motivation: Indifferent
+  emotional_state: Frustrated
+  english_proficiency: Fluent (C1-C2)
+  expertise_gap: Novice asking expert
+  fam_3d_modeling: None
+  fam_accounting: None
+  fam_actuarial_science: Familiar
+  fam_aerospace_engineering: None
+  fam_agronomy: Proficient
+  fam_animation: Proficient
+  fam_anthropology: None
+  fam_archaeology: Aware
+  fam_architecture: None
+  fam_art_history: None
+  fam_astronomy: None
+  fam_astrophysics: Expert
+  fam_auditing: Expert
+  fam_aviation: None
+  fam_behavioral_economics: None
+  fam_biochemistry: None
+  fam_brand_marketing: Familiar
+  fam_cardiology: None
+  fam_chemical_engineering: Proficient
+  fam_cinematography: Aware
+  fam_civil_engineering: Aware
+  fam_climate_science: Proficient
+  fam_cloud_infrastructure: None
+  fam_cognitive_science: Expert
+  fam_comparative_literature: Proficient
+  fam_compilers: Familiar
+  fam_computer_graphics: None
+  fam_computer_networking: None
+  fam_computer_vision: None
+  fam_constitutional_law: None
+  fam_contract_law: Aware
+  fam_control_systems: None
+  fam_corporate_finance: Expert
+  fam_counseling: None
+  fam_criminal_law: Aware
+  fam_cryptography: Familiar
+  fam_culinary_arts: None
+  fam_curriculum_design: None
+  fam_cybersecurity: Aware
+  fam_data_science: Expert
+  fam_databases: None
+  fam_deep_learning: Expert
+  fam_devops: Aware
+  fam_diplomacy: Proficient
+  fam_distributed_systems: None
+  fam_ecology: None
+  fam_electrical_engineering: None
+  fam_epidemiology: None
+  fam_ethics: Expert
+  fam_fashion_design: Expert
+  fam_film_studies: Proficient
+  fam_forestry: None
+  fam_game_development: None
+  fam_genetics: None
+  fam_geographic_information_systems: Expert
+  fam_geology: None
+  fam_graphic_design: Familiar
+  fam_history: Proficient
+  fam_horticulture: None
+  fam_hospitality_management: None
+  fam_human_computer_interaction: Aware
+  fam_human_resources: Familiar
+  fam_immunology: Expert
+  fam_industrial_design: Proficient
+  fam_insurance: Expert
+  fam_intellectual_property: Proficient
+  fam_international_relations: None
+  fam_journalism: None
+  fam_landscape_design: None
+  fam_lean_manufacturing: Familiar
+  fam_library_science: None
+  fam_linguistics: Expert
+  fam_logistics: Familiar
+  fam_machine_learning: Aware
+  fam_macroeconomics: None
+  fam_marine_biology: None
+  fam_maritime_navigation: Familiar
+  fam_materials_science: Familiar
+  fam_mechanical_engineering: Proficient
+  fam_meteorology: Aware
+  fam_microeconomics: None
+  fam_military_strategy: Familiar
+  fam_mining: Familiar
+  fam_molecular_biology: Aware
+  fam_music_production: None
+  fam_music_theory: None
+  fam_nanotechnology: None
+  fam_natural_language_processing: Aware
+  fam_neurology: None
+  fam_nuclear_engineering: Proficient
+  fam_nursing: None
+  fam_nutrition: None
+  fam_oceanography: Familiar
+  fam_oncology: None
+  fam_operating_systems: None
+  fam_operations_management: None
+  fam_organic_chemistry: Aware
+  fam_organizational_psychology: None
+  fam_paleontology: Proficient
+  fam_particle_physics: None
+  fam_pedagogy: Expert
+  fam_pediatrics: Familiar
+  fam_performance_marketing: None
+  fam_petroleum_engineering: None
+  fam_pharmacology: Expert
+  fam_philosophy: Aware
+  fam_photography: Expert
+  fam_physical_chemistry: None
+  fam_political_science: None
+  fam_private_equity: None
+  fam_product_management: Proficient
+  fam_project_management: None
+  fam_psychiatry: None
+  fam_psychology: Familiar
+  fam_public_health: None
+  fam_public_relations: None
+  fam_quality_assurance: None
+  fam_quantitative_trading: Familiar
+  fam_radiology: None
+  fam_real_estate: None
+  fam_religious_studies: None
+  fam_renewable_energy: Expert
+  fam_robotics: Proficient
+  fam_sales_engineering: Familiar
+  fam_seo: None
+  fam_social_work: Expert
+  fam_sociology: None
+  fam_sommelier_knowledge: Expert
+  fam_sound_engineering: Familiar
+  fam_special_education: None
+  fam_sports_science: Aware
+  fam_statistics: Aware
+  fam_structural_engineering: Aware
+  fam_supply_chain: Proficient
+  fam_surgery: None
+  fam_tax_law: None
+  fam_textiles: None
+  fam_theology: None
+  fam_typography: None
+  fam_urban_planning: None
+  fam_ux_research: Aware
+  fam_venture_capital: Aware
+  fam_veterinary_medicine: Familiar
+  filmg_action: Dislike
+  filmg_adventure: Dislike
+  filmg_animation: Love
+  filmg_art_house: Like
+  filmg_biopic: Love
+  filmg_comedy: Dislike
+  filmg_comedy_drama: Love
+  filmg_crime: Dislike
+  filmg_disaster: Neutral
+  filmg_documentary: Neutral
+  filmg_drama: Neutral
+  filmg_fantasy: Dislike
+  filmg_historical: Neutral
+  filmg_horror: Like
+  filmg_indie_film: Neutral
+  filmg_musical: Neutral
+  filmg_mystery: Love
+  filmg_noir: Like
+  filmg_romance: Dislike
+  filmg_sci_fi: Neutral
+  filmg_superhero: Like
+  filmg_thriller: Neutral
+  filmg_war: Neutral
+  filmg_western: Like
+  future_developer_skill_belief: Debugging and diagnosis
+  gender_identity: Non-binary
+  github_contribution_mode: Pull request contributor
+  habit_backing_up_files: Monthly
+  habit_budget_tracking: Rarely
+  habit_cold_showers: Rarely
+  habit_daily_reflection: Weekly
+  habit_doomscrolling: Weekly
+  habit_goal_setting: Daily
+  habit_gratitude_practice: Weekly
+  habit_humming_whistling: Daily
+  habit_hydration_tracking: Daily
+  habit_inbox_zero_discipline: Monthly
+  habit_journaling: Weekly
+  habit_late_night_snacking: Never
+  habit_meal_prepping: Never
+  habit_meditation: Weekly
+  habit_morning_walk: Rarely
+  habit_multitab_browsing: Monthly
+  habit_nail_biting_fidgeting: Monthly
+  habit_naps: Monthly
+  habit_phone_free_downtime: Daily
+  habit_power_snoozing_alarm: Rarely
+  habit_pre_trip_overpacking: Weekly
+  habit_procrasti_cleaning: Rarely
+  habit_re_reading_texts_before_sending: Daily
+  habit_reading_before_bed: Rarely
+  habit_saving_receipts: Monthly
+  habit_skipping_breakfast: Monthly
+  habit_step_counting: Monthly
+  habit_stretching_mobility: Weekly
+  habit_talking_to_oneself: Never
+  habit_to_do_lists: Rarely
+  health_assistive_tech: None
+  health_attention_condition: Mild
+  health_caregiver_status: Both
+  health_chronic_condition: None
+  health_cognitive_load_capacity: None
+  health_color_vision: Typical
+  health_contrast_need: Prefers
+  health_dexterity: Limited
+  health_dietary_restriction: None
+  health_energy_level: Very high
+  health_fitness_level: Average
+  health_general_health: Fair
+  health_health_literacy: Moderate
+  health_hearing: Moderate loss
+  health_insurance_status: Comprehensive
+  health_medication_use: None
+  health_mental_health: Stable
+  health_mobility: Full
+  health_motion_sensitivity: Mild
+  health_neurodivergence: Neurotypical
+  health_pain_level: Mild
+  health_sleep_quality: Good
+  health_stress_level: Moderate
+  health_text_size_need: Requires
+  health_vision: Normal
+  highest_education: Secondary
+  hob_antiquing: Curious
+  hob_aquariums: Curious
+  hob_ballroom_dance: Never
+  hob_beekeeping: Never
+  hob_birdwatching: Curious
+  hob_bonsai: Occasional
+  hob_bouldering: Active
+  hob_bread_baking: Curious
+  hob_calligraphy: Occasional
+  hob_candle_making: Avid
+  hob_cheesemaking: Active
+  hob_coin_collecting: Occasional
+  hob_cosplay: Curious
+  hob_crocheting: Active
+  hob_embroidery: Avid
+  hob_foraging: Curious
+  hob_genealogy: Never
+  hob_geocaching: Never
+  hob_home_brewing: Curious
+  hob_horseback_riding: Never
+  hob_improv: Occasional
+  hob_jewelry_making: Occasional
+  hob_juggling: Avid
+  hob_karaoke: Never
+  hob_kayaking: Never
+  hob_knitting: Avid
+  hob_leatherworking: Never
+  hob_letterpress: Avid
+  hob_metal_detecting: Avid
+  hob_metalworking: Curious
+  hob_model_building: Curious
+  hob_origami: Curious
+  hob_paddleboarding: Avid
+  hob_paragliding: Curious
+  hob_pottery: Curious
+  hob_quilting: Never
+  hob_rock_climbing: Avid
+  hob_salsa_dancing: Never
+  hob_scrapbooking: Avid
+  hob_scuba_diving: Curious
+  hob_skydiving: Occasional
+  hob_snorkeling: Curious
+  hob_stamp_collecting: Avid
+  hob_stand_up_comedy: Occasional
+  hob_stargazing: Never
+  hob_urban_sketching: Avid
+  hob_vegetable_gardening: Active
+  hob_whittling: Curious
+  hob_winemaking: Occasional
+  hob_woodworking: Never
+  human_help_boundary_for_ai_coding: When learning deeply
+  ind_accounting: None
+  ind_advertising: Veteran
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: Veteran
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: Experienced
+  ind_consulting: Experienced
+  ind_consumer_electronics: Some exposure
+  ind_defense: None
+  ind_e_commerce: None
+  ind_education: Some exposure
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: Veteran
+  ind_fine_art: None
+  ind_fitness_wellness: Veteran
+  ind_food_beverage: Veteran
+  ind_gaming: Experienced
+  ind_government: Veteran
+  ind_healthcare: Experienced
+  ind_hospitality: Veteran
+  ind_insurance: None
+  ind_legal_services: Experienced
+  ind_logistics: None
+  ind_manufacturing: Veteran
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: Experienced
+  ind_restaurants: Veteran
+  ind_retail: Veteran
+  ind_semiconductors: Veteran
+  ind_shipping: None
+  ind_sports: None
+  ind_technology: None
+  ind_telecommunications: None
+  ind_textiles: Veteran
+  ind_transportation: Experienced
+  ind_travel_tourism: None
+  ind_utilities: None
+  institution_tier: Not applicable
+  intent: Debug / troubleshoot
+  interpersonal_agency_dominance: Very low
+  interpersonal_communion_warmth: Low
+  issue_engagement_style: Feature-request oriented
+  lang_afrikaans: Native
+  lang_amharic: None
+  lang_arabic: Native
+  lang_bengali: None
+  lang_bulgarian: None
+  lang_cantonese: Fluent
+  lang_croatian: Conversational
+  lang_czech: Fluent
+  lang_danish: None
+  lang_dutch: None
+  lang_english: Conversational
+  lang_finnish: None
+  lang_french: None
+  lang_german: None
+  lang_greek: None
+  lang_gujarati: None
+  lang_hausa: None
+  lang_hebrew: None
+  lang_hindi: Conversational
+  lang_hungarian: Conversational
+  lang_igbo: Basic
+  lang_indonesian: None
+  lang_italian: None
+  lang_japanese: Fluent
+  lang_korean: None
+  lang_malay: Conversational
+  lang_mandarin: None
+  lang_marathi: None
+  lang_norwegian: None
+  lang_persian: Fluent
+  lang_polish: Native
+  lang_portuguese: None
+  lang_punjabi: None
+  lang_romanian: None
+  lang_russian: None
+  lang_serbian: Basic
+  lang_slovak: None
+  lang_spanish: Conversational
+  lang_swahili: None
+  lang_swedish: None
+  lang_tagalog: Native
+  lang_tamil: None
+  lang_telugu: Fluent
+  lang_thai: Native
+  lang_turkish: None
+  lang_ukrainian: Conversational
+  lang_urdu: Conversational
+  lang_vietnamese: None
+  lang_yoruba: None
+  lang_zulu: None
+  learning_style: Visual
+  life_stage: Retirement
+  lifex_adversity_level: Significant struggles
+  lifex_career_path_shape: Multiple pivots
+  lifex_childhood_environment: Hardship
+  lifex_cultural_exposure: Third-culture kid
+  lifex_education_journey: Traditional track
+  lifex_entrepreneurship_history: Side hustle
+  lifex_faith_journey: Converted
+  lifex_financial_trajectory: Downward
+  lifex_formative_decade: 2000s
+  lifex_geographic_mobility: Serial relocator
+  lifex_health_journey: Manages chronic condition
+  lifex_hometown_tie: Rarely returns
+  lifex_immigration_generation: Native multi-generational
+  lifex_languages_lifetime: Three
+  lifex_loss_experience: Multiple bereavements
+  lifex_military_history: Career veteran
+  lifex_parenting_journey: Young children
+  lifex_public_recognition: Famous
+  lifex_relationship_history: Limited
+  lifex_service_history: Activist / organizer
+  lifex_travel_breadth: Never left country
+  lifex_turning_point: Near-miss / accident
+  linkedin_activity: Thought leader
+  lstyle_alcohol_use: Rarely
+  lstyle_banking_style: Mostly cash
+  lstyle_browser: Other
+  lstyle_caffeine: High
+  lstyle_coffee_ritual: Café regular
+  lstyle_commute_mode: Public transit
+  lstyle_cooking_freq: Daily
+  lstyle_device_ecosystem: Android/Google
+  lstyle_diet_type: Pescatarian
+  lstyle_exercise_freq: Never
+  lstyle_fashion_sense: Classic
+  lstyle_frugality: Balanced
+  lstyle_gaming_freq: Never
+  lstyle_giving: Regular donor
+  lstyle_hobby_intensity: Dabbler
+  lstyle_household_size: 2 people
+  lstyle_investment_style: Index investor
+  lstyle_morning_routine: Slow
+  lstyle_music_listening: Rarely
+  lstyle_news_freq: Daily
+  lstyle_payment_pref: Cash
+  lstyle_pet_ownership: None
+  lstyle_planning_horizon: Weekly
+  lstyle_podcast_listening: Rarely
+  lstyle_primary_messenger: WeChat
+  lstyle_primary_social: Reddit
+  lstyle_punctuality: Unpredictable
+  lstyle_reading_freq: Monthly
+  lstyle_screen_time: 8+ hrs
+  lstyle_shopping_style: Impulse buyer
+  lstyle_sleep_schedule: Night owl
+  lstyle_smoking: Occasional
+  lstyle_social_battery: Ambivert
+  lstyle_streaming_hours: 16+
+  lstyle_subscription_count: 10+
+  lstyle_tidiness: Lived-in
+  lstyle_travel_freq: Homebody
+  lstyle_vacation_style: Luxury
+  lstyle_volunteering: Never
+  lstyle_work_schedule: Shift work
+  major_life_events: None notable
+  mbti_type: ENTP — Debater
+  media_diet: Academic journals
+  mft_authority_subversion: Average
+  mft_care_harm: Very high
+  mft_fairness_cheating: High
+  mft_liberty_oppression: Very low
+  mft_loyalty_betrayal: Very high
+  mft_sanctity_degradation: Low
+  modality_pref: Step-by-step
+  multilingualism: Monolingual
+  musg_afrobeats: Like
+  musg_ambient: Like
+  musg_bluegrass: Love
+  musg_blues: Love
+  musg_bollywood: Neutral
+  musg_classical: Like
+  musg_country: Dislike
+  musg_disco: Dislike
+  musg_drum_bass: Love
+  musg_electronic: Dislike
+  musg_folk: Like
+  musg_funk: Like
+  musg_gospel: Dislike
+  musg_hip_hop: Love
+  musg_house: Neutral
+  musg_indie: Dislike
+  musg_j_pop: Like
+  musg_jazz: Neutral
+  musg_k_pop: Dislike
+  musg_latin: Neutral
+  musg_lo_fi: Neutral
+  musg_metal: Love
+  musg_opera: Neutral
+  musg_pop: Love
+  musg_punk: Like
+  musg_r_b: Like
+  musg_reggae: Dislike
+  musg_reggaeton: Dislike
+  musg_rock: Dislike
+  musg_ska: Like
+  musg_soul: Like
+  musg_synthwave: Love
+  musg_techno: Dislike
+  musg_trance: Dislike
+  musg_trap: Dislike
+  need_for_closure: Average
+  need_for_cognition: Average
+  neurotype: Dyslexic
+  open_source_activity_level: No coding activity
+  peeve_auto_play_video: Fine
+  peeve_being_interrupted: Fine
+  peeve_clickbait: Annoys
+  peeve_cold_calls: Fine
+  peeve_condescension: Fine
+  peeve_forced_small_talk: Major peeve
+  peeve_lateness: Neutral
+  peeve_loud_chewing: Fine
+  peeve_micromanagement: Annoys
+  peeve_paywalls: Fine
+  peeve_pop_up_ads: Annoys
+  peeve_slow_walkers: Neutral
+  peeve_spam: Neutral
+  peeve_typos: Neutral
+  peeve_unexplained_jargon: Major peeve
+  political_lean: Center
+  pr_collaboration_style: Moderate scoped PRs
+  pref_big_group_vs_one_on_one: One-on-one only
+  pref_city_vs_nature: Nature lover
+  pref_competition_vs_collab: Collaborative
+  pref_detail_brief_vs_full: Balanced
+  pref_early_vs_late: Early adopter
+  pref_indoor_vs_outdoor: Indoor-leaning
+  pref_lead_vs_follow: Leans lead
+  pref_logic_vs_intuition: Pure intuition
+  pref_novelty_vs_familiarity: Novelty-leaning
+  pref_plan_vs_spontaneous: Highly spontaneous
+  pref_quality_vs_quantity: Quantity first
+  pref_routine_vs_variety: Craves variety
+  pref_save_vs_spend: Spender-leaning
+  pref_speed_vs_accuracy: Speed-leaning
+  pref_stability_vs_change: Craves stability
+  pref_team_vs_solo: Strongly solo
+  pref_text_vs_call: Prefers calls
+  pref_work_location: Strongly remote
+  primary_language: Swahili
+  prior_context: Cold start
+  prog_assembly: Proficient
+  prog_bash: Expert
+  prog_c: Expert
+  prog_clojure: Familiar
+  prog_cobol: Familiar
+  prog_dart: None
+  prog_elixir: None
+  prog_erlang: None
+  prog_f: None
+  prog_fortran: None
+  prog_go: Proficient
+  prog_graphql: Proficient
+  prog_haskell: Proficient
+  prog_java: Expert
+  prog_javascript: Proficient
+  prog_julia: Proficient
+  prog_kotlin: Familiar
+  prog_lua: None
+  prog_matlab: None
+  prog_objective_c: None
+  prog_ocaml: None
+  prog_perl: None
+  prog_php: None
+  prog_powershell: Familiar
+  prog_python: Expert
+  prog_r: None
+  prog_ruby: None
+  prog_rust: Expert
+  prog_scala: Expert
+  prog_solidity: Familiar
+  prog_sql: None
+  prog_swift: None
+  prog_typescript: None
+  query_complexity: Multi-step
+  region: Western Europe
+  register: Regional dialect
+  release_maintenance_orientation: Internal-only maintainer
+  religiosity: Secular
+  research_output: None
+  risk_tolerance: Balanced
+  role_function: Teaching
+  safety_sensitivity: Sensitive personal
+  schwartz_value_achievement: High
+  schwartz_value_benevolence: Low
+  schwartz_value_conformity: Average
+  schwartz_value_hedonism: High
+  schwartz_value_power: High
+  schwartz_value_security: Very low
+  schwartz_value_self_direction: High
+  schwartz_value_stimulation: Average
+  schwartz_value_tradition: Very low
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: Low
+  sdt_need_competence: High
+  sdt_need_relatedness: Very high
+  seniority: Director
+  skill_active_listening: Master
+  skill_audio_production: Master
+  skill_baking: None
+  skill_budgeting: Advanced
+  skill_coaching: Master
+  skill_code_review: Beginner
+  skill_coding: Advanced
+  skill_conflict_resolution: Master
+  skill_cooking: None
+  skill_copywriting: None
+  skill_critical_thinking: None
+  skill_data_analysis: Advanced
+  skill_data_visualization: Beginner
+  skill_debugging: None
+  skill_design_thinking: Master
+  skill_diy_repair: Intermediate
+  skill_drawing: Intermediate
+  skill_driving: Beginner
+  skill_editing: Intermediate
+  skill_empathy: Master
+  skill_estimation: None
+  skill_facilitation: Intermediate
+  skill_fact_checking: None
+  skill_financial_modeling: None
+  skill_forecasting: None
+  skill_gardening: None
+  skill_interpretation: None
+  skill_investing: Master
+  skill_language_learning: Intermediate
+  skill_leadership: None
+  skill_logical_reasoning: None
+  skill_mathematics: Advanced
+  skill_memorization: None
+  skill_mental_arithmetic: Advanced
+  skill_mentoring: Intermediate
+  skill_negotiation: None
+  skill_networking: None
+  skill_note_taking: Intermediate
+  skill_painting: None
+  skill_people_management: None
+  skill_persuasion: Master
+  skill_photography: None
+  skill_presenting: Master
+  skill_prioritization: None
+  skill_problem_solving: Advanced
+  skill_product_strategy: None
+  skill_project_management: Master
+  skill_proofreading: None
+  skill_prototyping: Beginner
+  skill_public_speaking: None
+  skill_research: None
+  skill_selling: Advanced
+  skill_sketching: Advanced
+  skill_speed_reading: Advanced
+  skill_spreadsheet_modeling: Intermediate
+  skill_statistical_modeling: None
+  skill_storytelling: Advanced
+  skill_system_design: Master
+  skill_technical_writing: None
+  skill_time_management: None
+  skill_translation: None
+  skill_video_editing: Beginner
+  skill_videography: Master
+  skill_writing: Advanced
+  socioeconomic_band: Middle
+  sport_american_football: Casual
+  sport_archery: Casual
+  sport_badminton: Play
+  sport_baseball: Play
+  sport_basketball: None
+  sport_bowling: None
+  sport_boxing: None
+  sport_climbing: Play
+  sport_cricket: None
+  sport_crossfit: Casual
+  sport_cycling: Follow
+  sport_darts: None
+  sport_equestrian: None
+  sport_esports: Follow
+  sport_fencing: Follow
+  sport_golf: None
+  sport_gymnastics: Play
+  sport_hockey: None
+  sport_martial_arts: None
+  sport_mma: None
+  sport_pilates: None
+  sport_rowing: None
+  sport_rugby: Play
+  sport_running: None
+  sport_sailing: None
+  sport_skateboarding: Casual
+  sport_skiing: Casual
+  sport_snowboarding: Casual
+  sport_soccer: Casual
+  sport_squash: None
+  sport_surfing: None
+  sport_swimming: None
+  sport_table_tennis: Follow
+  sport_tennis: Follow
+  sport_track_field: None
+  sport_triathlon: Play
+  sport_volleyball: Play
+  sport_weightlifting: Play
+  sport_wrestling: None
+  sport_yoga: None
+  stackoverflow_participation_style: Answers questions
+  stackoverflow_usage_pattern: Never used
+  subject_specialty: Curriculum design
+  tech_savviness: Digital native
+  time_pressure: No rush
+  tone_expected: Warm / empathetic
+  tool_after_effects: Regular
+  tool_airtable: Occasional
+  tool_asana: Tried it
+  tool_autocad: Occasional
+  tool_aws: Never used
+  tool_azure: Regular
+  tool_blender: Tried it
+  tool_canva: Regular
+  tool_chatgpt: Regular
+  tool_claude: Power user
+  tool_docker: Power user
+  tool_excel: Power user
+  tool_figma: Regular
+  tool_git: Regular
+  tool_github: Power user
+  tool_github_copilot: Never used
+  tool_gitlab: Power user
+  tool_google_cloud: Tried it
+  tool_google_sheets: Regular
+  tool_hubspot: Regular
+  tool_illustrator: Tried it
+  tool_indesign: Occasional
+  tool_jetbrains_ides: Occasional
+  tool_jira: Power user
+  tool_jupyter: Tried it
+  tool_keynote: Tried it
+  tool_kubernetes: Occasional
+  tool_linear: Never used
+  tool_linux_cli: Never used
+  tool_looker: Power user
+  tool_matlab: Power user
+  tool_microsoft_teams: Never used
+  tool_midjourney: Regular
+  tool_notion: Tried it
+  tool_obsidian: Power user
+  tool_oracle_erp: Power user
+  tool_photoshop: Occasional
+  tool_postman: Never used
+  tool_power_bi: Regular
+  tool_powerpoint: Occasional
+  tool_premiere_pro: Tried it
+  tool_python: Power user
+  tool_quickbooks: Tried it
+  tool_r: Tried it
+  tool_revit: Never used
+  tool_salesforce: Occasional
+  tool_sap: Regular
+  tool_sas: Power user
+  tool_shopify: Tried it
+  tool_sketch: Occasional
+  tool_slack: Power user
+  tool_solidworks: Occasional
+  tool_spss: Tried it
+  tool_sql: Occasional
+  tool_stata: Regular
+  tool_stripe: Tried it
+  tool_tableau: Never used
+  tool_terraform: Occasional
+  tool_trello: Tried it
+  tool_unity: Regular
+  tool_unreal_engine: Tried it
+  tool_vim: Occasional
+  tool_vs_code: Power user
+  tool_webflow: Never used
+  tool_word: Never used
+  tool_wordpress: Power user
+  tool_xero: Power user
+  tool_zapier: Regular
+  tool_zoom: Power user
+  topic_3d_printing: Neutral
+  topic_activism: Indifferent
+  topic_anime: Averse
+  topic_architecture: Averse
+  topic_astrology: Neutral
+  topic_astronomy: Passionate
+  topic_baking: Neutral
+  topic_birdwatching: Passionate
+  topic_board_games: Passionate
+  topic_calligraphy: Indifferent
+  topic_camping: Neutral
+  topic_cars: Averse
+  topic_chess: Interested
+  topic_coffee: Averse
+  topic_collecting: Neutral
+  topic_comics: Interested
+  topic_cooking: Averse
+  topic_craft_beer: Interested
+  topic_cryptocurrency: Passionate
+  topic_cycling: Passionate
+  topic_dance: Passionate
+  topic_drones: Interested
+  topic_entrepreneurship: Averse
+  topic_environment: Interested
+  topic_fashion: Averse
+  topic_film: Neutral
+  topic_fishing: Indifferent
+  topic_fitness: Passionate
+  topic_gaming: Indifferent
+  topic_gardening: Neutral
+  topic_genealogy: Averse
+  topic_hiking: Passionate
+  topic_history: Averse
+  topic_home_improvement: Interested
+  topic_interior_design: Interested
+  topic_investing: Interested
+  topic_investmentoring: Neutral
+  topic_knitting: Indifferent
+  topic_languages: Passionate
+  topic_literature: Indifferent
+  topic_live_concerts: Averse
+  topic_magic_tricks: Averse
+  topic_meditation: Neutral
+  topic_mindfulness: Interested
+  topic_motorcycles: Averse
+  topic_music: Neutral
+  topic_parenting: Passionate
+  topic_personal_finance: Indifferent
+  topic_pets: Averse
+  topic_philosophy: Indifferent
+  topic_photography: Passionate
+  topic_podcasts: Neutral
+  topic_poetry: Averse
+  topic_politics: Passionate
+  topic_productivity: Averse
+  topic_puzzles: Interested
+  topic_real_estate: Interested
+  topic_religion: Averse
+  topic_robotics: Passionate
+  topic_running: Indifferent
+  topic_science: Neutral
+  topic_self_improvement: Indifferent
+  topic_social_media: Passionate
+  topic_space: Indifferent
+  topic_spirituality: Interested
+  topic_sports: Indifferent
+  topic_stand_up_comedy: Averse
+  topic_sustainability: Passionate
+  topic_tabletop_rpgs: Averse
+  topic_tea: Indifferent
+  topic_technology: Averse
+  topic_theater: Passionate
+  topic_travel: Averse
+  topic_true_crime: Neutral
+  topic_tv_series: Indifferent
+  topic_visual_art: Passionate
+  topic_volunteering: Interested
+  topic_wine: Indifferent
+  topic_woodworking: Indifferent
+  topic_yoga: Averse
+  trait_adaptability: Strong
+  trait_ambition: Strong
+  trait_appreciation_of_beauty: Absent
+  trait_bravery: Signature
+  trait_capacity_for_love: Moderate
+  trait_competitiveness: Absent
+  trait_creativity: Moderate
+  trait_curiosity: Absent
+  trait_discipline: Strong
+  trait_empathy: Strong
+  trait_fairness: Strong
+  trait_forgiveness: Absent
+  trait_generosity: Strong
+  trait_gratitude: Slight
+  trait_honesty: Absent
+  trait_hope_optimism: Slight
+  trait_humility: Slight
+  trait_kindness: Moderate
+  trait_leadership: Moderate
+  trait_love_of_learning: Strong
+  trait_loyalty: Signature
+  trait_open_mindedness: Moderate
+  trait_perseverance: Moderate
+  trait_perspective: Signature
+  trait_playfulness: Absent
+  trait_prudence: Absent
+  trait_resilience: Strong
+  trait_self_regulation: Signature
+  trait_social_intelligence: Absent
+  trait_spirituality: Moderate
+  trait_teamwork: Strong
+  trait_zest: Absent
+  trust_level: Hostile
+  urbanicity: Suburban
+  val_achievement: Irrelevant
+  val_adventure: Irrelevant
+  val_beauty_aesthetics: Important
+  val_career_success: Important
+  val_community: Minor
+  val_creativity_self_expression: Irrelevant
+  val_equality: Moderate
+  val_family: Irrelevant
+  val_fun_enjoyment: Irrelevant
+  val_health: Irrelevant
+  val_helping_others: Irrelevant
+  val_independence: Moderate
+  val_integrity_honesty: Core value
+  val_justice_fairness: Core value
+  val_knowledge_truth: Irrelevant
+  val_loyalty: Moderate
+  val_order_structure: Minor
+  val_patriotism: Important
+  val_personal_freedom: Irrelevant
+  val_personal_growth: Minor
+  val_power_influence: Minor
+  val_privacy: Minor
+  val_recognition: Moderate
+  val_security_stability: Minor
+  val_social_status: Moderate
+  val_spirituality_faith: Moderate
+  val_sustainability: Moderate
+  val_tradition: Moderate
+  val_wealth: Irrelevant
+  values_priority: Autonomy
+  years_experience: 20+

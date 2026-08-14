@@ -1,0 +1,89 @@
+persona_id: '0262'
+version: '1.0'
+source: synthetic
+display_name: Amina Diallo
+dimensions:
+  age_bracket: 65-74
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_refactoring: Currently mostly AI-assisted
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Plans mostly AI use
+  att_ai: Skeptical
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_usage_frequency: Daily
+  coding_ai_learning_source: Self-experimentation
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Daily
+  cog_detail_orientation: Low
+  cog_reading_vs_watching: Strongly prefers reading
+  company_size: SMB (50-500)
+  demo_employment_status: Gig / freelance
+  demo_generation: Silent
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Full-stack developer
+  dev_toolchain_complexity: Minimal toolchain
+  developer_help_seeking_preference: Ask teammates first
+  domain: Hospitality
+  domain_characteristics: Student
+  dominant_trait: High agreeableness
+  emotional_state: Curious
+  fam_cloud_infrastructure: Expert
+  fam_compilers: Expert
+  fam_cybersecurity: Aware
+  fam_databases: Expert
+  fam_devops: Proficient
+  fam_machine_learning: Familiar
+  fam_operating_systems: Familiar
+  gender_identity: Woman
+  highest_education: Postdoc
+  ind_technology: Experienced
+  life_stage: Empty nester
+  lifex_education_journey: Returned as adult
+  lstyle_commute_mode: Remote
+  lstyle_device_ecosystem: Apple
+  pref_speed_vs_accuracy: Balanced
+  prog_bash: Proficient
+  prog_javascript: Proficient
+  prog_powershell: Proficient
+  prog_sql: Familiar
+  prog_typescript: Proficient
+  region: Latin America
+  risk_tolerance: Risk-seeking
+  role_function: Sales / GTM
+  skill_code_review: Intermediate
+  skill_coding: Master
+  skill_critical_thinking: Advanced
+  skill_debugging: Beginner
+  skill_logical_reasoning: Intermediate
+  skill_problem_solving: Master
+  skill_research: Advanced
+  skill_system_design: Advanced
+  skill_writing: Master
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Rare use
+  tech_savviness: Avoidant
+  tool_azure: Power user
+  tool_docker: Power user
+  tool_jira: Tried it
+  tool_kubernetes: Never used
+  tool_microsoft_teams: Occasional
+  tool_sql: Occasional
+  tool_vs_code: Regular
+  trait_adaptability: Strong
+  trait_love_of_learning: Signature
+  val_achievement: Moderate
+  val_independence: Minor
+  val_knowledge_truth: Important
+  values_priority: Security
+  years_experience: 11-20

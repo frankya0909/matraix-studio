@@ -1,0 +1,301 @@
+persona_id: 0844
+version: '1.0'
+source: synthetic
+display_name: Mila Novak
+dimensions:
+  age_bracket: 45-54
+  ai_task_code_generation: Not applicable
+  ai_task_code_review: Not applicable
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Not applicable
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Not applicable
+  ai_task_project_planning: Not applicable
+  ai_task_refactoring: Not applicable
+  ai_task_search_answers: Not applicable
+  ai_task_testing: Not applicable
+  att_immigration: Skeptical
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  cult_argentina: Visited
+  cult_australia: Unfamiliar
+  cult_bangladesh: Lived there
+  cult_brazil: Lived there
+  cult_canada: Visited
+  cult_china: Native
+  cult_egypt: Lived there
+  cult_ethiopia: Visited
+  cult_france: Visited
+  cult_germany: Studied
+  cult_greece: Visited
+  cult_india: Studied
+  cult_indonesia: Visited
+  cult_iran: Unfamiliar
+  cult_israel: Unfamiliar
+  cult_italy: Visited
+  cult_japan: Studied
+  cult_kenya: Unfamiliar
+  cult_malaysia: Lived there
+  cult_mexico: Native
+  cult_netherlands: Visited
+  cult_new_zealand: Unfamiliar
+  cult_nigeria: Studied
+  cult_pakistan: Unfamiliar
+  cult_philippines: Unfamiliar
+  cult_poland: Unfamiliar
+  cult_portugal: Studied
+  cult_russia: Visited
+  cult_saudi_arabia: Studied
+  cult_singapore: Lived there
+  cult_south_africa: Lived there
+  cult_south_korea: Studied
+  cult_spain: Unfamiliar
+  cult_sweden: Native
+  cult_thailand: Lived there
+  cult_turkey: Lived there
+  cult_uae: Lived there
+  cult_united_kingdom: Visited
+  cult_united_states: Lived there
+  cult_vietnam: Unfamiliar
+  cultural_background: Collectivist (East Asian)
+  demo_generation: Gen Z
+  domain: Media & Journalism
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High agreeableness
+  dospert_recreational_risk_tolerance: Very high
+  english_proficiency: None
+  fam_sports_science: Proficient
+  gender_identity: Non-binary
+  github_contribution_mode: No coding activity
+  health_assistive_tech: None
+  health_attention_condition: None
+  health_caregiver_status: Elder caregiver
+  health_chronic_condition: None
+  health_cognitive_load_capacity: Low
+  health_color_vision: Color-blind
+  health_contrast_need: 'No'
+  health_dexterity: Full
+  health_dietary_restriction: Allergy
+  health_energy_level: Low
+  health_fitness_level: Average
+  health_general_health: Good
+  health_health_literacy: High
+  health_hearing: Normal
+  health_insurance_status: Basic
+  health_medication_use: None
+  health_mental_health: Struggling
+  health_mobility: Mild limitation
+  health_motion_sensitivity: None
+  health_neurodivergence: ADHD
+  health_pain_level: None
+  health_sleep_quality: Poor
+  health_stress_level: Very high
+  health_text_size_need: Prefers
+  health_vision: Low vision
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: Experienced
+  ind_consumer_electronics: None
+  ind_defense: Veteran
+  ind_e_commerce: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: Some exposure
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: Some exposure
+  ind_hospitality: Experienced
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: Some exposure
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: Veteran
+  ind_shipping: None
+  ind_sports: Some exposure
+  ind_technology: None
+  ind_telecommunications: Veteran
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: Veteran
+  issue_engagement_style: No coding activity
+  lang_afrikaans: None
+  lang_amharic: None
+  lang_arabic: None
+  lang_bengali: None
+  lang_cantonese: None
+  lang_czech: None
+  lang_danish: None
+  lang_dutch: None
+  lang_english: None
+  lang_finnish: None
+  lang_french: None
+  lang_german: None
+  lang_greek: Basic
+  lang_gujarati: None
+  lang_hausa: None
+  lang_hebrew: Basic
+  lang_hindi: None
+  lang_hungarian: None
+  lang_igbo: None
+  lang_indonesian: None
+  lang_italian: None
+  lang_japanese: None
+  lang_korean: None
+  lang_malay: Fluent
+  lang_mandarin: None
+  lang_marathi: Basic
+  lang_norwegian: None
+  lang_persian: Basic
+  lang_polish: None
+  lang_portuguese: Basic
+  lang_punjabi: None
+  lang_romanian: None
+  lang_russian: Fluent
+  lang_serbian: None
+  lang_spanish: None
+  lang_swahili: None
+  lang_swedish: None
+  lang_tagalog: None
+  lang_tamil: None
+  lang_telugu: Basic
+  lang_thai: Fluent
+  lang_turkish: Conversational
+  lang_ukrainian: None
+  lang_urdu: None
+  lang_vietnamese: None
+  lang_yoruba: None
+  lang_zulu: None
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Linear climb
+  lifex_cultural_exposure: Monocultural
+  lifex_formative_decade: 1990s
+  lifex_public_recognition: Famous
+  lifex_travel_breadth: Never left country
+  lstyle_exercise_freq: Never
+  multilingualism: Monolingual
+  need_for_cognition: Very high
+  open_source_activity_level: No coding activity
+  pr_collaboration_style: No coding activity
+  primary_language: French
+  region: Latin America
+  release_maintenance_orientation: No coding activity
+  risk_tolerance: Balanced
+  safety_sensitivity: Benign
+  schwartz_value_achievement: High
+  schwartz_value_benevolence: Very low
+  schwartz_value_conformity: High
+  schwartz_value_hedonism: High
+  schwartz_value_power: High
+  schwartz_value_security: High
+  schwartz_value_self_direction: Average
+  schwartz_value_stimulation: High
+  schwartz_value_tradition: Very low
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: Low
+  sdt_need_competence: High
+  sdt_need_relatedness: Very high
+  socioeconomic_band: High income
+  sport_american_football: Casual
+  sport_archery: None
+  sport_badminton: None
+  sport_baseball: None
+  sport_basketball: None
+  sport_bowling: None
+  sport_boxing: None
+  sport_climbing: None
+  sport_cricket: None
+  sport_crossfit: None
+  sport_cycling: Play
+  sport_darts: None
+  sport_equestrian: None
+  sport_esports: Follow
+  sport_fencing: None
+  sport_golf: None
+  sport_gymnastics: Play
+  sport_hockey: None
+  sport_martial_arts: None
+  sport_mma: None
+  sport_pilates: None
+  sport_rowing: None
+  sport_rugby: Play
+  sport_running: None
+  sport_sailing: None
+  sport_skateboarding: None
+  sport_skiing: None
+  sport_snowboarding: None
+  sport_soccer: Play
+  sport_squash: None
+  sport_surfing: None
+  sport_swimming: None
+  sport_table_tennis: None
+  sport_tennis: None
+  sport_track_field: None
+  sport_triathlon: None
+  sport_volleyball: Play
+  sport_weightlifting: Play
+  sport_wrestling: None
+  sport_yoga: None
+  topic_fitness: Passionate
+  topic_sports: Averse
+  trait_adaptability: Moderate
+  trait_ambition: Signature
+  trait_appreciation_of_beauty: Absent
+  trait_bravery: Strong
+  trait_capacity_for_love: Absent
+  trait_competitiveness: Moderate
+  trait_creativity: Slight
+  trait_curiosity: Slight
+  trait_discipline: Strong
+  trait_empathy: Strong
+  trait_fairness: Signature
+  trait_forgiveness: Signature
+  trait_generosity: Absent
+  trait_gratitude: Moderate
+  trait_honesty: Signature
+  trait_hope_optimism: Absent
+  trait_humility: Slight
+  trait_kindness: Moderate
+  trait_leadership: Slight
+  trait_love_of_learning: Absent
+  trait_loyalty: Moderate
+  trait_open_mindedness: Strong
+  trait_perseverance: Moderate
+  trait_perspective: Slight
+  trait_playfulness: Moderate
+  trait_prudence: Signature
+  trait_resilience: Slight
+  trait_self_regulation: Moderate
+  trait_social_intelligence: Slight
+  trait_spirituality: Slight
+  trait_teamwork: Strong
+  trait_zest: Absent
+  val_achievement: Core value
+  val_career_success: Core value
+  val_recognition: Moderate
+  values_priority: Tradition

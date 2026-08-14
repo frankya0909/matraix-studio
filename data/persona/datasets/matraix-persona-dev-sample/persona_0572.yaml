@@ -1,0 +1,79 @@
+persona_id: '0572'
+version: '1.0'
+source: synthetic
+display_name: Nadia Rahman
+dimensions:
+  age_bracket: Under 5
+  att_ai: Skeptical
+  att_new_technology: Enthusiast
+  att_online_reviews: Opposed
+  code_comment_style: Mixed approach
+  code_observability_habit: Logs important flows / errors
+  code_refactoring_frequency: Rarely refactors
+  code_testing_approach: Comprehensive unit test coverage
+  coding_ai_job_threat_perception: Minor long-term concern
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Never used
+  coding_tool_api_completeness_importance: Moderate
+  cog_reading_vs_watching: Prefers reading
+  company_size: SMB (50-500)
+  debugging_strategy: Add logging / instrumentation
+  demo_employment_status: Retired
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Front-end developer
+  dev_toolchain_complexity: Large integrated toolchain
+  developer_help_seeking_preference: Ask teammates first
+  domain: Education
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High extraversion
+  emotional_state: Calm
+  fam_databases: Familiar
+  fam_devops: Aware
+  future_developer_skill_belief: Domain expertise
+  gender_identity: Man
+  highest_education: Secondary
+  ind_technology: Experienced
+  learning_style: Visual
+  life_stage: Mid-life
+  lifex_career_path_shape: Pivoted once
+  lifex_formative_decade: 1960s-70s
+  lstyle_commute_mode: Bike
+  mft_care_harm: Very low
+  mft_fairness_cheating: Very low
+  need_for_closure: High
+  need_for_cognition: High
+  pref_speed_vs_accuracy: Accuracy first
+  pref_team_vs_solo: Team-leaning
+  prog_bash: Proficient
+  prog_sql: Expert
+  region: Eastern Europe
+  risk_tolerance: Cautious
+  role_function: HR
+  schwartz_value_achievement: Very high
+  schwartz_value_self_direction: Very low
+  sdt_need_autonomy: Low
+  sdt_need_competence: Very high
+  sdt_need_relatedness: Average
+  skill_coding: Beginner
+  skill_debugging: Advanced
+  skill_problem_solving: Beginner
+  skill_research: Intermediate
+  skill_time_management: Advanced
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Never used
+  tool_jira: Occasional
+  tool_microsoft_teams: Occasional
+  tool_slack: Power user
+  tool_trello: Regular
+  tool_zoom: Regular
+  trait_adaptability: Absent
+  trait_curiosity: Absent
+  trait_love_of_learning: Strong
+  val_achievement: Irrelevant
+  val_independence: Irrelevant
+  val_knowledge_truth: Important
+  values_priority: Achievement
+  years_experience: 11-20

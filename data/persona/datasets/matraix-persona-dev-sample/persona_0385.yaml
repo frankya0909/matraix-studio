@@ -1,0 +1,269 @@
+persona_id: 0385
+version: '1.0'
+source: synthetic
+display_name: Wei Zhang
+dimensions:
+  age_bracket: 75-84
+  att_traditional_gender_roles: 'null'
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  company_size: Enterprise (5k+)
+  cult_japan: Lived there
+  cultural_background: African
+  demo_birth_order: Eldest
+  demo_children_count: 'null'
+  demo_citizenship_status: Visa holder
+  demo_disability_status: Cognitive
+  demo_driver_status: 'null'
+  demo_employment_status: Self-employed
+  demo_ethnicity_broad: Hispanic / Latino
+  demo_generation: 'null'
+  demo_home_language: Same as primary
+  demo_household_income: 'null'
+  demo_housing_status: 'null'
+  demo_marital_status: 'null'
+  demo_parental_status: 'null'
+  demo_political_engagement: Occasional voter
+  demo_relationship_length: 'null'
+  demo_religion_affiliation: 'null'
+  demo_sexual_orientation: 'null'
+  demo_veteran_status: Civilian
+  dev_contribution_context: 'null'
+  dev_ic_manager_orientation: 'null'
+  dev_primary_work_surface: 'null'
+  dev_professional_status: Learning to code
+  dev_role_archetype: Full-stack developer
+  dev_toolchain_complexity: 'null'
+  domain: Business & Management
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High openness
+  english_proficiency: None
+  fam_agronomy: None
+  fam_anthropology: None
+  fam_archaeology: None
+  fam_architecture: None
+  fam_art_history: Proficient
+  fam_brand_marketing: None
+  fam_cloud_infrastructure: None
+  fam_cognitive_science: None
+  fam_comparative_literature: None
+  fam_compilers: None
+  fam_computer_graphics: None
+  fam_computer_networking: None
+  fam_computer_vision: None
+  fam_cryptography: None
+  fam_cybersecurity: None
+  fam_databases: None
+  fam_devops: Familiar
+  fam_distributed_systems: Expert
+  fam_epidemiology: Aware
+  fam_ethics: None
+  fam_film_studies: None
+  fam_game_development: None
+  fam_graphic_design: None
+  fam_history: None
+  fam_horticulture: None
+  fam_human_computer_interaction: None
+  fam_industrial_design: None
+  fam_international_relations: None
+  fam_journalism: None
+  fam_landscape_design: None
+  fam_linguistics: None
+  fam_music_theory: None
+  fam_natural_language_processing: None
+  fam_nursing: None
+  fam_nutrition: None
+  fam_operating_systems: None
+  fam_performance_marketing: None
+  fam_pharmacology: None
+  fam_philosophy: Expert
+  fam_political_science: Proficient
+  fam_psychology: Proficient
+  fam_public_health: None
+  fam_public_relations: None
+  fam_religious_studies: None
+  fam_sales_engineering: Expert
+  fam_seo: None
+  fam_sociology: Familiar
+  fam_sports_science: None
+  fam_typography: Aware
+  fam_urban_planning: None
+  fam_ux_research: None
+  fam_veterinary_medicine: None
+  gender_identity: Man
+  github_contribution_mode: No coding activity
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: Some exposure
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: Some exposure
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: Some exposure
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: Experienced
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: Veteran
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: None
+  ind_technology: None
+  ind_telecommunications: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  issue_engagement_style: No coding activity
+  lang_afrikaans: None
+  lang_amharic: None
+  lang_arabic: None
+  lang_bengali: None
+  lang_cantonese: None
+  lang_czech: None
+  lang_danish: None
+  lang_dutch: None
+  lang_english: None
+  lang_finnish: None
+  lang_french: None
+  lang_german: None
+  lang_greek: None
+  lang_gujarati: None
+  lang_hausa: None
+  lang_hebrew: None
+  lang_hindi: None
+  lang_hungarian: Basic
+  lang_igbo: None
+  lang_indonesian: None
+  lang_italian: None
+  lang_japanese: Basic
+  lang_korean: None
+  lang_malay: None
+  lang_mandarin: Fluent
+  lang_marathi: None
+  lang_norwegian: Fluent
+  lang_persian: Fluent
+  lang_polish: None
+  lang_portuguese: None
+  lang_punjabi: None
+  lang_romanian: None
+  lang_russian: None
+  lang_serbian: None
+  lang_spanish: None
+  lang_swahili: None
+  lang_swedish: None
+  lang_tagalog: None
+  lang_tamil: Basic
+  lang_telugu: None
+  lang_thai: None
+  lang_turkish: Basic
+  lang_ukrainian: None
+  lang_urdu: None
+  lang_vietnamese: None
+  lang_yoruba: None
+  lang_zulu: None
+  life_stage: Early career
+  lifex_career_path_shape: Entrepreneurial
+  lifex_geographic_mobility: Moved internationally
+  lifex_public_recognition: Publicly notable
+  lifex_service_history: Public office
+  lifex_travel_breadth: Well-traveled
+  major_life_events: None notable
+  mft_care_harm: Low
+  multilingualism: Bilingual
+  open_source_activity_level: No coding activity
+  political_lean: Left
+  pr_collaboration_style: No coding activity
+  primary_language: Arabic
+  region: MENA
+  register: Formal / standard
+  release_maintenance_orientation: No coding activity
+  risk_tolerance: Risk-tolerant
+  role_function: Engineering
+  safety_sensitivity: High-stakes (medical/legal/financial)
+  schwartz_value_achievement: High
+  schwartz_value_benevolence: Average
+  schwartz_value_conformity: Average
+  schwartz_value_power: Average
+  schwartz_value_self_direction: High
+  sdt_need_autonomy: Very low
+  sdt_need_competence: Average
+  sdt_need_relatedness: Low
+  seniority: Senior
+  socioeconomic_band: High income
+  subject_specialty: Electrical work
+  topic_activism: Neutral
+  topic_investing: Indifferent
+  topic_parenting: Interested
+  topic_politics: Passionate
+  topic_spirituality: Indifferent
+  trait_adaptability: Signature
+  trait_ambition: Absent
+  trait_appreciation_of_beauty: Signature
+  trait_bravery: Absent
+  trait_capacity_for_love: Strong
+  trait_competitiveness: Strong
+  trait_creativity: Moderate
+  trait_curiosity: Absent
+  trait_discipline: Absent
+  trait_empathy: Moderate
+  trait_fairness: Moderate
+  trait_forgiveness: Moderate
+  trait_generosity: Moderate
+  trait_gratitude: Signature
+  trait_honesty: Signature
+  trait_hope_optimism: Slight
+  trait_humility: Signature
+  trait_kindness: Absent
+  trait_leadership: Moderate
+  trait_love_of_learning: Slight
+  trait_loyalty: Signature
+  trait_open_mindedness: Strong
+  trait_perseverance: Moderate
+  trait_perspective: Moderate
+  trait_playfulness: Strong
+  trait_prudence: Signature
+  trait_resilience: Moderate
+  trait_self_regulation: Slight
+  trait_social_intelligence: Absent
+  trait_spirituality: Absent
+  trait_teamwork: Slight
+  trait_zest: Moderate
+  urbanicity: Nomadic / remote
+  val_achievement: Important
+  val_career_success: Moderate
+  val_community: Minor
+  val_family: Important
+  val_helping_others: Core value
+  val_independence: Minor
+  val_power_influence: Irrelevant
+  val_social_status: Important
+  values_priority: Novelty
+  years_experience: 6-10

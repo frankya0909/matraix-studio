@@ -1,0 +1,71 @@
+persona_id: 0865
+version: '1.0'
+source: synthetic
+display_name: Marco Rossi
+dimensions:
+  age_bracket: 35-44
+  att_ai: Positive
+  att_new_technology: Enthusiast
+  att_open_source: Enthusiast
+  code_function_length: Varies by context
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_usage_frequency: Weekly
+  coding_ai_job_threat_perception: Moderate threat concern
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Tried but not active
+  cog_reading_vs_watching: Prefers video
+  company_size: Academia
+  demo_employment_status: Gig / freelance
+  demo_generation: Gen Alpha
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Student developer
+  dev_role_archetype: Engineering manager / lead
+  domain: Arts & Humanities
+  domain_characteristics: Hobbyist
+  dominant_trait: High openness
+  dospert_ethical_risk_tolerance: Low
+  emotional_state: Frustrated
+  fam_cloud_infrastructure: Proficient
+  fam_databases: Expert
+  fam_devops: Proficient
+  fam_operating_systems: Aware
+  gender_identity: Self-described
+  highest_education: No formal
+  human_help_boundary_for_ai_coding: When learning deeply
+  ind_retail: Experienced
+  lang_english: Conversational
+  learning_style: Kinesthetic
+  life_stage: Student
+  lifex_career_path_shape: Pivoted once
+  lifex_education_journey: Dropped out
+  lstyle_commute_mode: Remote
+  mft_care_harm: Very high
+  mft_fairness_cheating: Very high
+  mft_liberty_oppression: High
+  open_source_activity_level: No coding activity
+  pref_speed_vs_accuracy: Accuracy first
+  region: Eastern Europe
+  risk_tolerance: Balanced
+  role_function: Product
+  schwartz_value_achievement: Very high
+  schwartz_value_self_direction: Very high
+  sdt_need_autonomy: Average
+  sdt_need_competence: High
+  sdt_need_relatedness: Low
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Votes / bookmarks
+  stackoverflow_usage_pattern: Rare use
+  tool_chatgpt: Occasional
+  tool_jira: Never used
+  tool_microsoft_teams: Occasional
+  tool_notion: Regular
+  tool_python: Never used
+  tool_slack: Power user
+  trait_adaptability: Signature
+  trait_teamwork: Strong
+  val_achievement: Moderate
+  val_community: Minor
+  val_knowledge_truth: Minor
+  values_priority: Autonomy
+  years_experience: 20+

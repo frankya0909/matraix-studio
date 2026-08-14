@@ -1,0 +1,180 @@
+persona_id: '0351'
+version: '1.0'
+source: synthetic
+display_name: Li Wei Chen
+dimensions:
+  acad_creative_writing: Indifferent
+  age_bracket: 45-54
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_search_answers: Does not plan AI use
+  att_ai: Neutral
+  att_higher_education: Positive
+  att_new_technology: Positive
+  att_organized_religion: Positive
+  bfi2_domain_agreeableness: High
+  bfi2_domain_conscientiousness: Low
+  bfi2_domain_negative_emotionality: Very high
+  bfi2_domain_open_mindedness: High
+  bfi2_facet_aesthetic_sensitivity: Very high
+  bfi2_facet_anxiety: Very low
+  bfi2_facet_compassion: Very high
+  bfi2_facet_creative_imagination: Average
+  bfi2_facet_depression: Low
+  bfi2_facet_emotional_volatility: Very low
+  bfi2_facet_intellectual_curiosity: Low
+  bfi2_facet_respectfulness: Very low
+  bfi2_facet_responsibility: High
+  bfi2_facet_trust: Low
+  big5_altruism: Very high
+  big5_anxiety: Very low
+  big5_cheerfulness: Very high
+  big5_cooperation: Low
+  big5_depression: Low
+  big5_dutifulness: Very high
+  big5_emotionality: Low
+  big5_friendliness: Average
+  big5_imagination: Very high
+  big5_intellect: Very low
+  big5_morality: Low
+  big5_self_efficacy: Average
+  big5_sympathy: Average
+  big5_trust: Low
+  big5_vulnerability: High
+  coding_agent_usage_frequency: No plans
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_job_threat_perception: Minor long-term concern
+  coding_ai_learning_source: AI-enabled coding tools
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Actively avoids
+  coding_tool_ai_capability_importance: Low
+  coding_tool_alternative_sensitivity: Not a concern
+  coding_tool_ethics_blocker: Not a concern
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Moderate concern
+  cog_ambiguity_tolerance: High
+  cog_assertiveness: Low
+  cog_attention_span: Long
+  cog_confidence_calibration: Well-calibrated
+  cog_conflict_approach: Compromising
+  cog_curiosity: High
+  cog_decision_speed: Deliberate
+  cog_detail_orientation: Moderate
+  cog_directness: Indirect
+  cog_emoji_use: Rare
+  cog_emotional_expressiveness: Low
+  cog_empathy_expression: Moderate
+  cog_feedback_receptiveness: Very high
+  cog_formality: Formal
+  cog_learning_pace: Deliberate
+  cog_optimism: High
+  cog_patience: Low
+  cog_perfectionism: High
+  cog_politeness: Neutral
+  cog_precision_of_language: Very precise
+  cog_question_asking: Asks often
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Very high
+  cog_storytelling: High
+  cog_use_of_jargon: Light
+  cog_verbosity: Terse
+  cultural_background: Indigenous
+  demo_employment_status: Homemaker
+  demo_ethnicity_broad: Indigenous
+  demo_marital_status: Domestic partnership
+  demo_religion_affiliation: Sikh
+  device_context: Low-bandwidth
+  domain: Software & AI
+  dominant_trait: High neuroticism
+  emotional_state: Frustrated
+  english_proficiency: Basic (A1-A2)
+  expertise_gap: Expert testing the system
+  fam_deep_learning: Aware
+  fam_machine_learning: Expert
+  fam_natural_language_processing: Expert
+  fam_philosophy: Familiar
+  fam_psychology: Familiar
+  fam_religious_studies: Familiar
+  fam_theology: Aware
+  future_developer_skill_belief: Problem decomposition
+  gender_identity: Non-binary
+  health_mental_health: In crisis
+  health_stress_level: Very high
+  highest_education: Associate's
+  human_help_boundary_for_ai_coding: When comparing approaches
+  intent: Get task done
+  interpersonal_agency_dominance: Very high
+  interpersonal_communion_warmth: Low
+  lang_english: Conversational
+  life_stage: Early career
+  lifex_adversity_level: Minor setbacks
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_cultural_exposure: Third-culture kid
+  lifex_education_journey: Dropped out
+  lifex_faith_journey: Lifelong faith
+  lifex_formative_decade: 1960s-70s
+  lifex_immigration_generation: First-generation immigrant
+  lifex_languages_lifetime: Four+
+  lifex_parenting_journey: Raising grandchildren
+  lifex_relationship_history: Remarried
+  major_life_events: None notable
+  need_for_cognition: Average
+  pref_competition_vs_collab: Highly competitive
+  pref_detail_brief_vs_full: Just the gist
+  pref_early_vs_late: Bleeding edge
+  pref_quality_vs_quantity: Quantity-leaning
+  pref_speed_vs_accuracy: Speed first
+  pref_stability_vs_change: Craves stability
+  prior_context: Cold start
+  query_complexity: Ambiguous / underspecified
+  region: Oceania
+  religiosity: Devout
+  risk_tolerance: Risk-seeking
+  safety_sensitivity: Benign
+  schwartz_value_achievement: Very low
+  schwartz_value_benevolence: Low
+  schwartz_value_conformity: Low
+  schwartz_value_hedonism: Very low
+  schwartz_value_security: Very low
+  schwartz_value_self_direction: Average
+  schwartz_value_stimulation: Very high
+  schwartz_value_tradition: Average
+  schwartz_value_universalism: Very high
+  sdt_need_autonomy: Low
+  sdt_need_competence: Very high
+  sdt_need_relatedness: Very low
+  seniority: Manager
+  skill_active_listening: Advanced
+  skill_empathy: Master
+  skill_fact_checking: Master
+  socioeconomic_band: Low income
+  tech_savviness: Reluctant
+  tone_expected: Formal
+  tool_chatgpt: Occasional
+  tool_claude: Power user
+  topic_languages: Indifferent
+  topic_mindfulness: Neutral
+  topic_productivity: Interested
+  topic_religion: Averse
+  topic_self_improvement: Averse
+  topic_spirituality: Neutral
+  topic_technology: Passionate
+  trait_bravery: Slight
+  trait_creativity: Absent
+  trait_empathy: Signature
+  trait_honesty: Moderate
+  trait_kindness: Moderate
+  trait_open_mindedness: Absent
+  trait_resilience: Absent
+  trait_self_regulation: Strong
+  val_community: Minor
+  val_creativity_self_expression: Core value
+  val_fun_enjoyment: Moderate
+  val_health: Minor
+  val_integrity_honesty: Important
+  val_knowledge_truth: Minor
+  val_personal_growth: Irrelevant
+  val_security_stability: Important
+  val_spirituality_faith: Minor
+  values_priority: Security
+  years_experience: 6-10

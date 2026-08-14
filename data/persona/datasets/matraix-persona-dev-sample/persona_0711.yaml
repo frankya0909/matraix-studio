@@ -1,0 +1,44 @@
+persona_id: '0711'
+version: '1.0'
+source: synthetic
+display_name: Kai Lim
+dimensions:
+  age_bracket: 85+
+  bfi2_facet_anxiety: Very high
+  bfi2_facet_assertiveness: Average
+  bfi2_facet_trust: Very low
+  big5_anxiety: Average
+  big5_imagination: Average
+  big5_morality: Low
+  big5_self_discipline: Low
+  domain: Natural Sciences
+  dominant_trait: High openness
+  gender_identity: Non-binary
+  health_caregiver_status: Child caregiver
+  health_chronic_condition: Managed
+  health_sleep_quality: Good
+  highest_education: Associate's
+  life_stage: Early career
+  lifex_education_journey: Traditional track
+  lifex_entrepreneurship_history: Never considered
+  lifex_relationship_history: A few relationships
+  lstyle_cooking_freq: Daily
+  lstyle_pet_ownership: Cat
+  lstyle_shopping_style: Bargain hunter
+  mft_authority_subversion: Very low
+  mft_care_harm: Low
+  mft_fairness_cheating: High
+  mft_liberty_oppression: Very high
+  mft_sanctity_degradation: Low
+  pref_logic_vs_intuition: Balanced
+  region: Latin America
+  risk_tolerance: Risk-seeking
+  socioeconomic_band: Lower-middle
+  sport_cycling: Play
+  topic_baking: Passionate
+  topic_cycling: Indifferent
+  topic_interior_design: Averse
+  topic_motorcycles: Neutral
+  topic_pets: Averse
+  topic_tea: Averse
+  values_priority: Security

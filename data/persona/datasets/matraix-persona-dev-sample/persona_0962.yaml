@@ -1,0 +1,79 @@
+persona_id: 0962
+version: '1.0'
+source: synthetic
+display_name: Maya Patel
+dimensions:
+  age_bracket: 5-12
+  att_ai: Neutral
+  att_new_technology: Enthusiast
+  att_online_reviews: Enthusiast
+  code_comment_style: No comments
+  code_observability_habit: Logs important flows / errors
+  code_refactoring_frequency: Continuous refactoring (perfectionist)
+  code_testing_approach: Test-driven development (TDD)
+  coding_ai_job_threat_perception: Minor long-term concern
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_api_completeness_importance: Moderate
+  cog_reading_vs_watching: Strongly prefers video
+  company_size: Academia
+  debugging_strategy: Reproduce first
+  demo_employment_status: Homemaker
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Full-stack developer
+  dev_toolchain_complexity: Large integrated toolchain
+  developer_help_seeking_preference: Mixed strategy
+  domain: Media & Journalism
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High neuroticism
+  emotional_state: Excited
+  fam_databases: Familiar
+  fam_devops: Aware
+  future_developer_skill_belief: Communication and collaboration
+  gender_identity: Man
+  highest_education: Some college
+  ind_technology: Some exposure
+  learning_style: Auditory
+  life_stage: Empty nester
+  lifex_career_path_shape: Pivoted once
+  lifex_formative_decade: 1980s
+  lstyle_commute_mode: Bike
+  mft_care_harm: Very high
+  mft_fairness_cheating: Low
+  need_for_closure: High
+  need_for_cognition: Average
+  pref_speed_vs_accuracy: Balanced
+  pref_team_vs_solo: Strongly team
+  prog_bash: Familiar
+  prog_sql: Familiar
+  region: East Asia
+  risk_tolerance: Balanced
+  role_function: HR
+  schwartz_value_achievement: Low
+  schwartz_value_self_direction: High
+  sdt_need_autonomy: Very low
+  sdt_need_competence: Very low
+  sdt_need_relatedness: Very high
+  skill_coding: Advanced
+  skill_debugging: Master
+  skill_problem_solving: Advanced
+  skill_research: Intermediate
+  skill_time_management: Intermediate
+  socioeconomic_band: Middle
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tool_jira: Never used
+  tool_microsoft_teams: Occasional
+  tool_slack: Tried it
+  tool_trello: Regular
+  tool_zoom: Regular
+  trait_adaptability: Slight
+  trait_curiosity: Moderate
+  trait_love_of_learning: Moderate
+  val_achievement: Important
+  val_independence: Minor
+  val_knowledge_truth: Important
+  values_priority: Tradition
+  years_experience: 20+

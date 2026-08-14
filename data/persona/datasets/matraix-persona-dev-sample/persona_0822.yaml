@@ -1,0 +1,79 @@
+persona_id: 0822
+version: '1.0'
+source: synthetic
+display_name: Tomas Horvat
+dimensions:
+  age_bracket: 13-17
+  att_ai: Enthusiast
+  att_new_technology: Skeptical
+  att_online_reviews: Positive
+  code_comment_style: Mixed approach
+  code_observability_habit: Minimal observability
+  code_refactoring_frequency: Refactor when necessary
+  code_testing_approach: Comprehensive unit test coverage
+  coding_ai_job_threat_perception: No perceived threat
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Weekly
+  coding_tool_api_completeness_importance: Moderate
+  cog_reading_vs_watching: Prefers reading
+  company_size: Enterprise (5k+)
+  debugging_strategy: Search / ask externally
+  demo_employment_status: Retired
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Front-end developer
+  dev_toolchain_complexity: Large integrated toolchain
+  developer_help_seeking_preference: Search docs first
+  domain: Manufacturing
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: High neuroticism
+  emotional_state: Frustrated
+  fam_databases: Proficient
+  fam_devops: Aware
+  future_developer_skill_belief: Product and user judgment
+  gender_identity: Woman
+  highest_education: Bachelor's
+  ind_technology: Experienced
+  learning_style: Visual
+  life_stage: Empty nester
+  lifex_career_path_shape: Linear climb
+  lifex_formative_decade: 1990s
+  lstyle_commute_mode: Walk
+  mft_care_harm: Very low
+  mft_fairness_cheating: Very low
+  need_for_closure: Very high
+  need_for_cognition: Low
+  pref_speed_vs_accuracy: Accuracy-leaning
+  pref_team_vs_solo: Strongly solo
+  prog_bash: Proficient
+  prog_sql: Familiar
+  region: Latin America
+  risk_tolerance: Cautious
+  role_function: Research
+  schwartz_value_achievement: Very high
+  schwartz_value_self_direction: Very low
+  sdt_need_autonomy: High
+  sdt_need_competence: Very high
+  sdt_need_relatedness: Very low
+  skill_coding: Master
+  skill_debugging: Master
+  skill_problem_solving: Intermediate
+  skill_research: Intermediate
+  skill_time_management: Advanced
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Answers questions
+  stackoverflow_usage_pattern: Never used
+  tool_jira: Power user
+  tool_microsoft_teams: Regular
+  tool_slack: Tried it
+  tool_trello: Tried it
+  tool_zoom: Tried it
+  trait_adaptability: Signature
+  trait_curiosity: Slight
+  trait_love_of_learning: Strong
+  val_achievement: Irrelevant
+  val_independence: Minor
+  val_knowledge_truth: Minor
+  values_priority: Novelty
+  years_experience: 3-5

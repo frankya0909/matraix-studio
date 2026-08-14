@@ -1,0 +1,92 @@
+persona_id: '0230'
+version: '1.0'
+source: synthetic
+display_name: Karim Nasser
+dimensions:
+  age_bracket: 25-34
+  att_ai: Enthusiast
+  att_new_technology: Opposed
+  att_open_source: Skeptical
+  coding_agent_adoption_barrier: Company policy
+  coding_agent_usage_frequency: Daily
+  coding_ai_job_threat_perception: Minor long-term concern
+  coding_ai_learning_source: Self-experimentation
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Weekly
+  coding_tool_api_completeness_importance: Not a factor
+  coding_tool_ethics_blocker: Hard blocker
+  coding_tool_open_source_importance: Critical
+  coding_tool_security_privacy_blocker: Major concern
+  cog_big_picture_vs_detail: Big-picture only
+  cog_question_asking: Asks constantly
+  cog_reading_vs_watching: Prefers video
+  company_size: Mid (500-5k)
+  decision_style: Directive
+  demo_employment_status: Homemaker
+  demo_generation: Boomer
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Professional developer
+  dev_role_archetype: Full-stack developer
+  dev_toolchain_complexity: Minimal toolchain
+  developer_help_seeking_preference: Search docs first
+  domain: Hospitality
+  dominant_trait: High neuroticism
+  fam_cloud_infrastructure: Proficient
+  fam_computer_networking: Expert
+  fam_databases: Proficient
+  fam_devops: Expert
+  fam_operating_systems: Proficient
+  future_developer_skill_belief: Ethical judgment
+  gender_identity: Non-binary
+  highest_education: Some college
+  ind_technology: Veteran
+  learning_style: Reading / writing
+  life_stage: Empty nester
+  lifex_career_path_shape: Pivoted once
+  lifex_education_journey: Returned as adult
+  lifex_formative_decade: 1960s-70s
+  lstyle_commute_mode: Car
+  lstyle_device_ecosystem: Android/Google
+  lstyle_work_schedule: Unemployed
+  mft_care_harm: Low
+  mft_fairness_cheating: Average
+  open_source_activity_level: Occasional contributor
+  pref_team_vs_solo: Mixed
+  region: Sub-Saharan Africa
+  risk_tolerance: Risk-tolerant
+  role_function: Legal
+  schwartz_value_achievement: Very high
+  schwartz_value_security: Very high
+  schwartz_value_self_direction: High
+  sdt_need_autonomy: Average
+  sdt_need_competence: Average
+  sdt_need_relatedness: Very low
+  skill_coding: Intermediate
+  skill_debugging: Beginner
+  skill_problem_solving: Advanced
+  skill_research: Beginner
+  skill_system_design: Advanced
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Does not participate
+  stackoverflow_usage_pattern: Rare use
+  tool_aws: Never used
+  tool_azure: Never used
+  tool_docker: Never used
+  tool_jetbrains_ides: Occasional
+  tool_jupyter: Power user
+  tool_kubernetes: Never used
+  tool_wordpress: Regular
+  tool_zoom: Regular
+  topic_self_improvement: Passionate
+  trait_adaptability: Absent
+  trait_curiosity: Slight
+  trait_love_of_learning: Moderate
+  trait_teamwork: Moderate
+  val_community: Moderate
+  val_independence: Moderate
+  val_justice_fairness: Minor
+  val_knowledge_truth: Important
+  val_personal_growth: Moderate
+  values_priority: Security
+  years_experience: 6-10

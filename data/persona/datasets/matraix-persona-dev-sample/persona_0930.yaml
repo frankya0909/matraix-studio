@@ -1,0 +1,73 @@
+persona_id: 0930
+version: '1.0'
+source: synthetic
+display_name: Arjun Mehta
+dimensions:
+  age_bracket: 25-34
+  bfi2_domain_conscientiousness: Low
+  bfi2_facet_emotional_volatility: Very high
+  bfi2_facet_energy_level: Low
+  bfi2_facet_organization: Average
+  bfi2_facet_productiveness: Very high
+  bfi2_facet_responsibility: Very high
+  bfi2_facet_trust: Low
+  big5_activity_level: High
+  big5_adventurousness: Low
+  big5_anxiety: Low
+  big5_cautiousness: Very low
+  big5_dutifulness: Very low
+  big5_excitement_seeking: Average
+  big5_immoderation: Very high
+  big5_orderliness: Average
+  big5_self_discipline: Low
+  big5_self_efficacy: Average
+  big5_trust: Low
+  cult_united_states: Unfamiliar
+  decision_style: Consensus-driven
+  demo_disability_status: No disability
+  demo_driver_status: Occasional driver
+  demo_employment_status: Homemaker
+  domain: Natural Sciences
+  dominant_trait: High openness
+  gender_identity: Non-binary
+  health_chronic_condition: Managed
+  hob_kayaking: Occasional
+  life_stage: Retirement
+  lifex_adversity_level: Ongoing hardship
+  lifex_geographic_mobility: Never left hometown
+  lifex_health_journey: Major surgery / injury
+  lstyle_coffee_ritual: Home brew
+  lstyle_commute_mode: Remote
+  lstyle_exercise_freq: Weekly
+  lstyle_pet_ownership: Multiple pets
+  lstyle_shopping_style: Bargain hunter
+  lstyle_travel_freq: Occasional
+  major_life_events: Major relocation
+  need_for_closure: Very low
+  region: North America
+  risk_tolerance: Risk-tolerant
+  schwartz_value_conformity: Very high
+  socioeconomic_band: Low income
+  sport_cycling: Follow
+  time_pressure: Emergency
+  topic_cars: Indifferent
+  topic_coffee: Indifferent
+  topic_cycling: Neutral
+  topic_fitness: Neutral
+  topic_gaming: Indifferent
+  topic_home_improvement: Passionate
+  topic_technology: Interested
+  topic_travel: Interested
+  topic_wine: Neutral
+  trait_empathy: Moderate
+  trait_fairness: Slight
+  trait_gratitude: Absent
+  trait_humility: Absent
+  trait_loyalty: Slight
+  trait_perseverance: Slight
+  trait_perspective: Strong
+  urbanicity: Nomadic / remote
+  val_community: Moderate
+  val_creativity_self_expression: Minor
+  val_personal_growth: Core value
+  values_priority: Tradition

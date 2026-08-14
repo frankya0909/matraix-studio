@@ -1,0 +1,102 @@
+persona_id: 0925
+version: '1.0'
+source: synthetic
+display_name: Kwame Mensah
+dimensions:
+  age_bracket: 18-24
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_project_planning: Does not plan AI use
+  ai_task_search_answers: Plans mostly AI use
+  ai_task_testing: Plans partial AI use
+  att_ai: Opposed
+  att_open_source: Positive
+  coding_agent_adoption_barrier: Cost
+  coding_agent_failure_tolerance: Does not use agents
+  coding_agent_security_expectation: Requires strict security review
+  coding_agent_usage_frequency: Daily
+  coding_agent_workflow_impact: No clear change
+  coding_ai_complexity_comfort: Comfortable delegating complex tasks
+  coding_ai_job_threat_perception: No perceived threat
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Weekly
+  coding_tool_ai_capability_importance: Moderate
+  coding_tool_alternative_sensitivity: Minor concern
+  coding_tool_api_completeness_importance: Low
+  coding_tool_ethics_blocker: Major concern
+  coding_tool_obsolescence_blocker: Minor concern
+  coding_tool_open_source_importance: Moderate
+  coding_tool_reliability_latency_importance: High
+  coding_tool_security_privacy_blocker: Hard blocker
+  cog_learning_pace: Slow
+  decision_style: Intuitive
+  demo_employment_status: Self-employed
+  demo_generation: Gen Z
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Professional developer
+  dev_role_archetype: Data / ML developer
+  dev_toolchain_complexity: Moderate multi-tool workflow
+  domain: Natural Sciences
+  dominant_trait: High openness
+  dospert_ethical_risk_tolerance: Low
+  emotional_state: Anxious
+  fam_cloud_infrastructure: Aware
+  fam_devops: Proficient
+  fam_machine_learning: Familiar
+  fam_operating_systems: Expert
+  future_developer_skill_belief: Security and privacy judgment
+  gender_identity: Woman
+  highest_education: Master's
+  human_help_boundary_for_ai_coding: When learning deeply
+  ind_technology: Veteran
+  life_stage: Student
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Traditional track
+  lifex_formative_decade: 2020s
+  lstyle_device_ecosystem: Apple
+  mft_liberty_oppression: Average
+  pref_speed_vs_accuracy: Speed-leaning
+  pref_stability_vs_change: Craves stability
+  pref_team_vs_solo: Team-leaning
+  region: Eastern Europe
+  risk_tolerance: Risk-seeking
+  role_function: Finance
+  schwartz_value_security: Very low
+  sdt_need_competence: Very high
+  skill_system_design: Beginner
+  skill_technical_writing: Advanced
+  skill_writing: Master
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tech_savviness: Comfortable
+  tool_asana: Power user
+  tool_chatgpt: Power user
+  tool_jetbrains_ides: Regular
+  tool_jira: Never used
+  tool_linux_cli: Occasional
+  tool_notion: Never used
+  tool_python: Never used
+  topic_productivity: Interested
+  topic_self_improvement: Passionate
+  trait_adaptability: Slight
+  trait_curiosity: Strong
+  trait_prudence: Signature
+  trait_self_regulation: Slight
+  trust_level: Verifying
+  val_achievement: Core value
+  val_community: Minor
+  val_independence: Irrelevant
+  val_personal_growth: Irrelevant
+  val_recognition: Irrelevant
+  val_security_stability: Important
+  values_priority: Community
+  years_experience: 20+

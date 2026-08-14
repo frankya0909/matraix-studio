@@ -1,0 +1,72 @@
+persona_id: 0876
+version: '1.0'
+source: synthetic
+display_name: Zola Ndlovu
+dimensions:
+  age_bracket: 13-17
+  att_brand_loyalty: Neutral
+  att_consumerism: Neutral
+  att_homeownership: Enthusiast
+  att_new_technology: Skeptical
+  att_online_reviews: Enthusiast
+  att_privacy_vs_security: Opposed
+  att_subscription_services: Neutral
+  att_surveillance: Opposed
+  cog_abstraction: Abstract
+  cog_ambiguity_tolerance: High
+  cog_assertiveness: Very high
+  cog_attention_span: Very long
+  cog_big_picture_vs_detail: Detail
+  cog_confidence_calibration: Underconfident
+  cog_curiosity: Moderate
+  cog_decision_speed: Snap decisions
+  cog_detail_orientation: High
+  cog_directness: Blunt
+  cog_empathy_expression: Very high
+  cog_formality: Slangy
+  cog_humor: Wholesome
+  cog_open_mindedness: High
+  cog_optimism: Low
+  cog_patience: High
+  cog_perfectionism: Moderate
+  cog_politeness: Neutral
+  cog_question_asking: Asks constantly
+  cog_skepticism: Very high
+  cog_storytelling: Very high
+  cog_use_of_jargon: Avoids jargon
+  cog_verbosity: Concise
+  cog_visual_vs_verbal: Mixed
+  decision_style: Consensus-driven
+  domain: Manufacturing
+  domain_characteristics: Practitioner
+  dominant_trait: High agreeableness
+  fam_computer_networking: Expert
+  fam_horticulture: Familiar
+  gender_identity: Man
+  health_caregiver_status: Both
+  hob_vegetable_gardening: Active
+  life_stage: Early career
+  lstyle_coffee_ritual: Home brew
+  lstyle_device_ecosystem: Apple
+  lstyle_fashion_sense: Classic
+  lstyle_frugality: Spender
+  lstyle_giving: Regular donor
+  lstyle_hobby_intensity: Casual
+  lstyle_household_size: 5+ people
+  lstyle_tidiness: Lived-in
+  need_for_closure: Low
+  region: North America
+  risk_tolerance: Balanced
+  socioeconomic_band: High income
+  tech_savviness: Comfortable
+  time_pressure: No rush
+  trait_creativity: Moderate
+  trait_curiosity: Signature
+  trait_love_of_learning: Moderate
+  trait_open_mindedness: Signature
+  trait_perseverance: Slight
+  trait_perspective: Moderate
+  trait_resilience: Strong
+  trait_social_intelligence: Slight
+  trust_level: Verifying
+  values_priority: Achievement

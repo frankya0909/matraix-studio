@@ -1,0 +1,161 @@
+persona_id: 0945
+version: '1.0'
+source: synthetic
+display_name: Rizal Putra
+dimensions:
+  age_bracket: 13-17
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Plans partial AI use
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Currently mostly AI-assisted
+  ai_task_refactoring: Currently mostly AI-assisted
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Plans mostly AI use
+  att_ai: Neutral
+  att_higher_education: Opposed
+  att_new_technology: Neutral
+  bfi2_facet_compassion: High
+  big5_altruism: Low
+  big5_emotionality: High
+  big5_friendliness: Very low
+  big5_sympathy: Low
+  coding_agent_usage_frequency: Weekly
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Weekly
+  coding_tool_ai_capability_importance: Not a factor
+  coding_tool_alternative_sensitivity: Not a concern
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Major concern
+  cog_abstraction: Abstract
+  cog_ambiguity_tolerance: Moderate
+  cog_big_picture_vs_detail: Both
+  cog_confidence_calibration: Underconfident
+  cog_curiosity: Moderate
+  cog_decision_speed: Deliberate
+  cog_detail_orientation: High
+  cog_directness: Balanced
+  cog_emotional_expressiveness: Very high
+  cog_empathy_expression: Low
+  cog_feedback_receptiveness: Moderate
+  cog_formality: Slangy
+  cog_learning_pace: Average
+  cog_open_mindedness: Low
+  cog_perfectionism: Moderate
+  cog_politeness: Rude
+  cog_precision_of_language: Loose
+  cog_question_asking: Rarely asks
+  cog_risk_framing: Balanced
+  cog_skepticism: High
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Rambling
+  cult_argentina: Studied
+  cult_australia: Lived there
+  cult_bangladesh: Unfamiliar
+  cult_brazil: Lived there
+  cult_canada: Studied
+  cult_china: Lived there
+  cult_egypt: Lived there
+  cult_ethiopia: Lived there
+  cult_france: Studied
+  cult_germany: Native
+  cult_greece: Studied
+  cult_india: Native
+  cult_indonesia: Visited
+  cult_iran: Lived there
+  cult_israel: Unfamiliar
+  cult_italy: Studied
+  cult_japan: Native
+  cult_kenya: Lived there
+  cult_malaysia: Studied
+  cult_mexico: Lived there
+  cult_netherlands: Visited
+  cult_new_zealand: Visited
+  cult_nigeria: Studied
+  cult_pakistan: Unfamiliar
+  cult_philippines: Studied
+  cult_poland: Visited
+  cult_portugal: Unfamiliar
+  cult_russia: Unfamiliar
+  cult_saudi_arabia: Visited
+  cult_singapore: Visited
+  cult_south_africa: Unfamiliar
+  cult_south_korea: Unfamiliar
+  cult_spain: Studied
+  cult_sweden: Visited
+  cult_thailand: Studied
+  cult_turkey: Unfamiliar
+  cult_uae: Visited
+  cult_united_kingdom: Unfamiliar
+  cult_united_states: Visited
+  cult_vietnam: Lived there
+  cultural_background: Mixed / diaspora
+  demo_children_count: None
+  demo_employment_status: Retired
+  demo_generation: Gen Alpha
+  demo_marital_status: Widowed
+  demo_parental_status: Step / foster parent
+  demo_relationship_length: 1-5 years
+  demo_religion_affiliation: None
+  domain: Agriculture
+  dominant_trait: High agreeableness
+  english_proficiency: Intermediate (B1-B2)
+  expertise_gap: Expert testing the system
+  fam_counseling: Proficient
+  fam_deep_learning: Familiar
+  fam_ethics: Familiar
+  fam_human_computer_interaction: Familiar
+  fam_machine_learning: Familiar
+  fam_natural_language_processing: Proficient
+  fam_psychology: Proficient
+  fam_social_work: Aware
+  fam_ux_research: Expert
+  gender_identity: Woman
+  highest_education: Master's
+  human_help_boundary_for_ai_coding: When trust is low
+  ind_technology: Experienced
+  intent: Get task done
+  lang_spanish: Native
+  life_stage: Career change
+  lifex_adversity_level: Significant struggles
+  lifex_career_path_shape: Linear climb
+  lifex_cultural_exposure: Lived across cultures
+  lifex_education_journey: Advanced degrees
+  lifex_entrepreneurship_history: Never considered
+  lifex_faith_journey: Lapsed / left faith
+  lifex_formative_decade: 1980s
+  lifex_immigration_generation: Returnee / repatriate
+  lifex_languages_lifetime: Two
+  lifex_parenting_journey: Teenagers
+  lifex_relationship_history: Widowed
+  lstyle_work_schedule: On-call
+  primary_language: German
+  prior_context: Cold start
+  query_complexity: Adversarial
+  region: Eastern Europe
+  religiosity: Secular
+  risk_tolerance: Risk-tolerant
+  safety_sensitivity: Potentially harmful
+  seniority: Entry
+  skill_empathy: Advanced
+  socioeconomic_band: Low income
+  tech_savviness: Comfortable
+  tone_expected: Blunt
+  tool_chatgpt: Tried it
+  tool_claude: Occasional
+  topic_religion: Passionate
+  topic_technology: Neutral
+  topic_volunteering: Interested
+  trait_empathy: Strong
+  trait_generosity: Signature
+  trait_kindness: Signature
+  val_integrity_honesty: Important
+  val_knowledge_truth: Moderate
+  values_priority: Achievement
+  years_experience: 11-20

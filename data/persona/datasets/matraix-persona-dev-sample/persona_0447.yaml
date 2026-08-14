@@ -1,0 +1,82 @@
+persona_id: '0447'
+version: '1.0'
+source: synthetic
+display_name: Nadia Rahman
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Plans mostly AI use
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Does not plan AI use
+  ai_task_testing: Does not plan AI use
+  att_ai: Skeptical
+  att_new_technology: Enthusiast
+  att_online_reviews: Enthusiast
+  att_open_source: Positive
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Weekly
+  cog_reading_vs_watching: Strongly prefers video
+  company_size: SMB (50-500)
+  debugging_strategy: Search / ask externally
+  demo_employment_status: Unemployed
+  demo_generation: Silent
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Learning to code
+  dev_role_archetype: Security engineer
+  device_context: Mobile, on-the-go
+  domain: Media & Journalism
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: Balanced
+  fam_cloud_infrastructure: Expert
+  fam_databases: Familiar
+  fam_devops: Expert
+  fam_machine_learning: Expert
+  fam_operating_systems: Proficient
+  gender_identity: Non-binary
+  highest_education: Master's
+  institution_tier: Community college
+  learning_style: Visual
+  life_stage: Mid-life
+  lifex_career_path_shape: Pivoted once
+  lifex_education_journey: Vocational / trade
+  lstyle_commute_mode: Remote
+  lstyle_device_ecosystem: Mixed
+  lstyle_work_schedule: Flexible hours
+  open_source_activity_level: Watcher / fork-only user
+  pref_detail_brief_vs_full: Detail-leaning
+  pref_early_vs_late: Early adopter
+  pref_team_vs_solo: Team-leaning
+  region: MENA
+  risk_tolerance: Balanced
+  role_function: Executive
+  socioeconomic_band: Upper-middle
+  stackoverflow_usage_pattern: Multiple times daily
+  tool_aws: Regular
+  tool_chatgpt: Power user
+  tool_docker: Tried it
+  tool_github_copilot: Never used
+  tool_google_cloud: Tried it
+  tool_slack: Occasional
+  tool_sql: Never used
+  tool_vim: Regular
+  tool_vs_code: Tried it
+  tool_wordpress: Tried it
+  tool_zoom: Occasional
+  topic_productivity: Indifferent
+  topic_self_improvement: Passionate
+  trait_adaptability: Slight
+  trait_love_of_learning: Signature
+  trait_open_mindedness: Absent
+  val_achievement: Irrelevant
+  val_community: Irrelevant
+  val_independence: Core value
+  val_knowledge_truth: Core value
+  val_personal_growth: Moderate
+  values_priority: Community
+  years_experience: 6-10

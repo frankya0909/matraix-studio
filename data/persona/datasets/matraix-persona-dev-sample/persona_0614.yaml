@@ -1,0 +1,54 @@
+persona_id: '0614'
+version: '1.0'
+source: synthetic
+display_name: Anh Nguyen
+dimensions:
+  age_bracket: 65-74
+  att_homeownership: Neutral
+  att_online_reviews: Opposed
+  cog_abstraction: Balanced
+  cog_ambiguity_tolerance: Very high
+  cog_assertiveness: High
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_confidence_calibration: Well-calibrated
+  cog_conflict_approach: Avoidant
+  cog_curiosity: Low
+  cog_decision_speed: Quick
+  cog_detail_orientation: Low
+  cog_directness: Balanced
+  cog_emotional_expressiveness: Very high
+  cog_empathy_expression: Low
+  cog_formality: Very formal
+  cog_humor: Wholesome
+  cog_numeracy_comfort: Moderate
+  cog_open_mindedness: High
+  cog_optimism: Very high
+  cog_patience: Moderate
+  cog_perfectionism: High
+  cog_politeness: Polite
+  cog_question_asking: Sometimes
+  cog_risk_framing: Threat-focused
+  cog_skepticism: High
+  cog_storytelling: Low
+  cog_use_of_jargon: Light
+  cog_visual_vs_verbal: Strongly visual
+  decision_style: Consensus-driven
+  domain: Software & AI
+  dominant_trait: High agreeableness
+  dospert_ethical_risk_tolerance: Very high
+  dospert_social_risk_tolerance: Low
+  gender_identity: Self-described
+  health_caregiver_status: Both
+  life_stage: Career change
+  lifex_health_journey: Mental health journey
+  lifex_parenting_journey: No children
+  lstyle_household_size: 2 people
+  major_life_events: Health journey
+  need_for_closure: Very low
+  pref_quality_vs_quantity: Quantity first
+  region: Eastern Europe
+  risk_tolerance: Risk-averse
+  socioeconomic_band: Low income
+  tech_savviness: Cautious adopter
+  topic_tea: Indifferent
+  values_priority: Security

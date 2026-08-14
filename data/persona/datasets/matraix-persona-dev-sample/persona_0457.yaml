@@ -1,0 +1,89 @@
+persona_id: '0457'
+version: '1.0'
+source: synthetic
+display_name: Casey Brooks
+dimensions:
+  age_bracket: 5-12
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Plans partial AI use
+  ai_task_data_generation_analytics: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Plans mostly AI use
+  ai_task_testing: Does not plan AI use
+  att_ai: Neutral
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_usage_frequency: Not yet but interested
+  coding_ai_learning_source: Stack Overflow / community Q&A
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Weekly
+  cog_detail_orientation: Very high
+  cog_reading_vs_watching: No preference
+  company_size: SMB (50-500)
+  demo_employment_status: Full-time
+  demo_generation: Gen Alpha
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Student developer
+  dev_role_archetype: Data / ML developer
+  dev_toolchain_complexity: Highly fragmented toolchain
+  developer_help_seeking_preference: Search docs first
+  domain: Finance & Economics
+  domain_characteristics: Practitioner
+  dominant_trait: High openness
+  emotional_state: Excited
+  fam_cloud_infrastructure: Proficient
+  fam_compilers: Expert
+  fam_cybersecurity: Familiar
+  fam_databases: Aware
+  fam_devops: Expert
+  fam_machine_learning: Expert
+  fam_operating_systems: Familiar
+  gender_identity: Self-described
+  highest_education: Bachelor's
+  ind_technology: Experienced
+  life_stage: Mid-life
+  lifex_education_journey: Dropped out
+  lstyle_commute_mode: Bike
+  lstyle_device_ecosystem: Mixed
+  pref_speed_vs_accuracy: Accuracy first
+  prog_bash: Expert
+  prog_javascript: Familiar
+  prog_powershell: Expert
+  prog_sql: Expert
+  prog_typescript: Proficient
+  region: Western Europe
+  risk_tolerance: Risk-seeking
+  role_function: Clinical
+  skill_code_review: Beginner
+  skill_coding: Intermediate
+  skill_critical_thinking: Beginner
+  skill_debugging: Intermediate
+  skill_logical_reasoning: Intermediate
+  skill_problem_solving: Master
+  skill_research: Beginner
+  skill_system_design: Advanced
+  skill_writing: Advanced
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tech_savviness: Reluctant
+  tool_azure: Regular
+  tool_docker: Tried it
+  tool_jira: Tried it
+  tool_kubernetes: Tried it
+  tool_microsoft_teams: Tried it
+  tool_sql: Regular
+  tool_vs_code: Power user
+  trait_adaptability: Signature
+  trait_love_of_learning: Moderate
+  val_achievement: Minor
+  val_independence: Irrelevant
+  val_knowledge_truth: Minor
+  values_priority: Community
+  years_experience: 20+

@@ -1,0 +1,86 @@
+persona_id: '0435'
+version: '1.0'
+source: synthetic
+display_name: Mai Tran
+dimensions:
+  age_bracket: 65-74
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Plans partial AI use
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_testing: Currently partially AI-assisted
+  att_ai: Skeptical
+  att_new_technology: Neutral
+  att_open_source: Enthusiast
+  att_rapid_change: Positive
+  bfi2_facet_organization: High
+  code_comment_style: Docstring/documentation blocks only
+  code_modularity_preference: Moderately modular
+  code_type_system_orientation: Dynamic typing preference
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  cog_reading_vs_watching: Prefers video
+  company_size: Academia
+  debugging_strategy: Search / ask externally
+  demo_generation: Boomer
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Other developer
+  dev_toolchain_complexity: Moderate multi-tool workflow
+  domain: Social Sciences
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High agreeableness
+  fam_cloud_infrastructure: Familiar
+  fam_databases: Familiar
+  fam_devops: Proficient
+  fam_operating_systems: Aware
+  gender_identity: Non-binary
+  highest_education: No formal
+  ind_technology: Experienced
+  interpersonal_communion_warmth: Average
+  life_stage: Student
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Largely self-taught
+  lstyle_device_ecosystem: Apple
+  lstyle_reading_freq: Rarely
+  need_for_closure: Average
+  need_for_cognition: Average
+  pref_early_vs_late: Laggard
+  pref_team_vs_solo: Mixed
+  prog_javascript: Familiar
+  prog_typescript: Familiar
+  region: South Asia
+  risk_tolerance: Risk-seeking
+  role_function: Marketing
+  sdt_need_competence: Very low
+  sdt_need_relatedness: Average
+  skill_coding: Beginner
+  skill_problem_solving: Intermediate
+  skill_research: Advanced
+  skill_system_design: Advanced
+  skill_time_management: Intermediate
+  socioeconomic_band: High income
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tech_savviness: Comfortable
+  tool_aws: Power user
+  tool_chatgpt: Regular
+  tool_docker: Tried it
+  tool_github_copilot: Regular
+  tool_jira: Power user
+  tool_notion: Power user
+  tool_slack: Power user
+  tool_vim: Never used
+  tool_vs_code: Power user
+  tool_zoom: Power user
+  topic_entrepreneurship: Indifferent
+  topic_productivity: Passionate
+  trait_adaptability: Absent
+  trait_love_of_learning: Slight
+  trait_teamwork: Signature
+  val_career_success: Important
+  val_independence: Moderate
+  val_knowledge_truth: Core value
+  values_priority: Novelty
+  years_experience: 0-2

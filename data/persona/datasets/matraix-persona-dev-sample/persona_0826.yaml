@@ -1,0 +1,74 @@
+persona_id: 0826
+version: '1.0'
+source: synthetic
+display_name: Luka Petrov
+dimensions:
+  acad_visual_art: Passionate
+  age_bracket: 35-44
+  att_new_technology: Enthusiast
+  att_online_reviews: Neutral
+  bfi2_domain_agreeableness: High
+  bfi2_domain_conscientiousness: Very high
+  bfi2_domain_extraversion: Very high
+  bfi2_domain_negative_emotionality: Very low
+  bfi2_domain_open_mindedness: Average
+  bfi2_facet_aesthetic_sensitivity: Very high
+  bfi2_facet_anxiety: Very high
+  bfi2_facet_assertiveness: High
+  bfi2_facet_creative_imagination: Low
+  bfi2_facet_depression: Very high
+  bfi2_facet_emotional_volatility: Low
+  bfi2_facet_energy_level: Very low
+  bfi2_facet_intellectual_curiosity: Low
+  bfi2_facet_organization: Low
+  bfi2_facet_productiveness: Very high
+  bfi2_facet_respectfulness: Average
+  bfi2_facet_responsibility: Very low
+  bfi2_facet_sociability: Average
+  bfi2_facet_trust: Very low
+  big5_achievement_striving: Very high
+  big5_activity_level: Average
+  big5_adventurousness: High
+  big5_anger: Very low
+  big5_anxiety: Very high
+  big5_artistic_interest: Average
+  big5_assertiveness: Average
+  big5_cautiousness: High
+  big5_cheerfulness: Average
+  big5_depression: Very high
+  big5_dutifulness: Very high
+  big5_emotionality: High
+  big5_excitement_seeking: Very high
+  big5_friendliness: Very high
+  big5_gregariousness: Very high
+  big5_imagination: Very low
+  big5_immoderation: Average
+  big5_intellect: Very low
+  big5_orderliness: Very low
+  big5_self_consciousness: Very low
+  big5_self_discipline: Very high
+  big5_self_efficacy: Very high
+  big5_trust: Very low
+  big5_vulnerability: Very low
+  demo_children_count: 1 child
+  demo_parental_status: New parent
+  domain: Healthcare & Medicine
+  dominant_trait: Balanced
+  emotional_state: Skeptical
+  filmg_action: Neutral
+  filmg_biopic: Neutral
+  filmg_comedy_drama: Love
+  filmg_superhero: Love
+  gender_identity: Man
+  hob_cosplay: Curious
+  life_stage: Early career
+  lifex_parenting_journey: Young children
+  lstyle_frugality: Splurger
+  query_complexity: Adversarial
+  region: East Asia
+  risk_tolerance: Risk-seeking
+  socioeconomic_band: Lower-middle
+  trait_leadership: Signature
+  trait_perspective: Moderate
+  trait_social_intelligence: Strong
+  values_priority: Security

@@ -1,0 +1,86 @@
+persona_id: '0527'
+version: '1.0'
+source: synthetic
+display_name: Yuki Sato
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Plans mostly AI use
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_documentation: Does not plan AI use
+  ai_task_testing: Plans partial AI use
+  att_ai: Enthusiast
+  att_new_technology: Positive
+  att_open_source: Positive
+  att_rapid_change: Opposed
+  bfi2_facet_organization: Very low
+  code_comment_style: Sparse inline comments
+  code_modularity_preference: Highly modular small components
+  code_type_system_orientation: Gradual typing preference
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Tried but not active
+  cog_reading_vs_watching: No preference
+  company_size: Enterprise (5k+)
+  debugging_strategy: Reproduce first
+  demo_generation: Millennial
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Front-end developer
+  dev_toolchain_complexity: Highly fragmented toolchain
+  domain: Healthcare & Medicine
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High neuroticism
+  fam_cloud_infrastructure: Familiar
+  fam_databases: Proficient
+  fam_devops: Expert
+  fam_operating_systems: Proficient
+  gender_identity: Man
+  highest_education: Primary
+  ind_technology: Some exposure
+  interpersonal_communion_warmth: High
+  life_stage: Retirement
+  lifex_career_path_shape: Pivoted once
+  lifex_education_journey: Advanced degrees
+  lstyle_device_ecosystem: Mixed
+  lstyle_reading_freq: Daily
+  need_for_closure: High
+  need_for_cognition: Very low
+  pref_early_vs_late: Early adopter
+  pref_team_vs_solo: Mixed
+  prog_javascript: Proficient
+  prog_typescript: Proficient
+  region: North America
+  risk_tolerance: Risk-seeking
+  role_function: Marketing
+  sdt_need_competence: Average
+  sdt_need_relatedness: Average
+  skill_coding: Advanced
+  skill_problem_solving: Advanced
+  skill_research: Intermediate
+  skill_system_design: Beginner
+  skill_time_management: Master
+  socioeconomic_band: Middle
+  stackoverflow_usage_pattern: Never used
+  tech_savviness: Digital native
+  tool_aws: Regular
+  tool_chatgpt: Tried it
+  tool_docker: Regular
+  tool_github_copilot: Regular
+  tool_jira: Tried it
+  tool_notion: Regular
+  tool_slack: Occasional
+  tool_vim: Power user
+  tool_vs_code: Power user
+  tool_zoom: Occasional
+  topic_entrepreneurship: Interested
+  topic_productivity: Passionate
+  trait_adaptability: Moderate
+  trait_love_of_learning: Slight
+  trait_teamwork: Slight
+  val_career_success: Moderate
+  val_independence: Minor
+  val_knowledge_truth: Minor
+  values_priority: Community
+  years_experience: 0-2

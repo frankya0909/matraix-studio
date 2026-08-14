@@ -1,0 +1,74 @@
+persona_id: 0729
+version: '1.0'
+source: synthetic
+display_name: Li Wei Chen
+dimensions:
+  acad_visual_art: Neutral
+  age_bracket: 65-74
+  att_new_technology: Skeptical
+  att_online_reviews: Enthusiast
+  bfi2_domain_agreeableness: Very low
+  bfi2_domain_conscientiousness: High
+  bfi2_domain_extraversion: Average
+  bfi2_domain_negative_emotionality: High
+  bfi2_domain_open_mindedness: Low
+  bfi2_facet_aesthetic_sensitivity: Average
+  bfi2_facet_anxiety: High
+  bfi2_facet_assertiveness: Low
+  bfi2_facet_creative_imagination: Low
+  bfi2_facet_depression: Very high
+  bfi2_facet_emotional_volatility: Average
+  bfi2_facet_energy_level: Low
+  bfi2_facet_intellectual_curiosity: Very low
+  bfi2_facet_organization: Very high
+  bfi2_facet_productiveness: Very high
+  bfi2_facet_respectfulness: Very high
+  bfi2_facet_responsibility: Low
+  bfi2_facet_sociability: Very high
+  bfi2_facet_trust: Average
+  big5_achievement_striving: Average
+  big5_activity_level: Very low
+  big5_adventurousness: High
+  big5_anger: Average
+  big5_anxiety: Average
+  big5_artistic_interest: High
+  big5_assertiveness: Very high
+  big5_cautiousness: Very low
+  big5_cheerfulness: Very low
+  big5_depression: Very high
+  big5_dutifulness: Very low
+  big5_emotionality: High
+  big5_excitement_seeking: High
+  big5_friendliness: Average
+  big5_gregariousness: Very high
+  big5_imagination: High
+  big5_immoderation: Very low
+  big5_intellect: Very low
+  big5_orderliness: Very low
+  big5_self_consciousness: Very low
+  big5_self_discipline: Average
+  big5_self_efficacy: Average
+  big5_trust: High
+  big5_vulnerability: Very high
+  demo_children_count: 2 children
+  demo_parental_status: New parent
+  domain: Arts & Humanities
+  dominant_trait: High extraversion
+  emotional_state: Frustrated
+  filmg_action: Neutral
+  filmg_biopic: Like
+  filmg_comedy_drama: Neutral
+  filmg_superhero: Like
+  gender_identity: Non-binary
+  hob_cosplay: Avid
+  life_stage: Career change
+  lifex_parenting_journey: Raising grandchildren
+  lstyle_frugality: Balanced
+  query_complexity: Adversarial
+  region: South Asia
+  risk_tolerance: Risk-tolerant
+  socioeconomic_band: Upper-middle
+  trait_leadership: Signature
+  trait_perspective: Absent
+  trait_social_intelligence: Moderate
+  values_priority: Community

@@ -1,0 +1,77 @@
+persona_id: 0859
+version: '1.0'
+source: synthetic
+display_name: Aiko Nakamura
+dimensions:
+  age_bracket: 13-17
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Plans partial AI use
+  att_ai: Positive
+  att_new_technology: Skeptical
+  att_open_source: Neutral
+  code_comment_style: Sparse inline comments
+  code_dependencies_approach: Use framework defaults
+  codebase_onboarding_style: Reads architecture / docs first
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_job_threat_perception: Moderate threat concern
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Somewhat favorable
+  coding_tool_api_completeness_importance: High
+  coding_tool_security_privacy_blocker: Major concern
+  cog_decision_speed: Snap decisions
+  cog_detail_orientation: Very high
+  cog_reading_vs_watching: Strongly prefers reading
+  demo_employment_status: Full-time
+  demo_generation: Gen Alpha
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Student / learner
+  dev_toolchain_complexity: Minimal toolchain
+  domain: Social Sciences
+  domain_characteristics: Hobbyist
+  dominant_trait: High openness
+  fam_cloud_infrastructure: Expert
+  fam_compilers: Proficient
+  fam_computer_networking: Familiar
+  fam_databases: Aware
+  fam_devops: Familiar
+  fam_operating_systems: Expert
+  gender_identity: Non-binary
+  highest_education: Some college
+  institution_tier: Online / bootcamp
+  life_stage: Retirement
+  lifex_career_path_shape: Pivoted once
+  lifex_education_journey: Advanced degrees
+  lifex_formative_decade: 2020s
+  prog_bash: Proficient
+  prog_sql: Expert
+  region: Eastern Europe
+  risk_tolerance: Risk-tolerant
+  role_function: Marketing
+  skill_code_review: Advanced
+  skill_coding: Advanced
+  skill_debugging: Advanced
+  skill_problem_solving: Beginner
+  skill_research: Beginner
+  skill_system_design: Advanced
+  skill_writing: Master
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Never used
+  tool_github_copilot: Tried it
+  trait_adaptability: Strong
+  trait_curiosity: Absent
+  trait_love_of_learning: Moderate
+  val_achievement: Irrelevant
+  val_independence: Important
+  val_knowledge_truth: Core value
+  values_priority: Achievement
+  years_experience: 20+

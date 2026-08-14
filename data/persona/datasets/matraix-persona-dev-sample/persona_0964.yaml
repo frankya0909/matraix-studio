@@ -1,0 +1,280 @@
+persona_id: 0964
+version: '1.0'
+source: synthetic
+display_name: Tomas Horvat
+dimensions:
+  acad_civics: Interested
+  acad_environmental_science: Interested
+  acad_philosophy: Passionate
+  age_bracket: 5-12
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Currently partially AI-assisted
+  ai_task_testing: Plans mostly AI use
+  att_ai: Opposed
+  att_climate_action: Opposed
+  att_consumerism: Skeptical
+  att_fast_fashion: Skeptical
+  att_globalization: Opposed
+  att_globalized_supply_chains: Positive
+  att_higher_education: Opposed
+  att_minimalism: Neutral
+  att_new_technology: Enthusiast
+  att_organized_religion: Opposed
+  att_rapid_change: Positive
+  att_veganism: Skeptical
+  bfi2_domain_agreeableness: High
+  bfi2_domain_conscientiousness: Low
+  bfi2_domain_negative_emotionality: High
+  bfi2_domain_open_mindedness: Low
+  bfi2_facet_anxiety: Very high
+  bfi2_facet_compassion: Low
+  bfi2_facet_intellectual_curiosity: Low
+  bfi2_facet_respectfulness: Average
+  bfi2_facet_responsibility: Very low
+  bfi2_facet_trust: Average
+  big5_altruism: Low
+  big5_anxiety: Low
+  big5_cooperation: Very low
+  big5_dutifulness: Average
+  big5_friendliness: Average
+  big5_intellect: Average
+  big5_liberalism: Average
+  big5_morality: Very high
+  big5_sympathy: Very low
+  big5_trust: Average
+  coding_agent_adoption_barrier: Learning / setup effort
+  coding_agent_autonomy_preference: No agent autonomy
+  coding_agent_context_sharing_comfort: Avoids sharing proprietary code
+  coding_agent_control_expectation: Read-only assistance preferred
+  coding_agent_explanation_preference: Explain decisions and tradeoffs
+  coding_agent_failure_tolerance: Moderate tolerance for prototypes
+  coding_agent_memory_preference: Wants persistent project memory
+  coding_agent_security_expectation: Relies on human review
+  coding_agent_tool_integration_preference: IDE-integrated
+  coding_agent_usage_frequency: Monthly or infrequent
+  coding_agent_workflow_impact: Major productivity increase
+  coding_ai_complexity_comfort: Comfortable delegating complex tasks
+  coding_ai_job_threat_perception: Serious threat concern
+  coding_ai_learning_source: Not learning AI tooling
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Weekly
+  coding_tool_ethics_blocker: Moderate concern
+  cog_abstraction: Highly abstract
+  cog_ambiguity_tolerance: Very high
+  cog_assertiveness: Moderate
+  cog_big_picture_vs_detail: Both
+  cog_confidence_calibration: Cautious
+  cog_conflict_approach: Accommodating
+  cog_curiosity: Low
+  cog_decision_speed: Balanced
+  cog_detail_orientation: High
+  cog_directness: Blunt
+  cog_emoji_use: Moderate
+  cog_emotional_expressiveness: Low
+  cog_empathy_expression: High
+  cog_feedback_receptiveness: Moderate
+  cog_formality: Neutral
+  cog_humor: Wholesome
+  cog_open_mindedness: Very high
+  cog_optimism: Very high
+  cog_patience: Very high
+  cog_politeness: Neutral
+  cog_precision_of_language: Vague
+  cog_risk_framing: Balanced
+  cog_skepticism: Moderate
+  cog_storytelling: Very high
+  cog_use_of_jargon: Avoids jargon
+  cog_verbosity: Rambling
+  cult_argentina: Studied
+  cult_australia: Studied
+  cult_bangladesh: Studied
+  cult_brazil: Native
+  cult_canada: Native
+  cult_china: Studied
+  cult_egypt: Unfamiliar
+  cult_ethiopia: Studied
+  cult_france: Native
+  cult_germany: Studied
+  cult_greece: Studied
+  cult_india: Native
+  cult_indonesia: Visited
+  cult_iran: Visited
+  cult_israel: Studied
+  cult_italy: Lived there
+  cult_japan: Native
+  cult_kenya: Lived there
+  cult_malaysia: Lived there
+  cult_mexico: Studied
+  cult_netherlands: Studied
+  cult_new_zealand: Unfamiliar
+  cult_nigeria: Lived there
+  cult_pakistan: Lived there
+  cult_philippines: Native
+  cult_poland: Studied
+  cult_portugal: Visited
+  cult_russia: Lived there
+  cult_saudi_arabia: Lived there
+  cult_singapore: Visited
+  cult_south_africa: Native
+  cult_south_korea: Unfamiliar
+  cult_spain: Lived there
+  cult_sweden: Visited
+  cult_thailand: Native
+  cult_turkey: Native
+  cult_uae: Studied
+  cult_united_kingdom: Visited
+  cult_united_states: Studied
+  cult_vietnam: Visited
+  cultural_background: Mixed / diaspora
+  demo_employment_status: Part-time
+  demo_ethnicity_broad: Hispanic / Latino
+  demo_generation: Millennial
+  demo_home_language: Bilingual home
+  demo_marital_status: In a relationship
+  demo_relationship_length: 5-15 years
+  demo_religion_affiliation: Buddhist
+  domain: Finance & Economics
+  dominant_trait: Balanced
+  dospert_ethical_risk_tolerance: Very low
+  dospert_social_risk_tolerance: Average
+  emotional_state: Curious
+  english_proficiency: Intermediate (B1-B2)
+  expertise_gap: Novice asking expert
+  fam_anthropology: Expert
+  fam_data_science: None
+  fam_deep_learning: None
+  fam_ethics: Aware
+  fam_machine_learning: None
+  fam_philosophy: Expert
+  fam_political_science: Expert
+  fam_theology: Expert
+  future_developer_skill_belief: Ethical judgment
+  gender_identity: Man
+  highest_education: Vocational / cert
+  human_help_boundary_for_ai_coding: When learning deeply
+  ind_technology: None
+  intent: Verify a claim
+  interpersonal_communion_warmth: Average
+  lang_english: Conversational
+  life_stage: Empty nester
+  lifex_education_journey: Largely self-taught
+  lifex_faith_journey: Lifelong faith
+  lifex_languages_lifetime: Two
+  lifex_relationship_history: Remarried
+  lifex_turning_point: Career break
+  major_life_events: None notable
+  media_diet: Long-form
+  mft_authority_subversion: Very low
+  mft_care_harm: High
+  mft_fairness_cheating: Very low
+  mft_loyalty_betrayal: Very high
+  mft_sanctity_degradation: Very low
+  need_for_closure: High
+  need_for_cognition: High
+  pref_city_vs_nature: City lover
+  pref_competition_vs_collab: Balanced
+  pref_detail_brief_vs_full: Balanced
+  pref_early_vs_late: Bleeding edge
+  pref_indoor_vs_outdoor: Either
+  pref_novelty_vs_familiarity: Always familiar
+  pref_quality_vs_quantity: Quantity-leaning
+  pref_stability_vs_change: Craves stability
+  primary_language: Russian
+  prior_context: Cold start
+  query_complexity: Multi-step
+  region: Southeast Asia
+  register: Colloquial
+  religiosity: Secular
+  risk_tolerance: Risk-averse
+  safety_sensitivity: Dual-use
+  schwartz_value_benevolence: High
+  schwartz_value_hedonism: Very high
+  schwartz_value_power: Very high
+  schwartz_value_self_direction: Average
+  schwartz_value_tradition: High
+  schwartz_value_universalism: High
+  sdt_need_autonomy: Average
+  sdt_need_relatedness: High
+  seniority: Lead / Principal
+  skill_empathy: Master
+  skill_persuasion: Beginner
+  socioeconomic_band: Lower-middle
+  tech_savviness: Digital native
+  tone_expected: Playful
+  tool_airtable: Tried it
+  tool_asana: Never used
+  tool_chatgpt: Regular
+  tool_claude: Power user
+  tool_github_copilot: Never used
+  tool_linux_cli: Tried it
+  tool_midjourney: Power user
+  tool_postman: Tried it
+  tool_quickbooks: Tried it
+  tool_shopify: Tried it
+  tool_stripe: Occasional
+  tool_trello: Power user
+  tool_unity: Regular
+  tool_unreal_engine: Never used
+  tool_webflow: Tried it
+  tool_wordpress: Regular
+  tool_xero: Never used
+  tool_zapier: Power user
+  tool_zoom: Never used
+  topic_activism: Interested
+  topic_environment: Neutral
+  topic_history: Passionate
+  topic_mindfulness: Interested
+  topic_philosophy: Averse
+  topic_politics: Passionate
+  topic_productivity: Passionate
+  topic_religion: Indifferent
+  topic_self_improvement: Averse
+  topic_spirituality: Passionate
+  topic_sustainability: Averse
+  topic_technology: Indifferent
+  topic_volunteering: Averse
+  trait_adaptability: Strong
+  trait_ambition: Absent
+  trait_appreciation_of_beauty: Moderate
+  trait_capacity_for_love: Signature
+  trait_creativity: Strong
+  trait_curiosity: Strong
+  trait_empathy: Moderate
+  trait_fairness: Moderate
+  trait_generosity: Slight
+  trait_gratitude: Slight
+  trait_honesty: Slight
+  trait_hope_optimism: Moderate
+  trait_humility: Moderate
+  trait_kindness: Slight
+  trait_love_of_learning: Signature
+  trait_loyalty: Absent
+  trait_open_mindedness: Absent
+  trait_perspective: Slight
+  trait_prudence: Signature
+  trait_social_intelligence: Signature
+  trait_spirituality: Signature
+  trait_zest: Slight
+  val_community: Important
+  val_equality: Moderate
+  val_helping_others: Moderate
+  val_integrity_honesty: Irrelevant
+  val_justice_fairness: Important
+  val_knowledge_truth: Moderate
+  val_personal_growth: Important
+  val_security_stability: Irrelevant
+  val_spirituality_faith: Irrelevant
+  val_sustainability: Important
+  val_tradition: Irrelevant
+  values_priority: Community
+  years_experience: 0-2

@@ -1,0 +1,113 @@
+persona_id: 0392
+version: '1.0'
+source: synthetic
+display_name: Nisha Iyer
+dimensions:
+  age_bracket: 45-54
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Plans mostly AI use
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Plans mostly AI use
+  att_ai: Enthusiast
+  att_automation: Opposed
+  att_new_technology: Skeptical
+  att_rapid_change: Skeptical
+  att_the_gig_economy: Enthusiast
+  code_dependencies_approach: Lean on libraries (minimal custom code)
+  codebase_onboarding_style: Experiments by changing code
+  coding_agent_usage_frequency: Not yet but interested
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_job_threat_perception: Moderate threat concern
+  coding_ai_learning_source: Self-experimentation
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Actively avoids
+  coding_tool_ai_capability_importance: Critical
+  coding_tool_alternative_sensitivity: Major concern
+  coding_tool_api_completeness_importance: High
+  coding_tool_ethics_blocker: Hard blocker
+  coding_tool_obsolescence_blocker: Moderate concern
+  coding_tool_open_source_importance: High
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Minor concern
+  debugging_strategy: Add logging / instrumentation
+  demo_employment_status: Full-time
+  demo_generation: Silent
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: DevOps / SRE / infrastructure
+  dev_toolchain_complexity: Highly fragmented toolchain
+  domain: Finance & Economics
+  dominant_trait: High neuroticism
+  fam_cloud_infrastructure: Proficient
+  fam_databases: Aware
+  gender_identity: Woman
+  highest_education: Postdoc
+  ind_technology: Experienced
+  life_stage: Career change
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Largely self-taught
+  lifex_entrepreneurship_history: Exited a company
+  lstyle_work_schedule: Shift work
+  mft_authority_subversion: Very low
+  mft_care_harm: Very low
+  mft_fairness_cheating: Very high
+  mft_liberty_oppression: Low
+  mft_loyalty_betrayal: Average
+  mft_sanctity_degradation: Average
+  need_for_cognition: Low
+  open_source_activity_level: Watcher / fork-only user
+  pref_early_vs_late: Laggard
+  pref_novelty_vs_familiarity: Always familiar
+  pref_quality_vs_quantity: Quality-leaning
+  pref_speed_vs_accuracy: Speed first
+  prog_typescript: Proficient
+  region: Sub-Saharan Africa
+  risk_tolerance: Risk-averse
+  role_function: Clinical
+  schwartz_value_achievement: Average
+  schwartz_value_benevolence: Average
+  schwartz_value_conformity: Very high
+  schwartz_value_hedonism: Low
+  schwartz_value_security: Very low
+  schwartz_value_self_direction: High
+  schwartz_value_stimulation: Low
+  schwartz_value_tradition: Low
+  schwartz_value_universalism: Average
+  sdt_need_autonomy: Average
+  sdt_need_competence: Average
+  sdt_need_relatedness: Low
+  seniority: C-suite
+  skill_code_review: Master
+  skill_coding: Advanced
+  skill_debugging: Master
+  skill_mentoring: Advanced
+  skill_problem_solving: Master
+  socioeconomic_band: Middle
+  stackoverflow_participation_style: Answers questions
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tech_savviness: Digital native
+  tool_chatgpt: Never used
+  tool_github: Regular
+  tool_gitlab: Regular
+  tool_vs_code: Power user
+  trait_adaptability: Signature
+  trait_curiosity: Slight
+  trait_love_of_learning: Absent
+  val_achievement: Irrelevant
+  val_community: Core value
+  val_independence: Moderate
+  val_knowledge_truth: Minor
+  val_personal_growth: Core value
+  val_recognition: Minor
+  val_security_stability: Important
+  values_priority: Achievement
+  years_experience: 0-2

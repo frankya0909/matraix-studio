@@ -1,0 +1,54 @@
+persona_id: '0766'
+version: '1.0'
+source: synthetic
+display_name: Liam Murphy
+dimensions:
+  age_bracket: 13-17
+  att_homeownership: Opposed
+  att_online_reviews: Neutral
+  cog_abstraction: Balanced
+  cog_ambiguity_tolerance: Very high
+  cog_assertiveness: High
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_confidence_calibration: Confident
+  cog_conflict_approach: Accommodating
+  cog_curiosity: Very high
+  cog_decision_speed: Quick
+  cog_detail_orientation: Moderate
+  cog_directness: Evasive
+  cog_emotional_expressiveness: Very high
+  cog_empathy_expression: Moderate
+  cog_formality: Slangy
+  cog_humor: Dry
+  cog_numeracy_comfort: Low
+  cog_open_mindedness: Very high
+  cog_optimism: Very high
+  cog_patience: Moderate
+  cog_perfectionism: Very high
+  cog_politeness: Rude
+  cog_question_asking: Asks constantly
+  cog_risk_framing: Threat-focused
+  cog_skepticism: Very high
+  cog_storytelling: Low
+  cog_use_of_jargon: Heavy
+  cog_visual_vs_verbal: Visual
+  decision_style: Consensus-driven
+  domain: Agriculture
+  dominant_trait: High neuroticism
+  dospert_ethical_risk_tolerance: Very high
+  dospert_social_risk_tolerance: High
+  gender_identity: Non-binary
+  health_caregiver_status: Elder caregiver
+  life_stage: Retirement
+  lifex_health_journey: Manages chronic condition
+  lifex_parenting_journey: Teenagers
+  lstyle_household_size: Lives alone
+  major_life_events: Major relocation
+  need_for_closure: Very low
+  pref_quality_vs_quantity: Quality-leaning
+  region: MENA
+  risk_tolerance: Risk-averse
+  socioeconomic_band: Middle
+  tech_savviness: Cautious adopter
+  topic_tea: Passionate
+  values_priority: Community

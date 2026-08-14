@@ -1,0 +1,338 @@
+persona_id: '0461'
+version: '1.0'
+source: synthetic
+display_name: Rizal Putra
+dimensions:
+  age_bracket: 5-12
+  ai_task_code_generation: Not applicable
+  ai_task_code_review: Not applicable
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Plans mostly AI use
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Not applicable
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Not applicable
+  ai_task_project_planning: Not applicable
+  ai_task_refactoring: Not applicable
+  ai_task_search_answers: Not applicable
+  ai_task_testing: Not applicable
+  att_ai: Enthusiast
+  att_data_privacy: Enthusiast
+  att_free_speech: Enthusiast
+  att_new_technology: Enthusiast
+  att_organized_religion: Skeptical
+  att_privacy_vs_security: Skeptical
+  att_rapid_change: Enthusiast
+  att_risk_taking: Skeptical
+  bfi2_domain_agreeableness: Very low
+  bfi2_domain_conscientiousness: Low
+  bfi2_facet_compassion: Average
+  bfi2_facet_respectfulness: Average
+  bfi2_facet_responsibility: Low
+  bfi2_facet_trust: Very high
+  big5_altruism: Very high
+  big5_cautiousness: Very low
+  big5_cooperation: Low
+  big5_dutifulness: Average
+  big5_friendliness: High
+  big5_morality: High
+  big5_sympathy: High
+  big5_trust: Very high
+  coding_agent_adoption_barrier: No barrier
+  coding_agent_autonomy_preference: Suggest-only assistant
+  coding_agent_context_sharing_comfort: Comfortable sharing full repo
+  coding_agent_control_expectation: Approval before risky edits only
+  coding_agent_explanation_preference: Minimal explanation unless asked
+  coding_agent_failure_tolerance: Does not use agents
+  coding_agent_memory_preference: Prefers stateless interactions
+  coding_agent_security_expectation: Expects basic secret / privacy checks
+  coding_agent_tool_integration_preference: CLI / terminal integrated
+  coding_agent_usage_frequency: Weekly
+  coding_agent_workflow_impact: Small targeted improvement
+  coding_ai_learning_source: AI-enabled coding tools
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Weekly
+  coding_tool_ai_capability_importance: Not a factor
+  coding_tool_ethics_blocker: Moderate concern
+  coding_tool_reliability_latency_importance: Low
+  coding_tool_security_privacy_blocker: Minor concern
+  cog_ambiguity_tolerance: Moderate
+  cog_attention_span: Long
+  cog_big_picture_vs_detail: Big-picture only
+  cog_confidence_calibration: Cautious
+  cog_decision_speed: Agonizes
+  cog_detail_orientation: Low
+  cog_directness: Direct
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: Moderate
+  cog_formality: Very formal
+  cog_humor: Playful
+  cog_learning_pace: Slow
+  cog_optimism: High
+  cog_patience: High
+  cog_perfectionism: Low
+  cog_politeness: Very polite
+  cog_precision_of_language: Vague
+  cog_skepticism: Very high
+  cog_use_of_jargon: Avoids jargon
+  cog_verbosity: Terse
+  cult_argentina: Studied
+  cult_australia: Native
+  cult_bangladesh: Visited
+  cult_brazil: Unfamiliar
+  cult_canada: Unfamiliar
+  cult_china: Visited
+  cult_egypt: Visited
+  cult_ethiopia: Lived there
+  cult_france: Unfamiliar
+  cult_germany: Unfamiliar
+  cult_greece: Native
+  cult_india: Visited
+  cult_indonesia: Visited
+  cult_iran: Native
+  cult_israel: Native
+  cult_italy: Studied
+  cult_japan: Unfamiliar
+  cult_kenya: Visited
+  cult_malaysia: Native
+  cult_mexico: Lived there
+  cult_netherlands: Lived there
+  cult_new_zealand: Lived there
+  cult_nigeria: Native
+  cult_pakistan: Native
+  cult_philippines: Studied
+  cult_poland: Unfamiliar
+  cult_portugal: Unfamiliar
+  cult_russia: Lived there
+  cult_saudi_arabia: Unfamiliar
+  cult_singapore: Unfamiliar
+  cult_south_africa: Unfamiliar
+  cult_south_korea: Lived there
+  cult_spain: Unfamiliar
+  cult_sweden: Studied
+  cult_thailand: Visited
+  cult_turkey: Lived there
+  cult_uae: Visited
+  cult_united_kingdom: Native
+  cult_united_states: Native
+  cult_vietnam: Studied
+  cultural_background: South Asian
+  decision_style: Directive
+  demo_disability_status: Chronic illness
+  demo_employment_status: Unemployed
+  demo_ethnicity_broad: Pacific Islander
+  demo_generation: Gen X
+  demo_home_language: Heritage language
+  demo_marital_status: Married
+  demo_parental_status: Parent of minors
+  demo_relationship_length: Not in one
+  demo_religion_affiliation: Hindu
+  domain: Finance & Economics
+  dominant_trait: High conscientiousness
+  dospert_ethical_risk_tolerance: Average
+  dospert_social_risk_tolerance: High
+  english_proficiency: Native
+  expertise_gap: Teaching the model
+  fam_3d_modeling: None
+  fam_actuarial_science: None
+  fam_animation: Familiar
+  fam_aviation: None
+  fam_cinematography: None
+  fam_counseling: None
+  fam_culinary_arts: Aware
+  fam_curriculum_design: Familiar
+  fam_deep_learning: None
+  fam_diplomacy: None
+  fam_ethics: Expert
+  fam_fashion_design: None
+  fam_forestry: None
+  fam_geographic_information_systems: None
+  fam_hospitality_management: None
+  fam_human_resources: Aware
+  fam_insurance: None
+  fam_lean_manufacturing: Expert
+  fam_library_science: None
+  fam_logistics: Aware
+  fam_machine_learning: None
+  fam_marine_biology: None
+  fam_maritime_navigation: None
+  fam_materials_science: None
+  fam_meteorology: None
+  fam_military_strategy: None
+  fam_mining: None
+  fam_music_production: None
+  fam_nanotechnology: None
+  fam_nuclear_engineering: None
+  fam_operations_management: None
+  fam_organizational_psychology: None
+  fam_paleontology: None
+  fam_pedagogy: Familiar
+  fam_pediatrics: Aware
+  fam_petroleum_engineering: None
+  fam_philosophy: Familiar
+  fam_photography: None
+  fam_political_science: None
+  fam_private_equity: None
+  fam_product_management: None
+  fam_project_management: None
+  fam_quality_assurance: None
+  fam_real_estate: None
+  fam_religious_studies: Proficient
+  fam_renewable_energy: None
+  fam_social_work: None
+  fam_sommelier_knowledge: None
+  fam_sound_engineering: Aware
+  fam_special_education: None
+  fam_supply_chain: None
+  fam_textiles: None
+  fam_theology: Aware
+  fam_venture_capital: Proficient
+  gender_identity: Non-binary
+  highest_education: Bachelor's
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: Some exposure
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_education: Veteran
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: Some exposure
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: Some exposure
+  ind_pharmaceuticals: Experienced
+  ind_publishing: None
+  ind_real_estate: Some exposure
+  ind_restaurants: Experienced
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: None
+  ind_technology: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  intent: Decide
+  interpersonal_agency_dominance: Very low
+  interpersonal_communion_warmth: Low
+  lang_english: Basic
+  life_stage: Retirement
+  lifex_adversity_level: Sheltered
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Dropped out
+  lifex_entrepreneurship_history: Never considered
+  lifex_faith_journey: Converted
+  lifex_formative_decade: 2000s
+  lifex_immigration_generation: Returnee / repatriate
+  lifex_languages_lifetime: Three
+  lifex_loss_experience: Multiple bereavements
+  lifex_parenting_journey: Empty nester
+  lifex_relationship_history: Married once
+  lstyle_work_schedule: Unemployed
+  major_life_events: Migration / immigration
+  mft_care_harm: Very low
+  mft_fairness_cheating: High
+  mft_loyalty_betrayal: Average
+  need_for_closure: Average
+  need_for_cognition: Low
+  pref_competition_vs_collab: Highly collaborative
+  pref_detail_brief_vs_full: Every detail
+  pref_early_vs_late: Late adopter
+  pref_novelty_vs_familiarity: Balanced
+  pref_quality_vs_quantity: Quality first
+  pref_speed_vs_accuracy: Balanced
+  pref_stability_vs_change: Craves stability
+  primary_language: Japanese
+  prior_context: Frustrated re-ask
+  query_complexity: Multi-step
+  region: North America
+  register: Colloquial
+  religiosity: Observant
+  risk_tolerance: Risk-averse
+  safety_sensitivity: Sensitive personal
+  schwartz_value_benevolence: Very low
+  schwartz_value_conformity: Low
+  schwartz_value_security: Average
+  schwartz_value_tradition: Average
+  schwartz_value_universalism: Low
+  sdt_need_competence: Average
+  sdt_need_relatedness: Low
+  seniority: VP
+  skill_empathy: Beginner
+  skill_fact_checking: Master
+  skill_networking: Advanced
+  socioeconomic_band: Lower-middle
+  subject_specialty: Structural engineering
+  tech_savviness: Avoidant
+  tone_expected: Detailed
+  tool_airtable: Occasional
+  tool_asana: Power user
+  tool_chatgpt: Power user
+  tool_claude: Power user
+  tool_github_copilot: Tried it
+  tool_linux_cli: Never used
+  tool_midjourney: Never used
+  tool_postman: Power user
+  tool_quickbooks: Power user
+  tool_shopify: Tried it
+  tool_stripe: Regular
+  tool_trello: Tried it
+  tool_unity: Regular
+  tool_unreal_engine: Regular
+  tool_webflow: Occasional
+  tool_wordpress: Tried it
+  tool_xero: Tried it
+  tool_zapier: Power user
+  tool_zoom: Regular
+  topic_parenting: Averse
+  topic_philosophy: Passionate
+  topic_religion: Indifferent
+  topic_spirituality: Indifferent
+  topic_technology: Interested
+  trait_empathy: Slight
+  trait_honesty: Strong
+  trait_kindness: Strong
+  trait_loyalty: Signature
+  trait_playfulness: Signature
+  trait_prudence: Absent
+  trust_level: Trusting
+  val_community: Important
+  val_equality: Irrelevant
+  val_fun_enjoyment: Moderate
+  val_helping_others: Irrelevant
+  val_integrity_honesty: Moderate
+  val_justice_fairness: Core value
+  val_knowledge_truth: Irrelevant
+  val_loyalty: Minor
+  val_order_structure: Irrelevant
+  val_security_stability: Irrelevant
+  val_spirituality_faith: Irrelevant
+  val_tradition: Moderate
+  values_priority: Autonomy
+  years_experience: 11-20

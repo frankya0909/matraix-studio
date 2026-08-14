@@ -1,0 +1,460 @@
+persona_id: 0483
+version: '1.0'
+source: synthetic
+display_name: Ruby Taylor
+dimensions:
+  acad_algebra: Passionate
+  acad_anthropology: Indifferent
+  acad_astronomy: Indifferent
+  acad_biology: Neutral
+  acad_business_studies: Passionate
+  acad_calculus: Interested
+  acad_chemistry: Indifferent
+  acad_civics: Passionate
+  acad_computer_science: Neutral
+  acad_creative_writing: Interested
+  acad_drama: Indifferent
+  acad_earth_science: Passionate
+  acad_economics: Neutral
+  acad_environmental_science: Interested
+  acad_foreign_languages: Passionate
+  acad_geography: Averse
+  acad_geometry: Averse
+  acad_health_science: Interested
+  acad_literature: Passionate
+  acad_logic: Neutral
+  acad_music: Indifferent
+  acad_philosophy: Interested
+  acad_physical_education: Interested
+  acad_physics: Indifferent
+  acad_psychology: Indifferent
+  acad_sociology: Averse
+  acad_statistics: Passionate
+  acad_visual_art: Interested
+  acad_world_history: Indifferent
+  academic_field: Not applicable
+  age_bracket: 75-84
+  att_authority: Positive
+  att_free_speech: Positive
+  att_government_regulation: Neutral
+  att_higher_education: Opposed
+  att_labor_unions: Neutral
+  att_rapid_change: Skeptical
+  att_risk_taking: Enthusiast
+  att_traditional_gender_roles: Enthusiast
+  bfi2_domain_agreeableness: Low
+  bfi2_domain_conscientiousness: Very high
+  bfi2_domain_extraversion: Very high
+  bfi2_domain_open_mindedness: Low
+  bfi2_facet_assertiveness: High
+  bfi2_facet_energy_level: Low
+  bfi2_facet_organization: Average
+  bfi2_facet_productiveness: Low
+  bfi2_facet_responsibility: Very low
+  big5_achievement_striving: Average
+  big5_activity_level: High
+  big5_assertiveness: Low
+  big5_cooperation: Average
+  big5_dutifulness: Very high
+  big5_orderliness: Very high
+  big5_self_discipline: Average
+  big5_self_efficacy: Average
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  company_size: Academia
+  cult_argentina: Native
+  cult_australia: Lived there
+  cult_bangladesh: Studied
+  cult_brazil: Visited
+  cult_canada: Lived there
+  cult_china: Studied
+  cult_egypt: Visited
+  cult_ethiopia: Lived there
+  cult_france: Lived there
+  cult_germany: Studied
+  cult_greece: Visited
+  cult_india: Visited
+  cult_indonesia: Native
+  cult_iran: Unfamiliar
+  cult_israel: Lived there
+  cult_italy: Studied
+  cult_japan: Visited
+  cult_kenya: Unfamiliar
+  cult_malaysia: Unfamiliar
+  cult_mexico: Visited
+  cult_netherlands: Lived there
+  cult_new_zealand: Visited
+  cult_nigeria: Native
+  cult_pakistan: Native
+  cult_philippines: Unfamiliar
+  cult_poland: Studied
+  cult_portugal: Lived there
+  cult_russia: Unfamiliar
+  cult_saudi_arabia: Native
+  cult_singapore: Unfamiliar
+  cult_south_africa: Unfamiliar
+  cult_south_korea: Visited
+  cult_spain: Visited
+  cult_sweden: Unfamiliar
+  cult_thailand: Unfamiliar
+  cult_turkey: Studied
+  cult_uae: Unfamiliar
+  cult_united_kingdom: Unfamiliar
+  cult_united_states: Native
+  cult_vietnam: Visited
+  cultural_background: Latin
+  decision_style: Intuitive
+  demo_birth_order: 'null'
+  demo_children_count: 'null'
+  demo_citizenship_status: Naturalized citizen
+  demo_disability_status: Chronic illness
+  demo_driver_status: 'null'
+  demo_employment_status: Homemaker
+  demo_ethnicity_broad: Multiracial
+  demo_generation: Millennial
+  demo_home_language: Heritage language
+  demo_household_income: 'null'
+  demo_housing_status: 'null'
+  demo_marital_status: 'null'
+  demo_parental_status: 'null'
+  demo_political_engagement: Occasional voter
+  demo_relationship_length: 'null'
+  demo_religion_affiliation: Buddhist
+  demo_sexual_orientation: 'null'
+  demo_veteran_status: Civilian
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: Individual contributor
+  dev_primary_work_surface: 'null'
+  dev_professional_status: Learning to code
+  dev_role_archetype: Other developer
+  dev_toolchain_complexity: 'null'
+  domain: Engineering
+  domain_characteristics: Practitioner
+  dominant_trait: High neuroticism
+  economic_motivation: Value-driven
+  english_proficiency: Intermediate (B1-B2)
+  expertise_gap: Teaching the model
+  fam_3d_modeling: None
+  fam_accounting: Familiar
+  fam_actuarial_science: None
+  fam_aerospace_engineering: Proficient
+  fam_agronomy: None
+  fam_animation: Familiar
+  fam_anthropology: None
+  fam_archaeology: None
+  fam_architecture: None
+  fam_art_history: None
+  fam_astronomy: None
+  fam_astrophysics: None
+  fam_auditing: Proficient
+  fam_aviation: Familiar
+  fam_behavioral_economics: Aware
+  fam_biochemistry: None
+  fam_brand_marketing: None
+  fam_cardiology: Aware
+  fam_chemical_engineering: None
+  fam_cinematography: None
+  fam_civil_engineering: Familiar
+  fam_climate_science: Familiar
+  fam_cloud_infrastructure: Familiar
+  fam_cognitive_science: None
+  fam_comparative_literature: Aware
+  fam_compilers: None
+  fam_computer_graphics: None
+  fam_computer_networking: None
+  fam_computer_vision: None
+  fam_constitutional_law: Expert
+  fam_contract_law: Proficient
+  fam_control_systems: Proficient
+  fam_corporate_finance: Aware
+  fam_counseling: Expert
+  fam_criminal_law: Aware
+  fam_cryptography: None
+  fam_culinary_arts: None
+  fam_curriculum_design: None
+  fam_cybersecurity: None
+  fam_data_science: None
+  fam_databases: None
+  fam_deep_learning: None
+  fam_devops: None
+  fam_diplomacy: Proficient
+  fam_distributed_systems: None
+  fam_ecology: None
+  fam_electrical_engineering: Expert
+  fam_epidemiology: Familiar
+  fam_ethics: None
+  fam_fashion_design: None
+  fam_film_studies: None
+  fam_forestry: None
+  fam_game_development: None
+  fam_genetics: None
+  fam_geographic_information_systems: None
+  fam_geology: Expert
+  fam_graphic_design: Expert
+  fam_history: Aware
+  fam_horticulture: None
+  fam_hospitality_management: Proficient
+  fam_human_computer_interaction: None
+  fam_human_resources: Aware
+  fam_immunology: None
+  fam_industrial_design: None
+  fam_insurance: None
+  fam_intellectual_property: None
+  fam_international_relations: Proficient
+  fam_journalism: None
+  fam_landscape_design: None
+  fam_lean_manufacturing: None
+  fam_library_science: None
+  fam_linguistics: None
+  fam_logistics: Expert
+  fam_machine_learning: None
+  fam_macroeconomics: Proficient
+  fam_marine_biology: None
+  fam_maritime_navigation: None
+  fam_materials_science: Familiar
+  fam_mechanical_engineering: Aware
+  fam_meteorology: None
+  fam_microeconomics: Aware
+  fam_military_strategy: Familiar
+  fam_mining: None
+  fam_molecular_biology: None
+  fam_music_production: None
+  fam_music_theory: None
+  fam_nanotechnology: None
+  fam_natural_language_processing: None
+  fam_neurology: Proficient
+  fam_nuclear_engineering: None
+  fam_nursing: None
+  fam_nutrition: Proficient
+  fam_oceanography: None
+  fam_oncology: None
+  fam_operating_systems: None
+  fam_operations_management: Expert
+  fam_organic_chemistry: None
+  fam_organizational_psychology: Aware
+  fam_paleontology: None
+  fam_particle_physics: None
+  fam_pedagogy: None
+  fam_pediatrics: None
+  fam_performance_marketing: None
+  fam_petroleum_engineering: None
+  fam_pharmacology: None
+  fam_philosophy: None
+  fam_photography: None
+  fam_physical_chemistry: None
+  fam_political_science: Familiar
+  fam_private_equity: None
+  fam_product_management: None
+  fam_project_management: Expert
+  fam_psychiatry: None
+  fam_psychology: None
+  fam_public_health: None
+  fam_public_relations: None
+  fam_quality_assurance: None
+  fam_quantitative_trading: None
+  fam_radiology: None
+  fam_real_estate: Proficient
+  fam_religious_studies: None
+  fam_renewable_energy: None
+  fam_robotics: None
+  fam_sales_engineering: Proficient
+  fam_seo: None
+  fam_social_work: Proficient
+  fam_sociology: Proficient
+  fam_sommelier_knowledge: None
+  fam_sound_engineering: Aware
+  fam_special_education: None
+  fam_sports_science: None
+  fam_statistics: Aware
+  fam_structural_engineering: Familiar
+  fam_supply_chain: Expert
+  fam_surgery: None
+  fam_tax_law: Aware
+  fam_textiles: None
+  fam_theology: None
+  fam_typography: None
+  fam_urban_planning: None
+  fam_ux_research: None
+  fam_venture_capital: None
+  fam_veterinary_medicine: None
+  gender_identity: Self-described
+  github_contribution_mode: No coding activity
+  highest_education: Secondary
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: Experienced
+  ind_defense: None
+  ind_e_commerce: Experienced
+  ind_education: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: Some exposure
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: Some exposure
+  ind_manufacturing: Experienced
+  ind_marketing_agencies: None
+  ind_media: Experienced
+  ind_mining: None
+  ind_music: Some exposure
+  ind_nonprofit: Some exposure
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: None
+  ind_technology: Experienced
+  ind_telecommunications: Veteran
+  ind_textiles: None
+  ind_transportation: Veteran
+  ind_travel_tourism: None
+  ind_utilities: None
+  institution_tier: Mid-tier university
+  interpersonal_agency_dominance: Very high
+  interpersonal_communion_warmth: High
+  issue_engagement_style: No coding activity
+  lang_english: Native
+  life_stage: Empty nester
+  lifex_adversity_level: Sheltered
+  lifex_career_path_shape: Pivoted once
+  lifex_childhood_environment: Stable & secure
+  lifex_cultural_exposure: Monocultural
+  lifex_education_journey: Traditional track
+  lifex_entrepreneurship_history: Serial founder
+  lifex_faith_journey: Converted
+  lifex_financial_trajectory: Volatile
+  lifex_formative_decade: 2020s
+  lifex_geographic_mobility: Serial relocator
+  lifex_health_journey: Recovered from illness
+  lifex_hometown_tie: No connection
+  lifex_immigration_generation: Native multi-generational
+  lifex_languages_lifetime: Two
+  lifex_loss_experience: Lost a grandparent
+  lifex_military_history: Combat veteran
+  lifex_parenting_journey: Grown children
+  lifex_public_recognition: Private life
+  lifex_relationship_history: Long-term partnership
+  lifex_service_history: Long-term volunteer
+  lifex_travel_breadth: Lived abroad
+  lifex_turning_point: Spiritual awakening
+  linkedin_activity: None
+  lstyle_work_schedule: On-call
+  major_life_events: Bereavement
+  multilingualism: Bilingual
+  need_for_cognition: High
+  open_source_activity_level: No coding activity
+  political_lean: Center
+  pr_collaboration_style: No coding activity
+  pref_big_group_vs_one_on_one: 1-on-1 leaning
+  pref_city_vs_nature: Prefers nature
+  pref_competition_vs_collab: Balanced
+  pref_lead_vs_follow: Prefers to follow
+  pref_plan_vs_spontaneous: Spontaneous
+  pref_routine_vs_variety: Craves routine
+  pref_stability_vs_change: Balanced
+  pref_team_vs_solo: Team-leaning
+  pref_work_location: Office-leaning
+  primary_language: French
+  region: Latin America
+  register: Formal / standard
+  release_maintenance_orientation: No coding activity
+  research_output: None
+  risk_tolerance: Risk-tolerant
+  role_function: Executive
+  safety_sensitivity: Benign
+  schwartz_value_achievement: Very high
+  schwartz_value_benevolence: Low
+  schwartz_value_conformity: Very high
+  schwartz_value_hedonism: Average
+  schwartz_value_power: Low
+  schwartz_value_security: Very high
+  schwartz_value_self_direction: High
+  schwartz_value_stimulation: Low
+  schwartz_value_tradition: Very high
+  schwartz_value_universalism: Average
+  sdt_need_autonomy: High
+  sdt_need_competence: Very high
+  sdt_need_relatedness: High
+  seniority: Director
+  skill_conflict_resolution: Beginner
+  skill_leadership: Advanced
+  skill_negotiation: Beginner
+  skill_people_management: Intermediate
+  skill_project_management: Intermediate
+  socioeconomic_band: Low income
+  subject_specialty: Curriculum design
+  tech_savviness: Cautious adopter
+  topic_activism: Averse
+  topic_politics: Neutral
+  topic_spirituality: Neutral
+  trait_adaptability: Slight
+  trait_ambition: Moderate
+  trait_appreciation_of_beauty: Strong
+  trait_bravery: Signature
+  trait_capacity_for_love: Signature
+  trait_competitiveness: Slight
+  trait_creativity: Absent
+  trait_curiosity: Strong
+  trait_discipline: Strong
+  trait_empathy: Strong
+  trait_fairness: Strong
+  trait_forgiveness: Signature
+  trait_generosity: Strong
+  trait_gratitude: Absent
+  trait_honesty: Strong
+  trait_hope_optimism: Slight
+  trait_humility: Slight
+  trait_kindness: Moderate
+  trait_leadership: Strong
+  trait_love_of_learning: Slight
+  trait_loyalty: Moderate
+  trait_open_mindedness: Moderate
+  trait_perseverance: Strong
+  trait_perspective: Signature
+  trait_playfulness: Strong
+  trait_prudence: Moderate
+  trait_resilience: Strong
+  trait_self_regulation: Moderate
+  trait_social_intelligence: Strong
+  trait_spirituality: Moderate
+  trait_teamwork: Moderate
+  trait_zest: Moderate
+  urbanicity: Rural
+  val_achievement: Moderate
+  val_career_success: Minor
+  val_community: Important
+  val_equality: Moderate
+  val_helping_others: Important
+  val_independence: Moderate
+  val_integrity_honesty: Core value
+  val_justice_fairness: Minor
+  val_loyalty: Core value
+  val_order_structure: Moderate
+  val_personal_freedom: Moderate
+  val_power_influence: Important
+  val_recognition: Moderate
+  val_security_stability: Moderate
+  val_social_status: Minor
+  values_priority: Achievement
+  years_experience: 0-2

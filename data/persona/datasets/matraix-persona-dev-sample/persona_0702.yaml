@@ -1,0 +1,82 @@
+persona_id: '0702'
+version: '1.0'
+source: synthetic
+display_name: Wei Zhang
+dimensions:
+  age_bracket: 45-54
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Plans mostly AI use
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Plans partial AI use
+  ai_task_testing: Currently partially AI-assisted
+  att_ai: Positive
+  att_new_technology: Enthusiast
+  att_online_reviews: Skeptical
+  att_open_source: Skeptical
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  cog_reading_vs_watching: Strongly prefers reading
+  company_size: Enterprise (5k+)
+  debugging_strategy: Trial-and-error
+  demo_employment_status: Homemaker
+  demo_generation: Silent
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Learning to code
+  dev_role_archetype: Front-end developer
+  device_context: Accessibility tool
+  domain: Healthcare & Medicine
+  domain_characteristics: Hobbyist
+  dominant_trait: High openness
+  fam_cloud_infrastructure: Familiar
+  fam_databases: Aware
+  fam_devops: Familiar
+  fam_machine_learning: Proficient
+  fam_operating_systems: Proficient
+  gender_identity: Non-binary
+  highest_education: Vocational / cert
+  institution_tier: Community college
+  learning_style: Visual
+  life_stage: Mid-life
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Traditional track
+  lstyle_commute_mode: Public transit
+  lstyle_device_ecosystem: Windows
+  lstyle_work_schedule: Flexible hours
+  open_source_activity_level: Regular contributor
+  pref_detail_brief_vs_full: Every detail
+  pref_early_vs_late: Early adopter
+  pref_team_vs_solo: Strongly team
+  region: South Asia
+  risk_tolerance: Cautious
+  role_function: Legal
+  socioeconomic_band: Middle
+  stackoverflow_usage_pattern: Multiple times daily
+  tool_aws: Power user
+  tool_chatgpt: Regular
+  tool_docker: Power user
+  tool_github_copilot: Regular
+  tool_google_cloud: Never used
+  tool_slack: Regular
+  tool_sql: Never used
+  tool_vim: Occasional
+  tool_vs_code: Regular
+  tool_wordpress: Power user
+  tool_zoom: Tried it
+  topic_productivity: Neutral
+  topic_self_improvement: Interested
+  trait_adaptability: Slight
+  trait_love_of_learning: Slight
+  trait_open_mindedness: Slight
+  val_achievement: Core value
+  val_community: Minor
+  val_independence: Important
+  val_knowledge_truth: Moderate
+  val_personal_growth: Moderate
+  values_priority: Autonomy
+  years_experience: 6-10

@@ -1,0 +1,434 @@
+persona_id: 0290
+version: '1.0'
+source: synthetic
+display_name: Alex Rivera
+dimensions:
+  acad_algebra: Passionate
+  acad_anthropology: Passionate
+  acad_astronomy: Averse
+  acad_biology: Indifferent
+  acad_business_studies: Averse
+  acad_calculus: Interested
+  acad_chemistry: Interested
+  acad_civics: Neutral
+  acad_computer_science: Indifferent
+  acad_creative_writing: Indifferent
+  acad_drama: Neutral
+  acad_earth_science: Neutral
+  acad_economics: Averse
+  acad_environmental_science: Passionate
+  acad_foreign_languages: Averse
+  acad_geography: Averse
+  acad_geometry: Neutral
+  acad_health_science: Passionate
+  acad_literature: Passionate
+  acad_logic: Neutral
+  acad_music: Interested
+  acad_philosophy: Indifferent
+  acad_physical_education: Interested
+  acad_physics: Averse
+  acad_psychology: Neutral
+  acad_sociology: Averse
+  acad_statistics: Indifferent
+  acad_visual_art: Indifferent
+  acad_world_history: Indifferent
+  academic_field: Not applicable
+  age_bracket: 13-17
+  att_traditional_gender_roles: 'null'
+  bfi2_domain_conscientiousness: Very high
+  bfi2_domain_extraversion: High
+  bfi2_facet_energy_level: High
+  bfi2_facet_organization: Low
+  bfi2_facet_productiveness: Very high
+  bfi2_facet_responsibility: Very low
+  big5_achievement_striving: Average
+  big5_activity_level: Average
+  big5_cautiousness: Very high
+  big5_dutifulness: High
+  big5_orderliness: Average
+  big5_self_discipline: Very high
+  big5_self_efficacy: Average
+  code_review_participation_level: Frequent reviewer
+  commit_cadence_style: Irregular / experimental commits
+  company_size: Solo / freelance
+  cult_united_states: Studied
+  cultural_background: Mixed / diaspora
+  demo_birth_order: 'null'
+  demo_children_count: 'null'
+  demo_citizenship_status: Citizen by birth
+  demo_disability_status: Prefers not to say
+  demo_driver_status: 'null'
+  demo_employment_status: 'null'
+  demo_ethnicity_broad: 'null'
+  demo_generation: Gen Alpha
+  demo_home_language: Same as primary
+  demo_household_income: 'null'
+  demo_housing_status: 'null'
+  demo_marital_status: 'null'
+  demo_parental_status: Parent of adults
+  demo_political_engagement: 'null'
+  demo_relationship_length: 'null'
+  demo_religion_affiliation: 'null'
+  demo_sexual_orientation: 'null'
+  demo_veteran_status: Veteran
+  dev_professional_status: Learning to code
+  domain: Law & Policy
+  domain_characteristics: Hobbyist
+  dominant_trait: High agreeableness
+  english_proficiency: Fluent (C1-C2)
+  fam_3d_modeling: None
+  fam_accounting: None
+  fam_actuarial_science: Aware
+  fam_aerospace_engineering: None
+  fam_animation: None
+  fam_astronomy: None
+  fam_astrophysics: Familiar
+  fam_auditing: None
+  fam_aviation: None
+  fam_behavioral_economics: None
+  fam_biochemistry: None
+  fam_cardiology: Proficient
+  fam_chemical_engineering: None
+  fam_cinematography: None
+  fam_civil_engineering: None
+  fam_climate_science: None
+  fam_constitutional_law: None
+  fam_contract_law: Familiar
+  fam_control_systems: None
+  fam_corporate_finance: None
+  fam_counseling: None
+  fam_criminal_law: None
+  fam_culinary_arts: None
+  fam_curriculum_design: None
+  fam_data_science: None
+  fam_deep_learning: None
+  fam_diplomacy: Proficient
+  fam_ecology: None
+  fam_electrical_engineering: None
+  fam_fashion_design: None
+  fam_forestry: None
+  fam_genetics: None
+  fam_geographic_information_systems: None
+  fam_geology: None
+  fam_hospitality_management: None
+  fam_human_resources: Proficient
+  fam_immunology: None
+  fam_insurance: None
+  fam_intellectual_property: None
+  fam_lean_manufacturing: None
+  fam_library_science: None
+  fam_logistics: None
+  fam_machine_learning: Proficient
+  fam_macroeconomics: None
+  fam_marine_biology: Expert
+  fam_maritime_navigation: None
+  fam_materials_science: Proficient
+  fam_mechanical_engineering: Familiar
+  fam_meteorology: None
+  fam_microeconomics: None
+  fam_military_strategy: None
+  fam_mining: Expert
+  fam_molecular_biology: None
+  fam_music_production: None
+  fam_nanotechnology: None
+  fam_neurology: Aware
+  fam_nuclear_engineering: None
+  fam_oceanography: None
+  fam_oncology: None
+  fam_operations_management: None
+  fam_organic_chemistry: None
+  fam_organizational_psychology: None
+  fam_paleontology: Expert
+  fam_particle_physics: None
+  fam_pedagogy: None
+  fam_pediatrics: None
+  fam_petroleum_engineering: None
+  fam_photography: None
+  fam_physical_chemistry: None
+  fam_private_equity: Expert
+  fam_product_management: None
+  fam_project_management: None
+  fam_psychiatry: None
+  fam_quality_assurance: None
+  fam_quantitative_trading: None
+  fam_radiology: None
+  fam_real_estate: Expert
+  fam_renewable_energy: None
+  fam_robotics: None
+  fam_social_work: None
+  fam_sommelier_knowledge: None
+  fam_sound_engineering: None
+  fam_special_education: None
+  fam_statistics: Expert
+  fam_structural_engineering: None
+  fam_supply_chain: None
+  fam_surgery: None
+  fam_tax_law: None
+  fam_textiles: None
+  fam_theology: None
+  fam_venture_capital: None
+  gender_identity: Self-described
+  github_contribution_mode: No coding activity
+  health_assistive_tech: None
+  health_attention_condition: None
+  health_caregiver_status: Elder caregiver
+  health_chronic_condition: None
+  health_cognitive_load_capacity: High
+  health_color_vision: Typical
+  health_contrast_need: Prefers
+  health_dexterity: Reduced
+  health_dietary_restriction: None
+  health_energy_level: Moderate
+  health_fitness_level: Average
+  health_general_health: Good
+  health_health_literacy: Low
+  health_hearing: Deaf / hard of hearing
+  health_insurance_status: Uninsured
+  health_medication_use: None
+  health_mental_health: Struggling
+  health_mobility: Uses mobility aid
+  health_motion_sensitivity: None
+  health_neurodivergence: Dyslexic
+  health_pain_level: None
+  health_sleep_quality: Good
+  health_stress_level: Moderate
+  health_text_size_need: Requires
+  health_vision: Normal
+  highest_education: Master's
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: Some exposure
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: Experienced
+  ind_beauty_cosmetics: None
+  ind_biotech: Veteran
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: Experienced
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_education: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: Experienced
+  ind_fine_art: None
+  ind_fitness_wellness: Experienced
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: Experienced
+  ind_media: None
+  ind_mining: Veteran
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: Experienced
+  ind_shipping: None
+  ind_sports: Experienced
+  ind_technology: None
+  ind_telecommunications: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  institution_tier: Online / bootcamp
+  issue_engagement_style: No coding activity
+  lang_afrikaans: None
+  lang_amharic: None
+  lang_arabic: None
+  lang_bengali: Basic
+  lang_cantonese: None
+  lang_czech: None
+  lang_danish: None
+  lang_dutch: None
+  lang_english: Native
+  lang_finnish: None
+  lang_french: Fluent
+  lang_german: None
+  lang_greek: None
+  lang_gujarati: None
+  lang_hausa: None
+  lang_hebrew: None
+  lang_hindi: None
+  lang_hungarian: None
+  lang_igbo: None
+  lang_indonesian: Fluent
+  lang_italian: Native
+  lang_japanese: None
+  lang_korean: None
+  lang_malay: None
+  lang_mandarin: None
+  lang_marathi: Native
+  lang_norwegian: None
+  lang_persian: None
+  lang_polish: Fluent
+  lang_portuguese: None
+  lang_punjabi: None
+  lang_romanian: None
+  lang_russian: None
+  lang_serbian: None
+  lang_spanish: None
+  lang_swahili: None
+  lang_swedish: Conversational
+  lang_tagalog: Basic
+  lang_tamil: None
+  lang_telugu: Basic
+  lang_thai: None
+  lang_turkish: Native
+  lang_ukrainian: None
+  lang_urdu: Fluent
+  lang_vietnamese: None
+  lang_yoruba: None
+  lang_zulu: Fluent
+  life_stage: Early career
+  lifex_adversity_level: Significant struggles
+  lifex_career_path_shape: Pivoted once
+  lifex_childhood_environment: Turbulent
+  lifex_cultural_exposure: Third-culture kid
+  lifex_education_journey: Dropped out
+  lifex_entrepreneurship_history: Founded once
+  lifex_faith_journey: 'null'
+  lifex_financial_trajectory: Downward
+  lifex_formative_decade: 2010s
+  lifex_geographic_mobility: Never left hometown
+  lifex_health_journey: Recovered from illness
+  lifex_hometown_tie: 'null'
+  lifex_immigration_generation: Returnee / repatriate
+  lifex_languages_lifetime: Four+
+  lifex_loss_experience: Lost a grandparent
+  lifex_military_history: Never served
+  lifex_parenting_journey: Raising grandchildren
+  lifex_public_recognition: Industry-recognized
+  lifex_relationship_history: 'null'
+  lifex_service_history: None
+  lifex_travel_breadth: Never left country
+  lifex_turning_point: Career break
+  lstyle_exercise_freq: Daily
+  lstyle_hobby_intensity: Casual
+  lstyle_work_schedule: Unemployed
+  major_life_events: None notable
+  multilingualism: Monolingual
+  need_for_cognition: High
+  open_source_activity_level: No coding activity
+  pr_collaboration_style: No coding activity
+  pref_competition_vs_collab: Collaborative
+  pref_team_vs_solo: Mixed
+  pref_work_location: Remote-leaning
+  primary_language: Bengali
+  region: Sub-Saharan Africa
+  register: 'null'
+  release_maintenance_orientation: No coding activity
+  risk_tolerance: Risk-averse
+  role_function: Operations
+  safety_sensitivity: Sensitive personal
+  schwartz_value_achievement: Average
+  schwartz_value_benevolence: Very low
+  schwartz_value_conformity: Very low
+  schwartz_value_hedonism: Very low
+  schwartz_value_power: Low
+  schwartz_value_security: Low
+  schwartz_value_self_direction: Low
+  schwartz_value_stimulation: Very high
+  schwartz_value_tradition: Very high
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: Low
+  sdt_need_competence: High
+  sdt_need_relatedness: Low
+  seniority: Student / intern
+  socioeconomic_band: 'null'
+  sport_american_football: None
+  sport_archery: None
+  sport_badminton: Casual
+  sport_baseball: None
+  sport_basketball: None
+  sport_bowling: Casual
+  sport_boxing: None
+  sport_climbing: None
+  sport_cricket: None
+  sport_crossfit: None
+  sport_cycling: None
+  sport_darts: None
+  sport_equestrian: None
+  sport_esports: None
+  sport_fencing: None
+  sport_golf: None
+  sport_gymnastics: None
+  sport_hockey: Play
+  sport_martial_arts: None
+  sport_mma: None
+  sport_pilates: None
+  sport_rowing: Casual
+  sport_rugby: None
+  sport_running: None
+  sport_sailing: None
+  sport_skateboarding: None
+  sport_skiing: Follow
+  sport_snowboarding: None
+  sport_soccer: Follow
+  sport_squash: None
+  sport_surfing: None
+  sport_swimming: None
+  sport_table_tennis: Play
+  sport_tennis: None
+  sport_track_field: None
+  sport_triathlon: None
+  sport_volleyball: None
+  sport_weightlifting: None
+  sport_wrestling: None
+  sport_yoga: Play
+  topic_fitness: Interested
+  topic_sports: Neutral
+  trait_adaptability: Absent
+  trait_ambition: Slight
+  trait_appreciation_of_beauty: Strong
+  trait_bravery: Moderate
+  trait_capacity_for_love: Absent
+  trait_competitiveness: Moderate
+  trait_creativity: Slight
+  trait_curiosity: Absent
+  trait_discipline: Signature
+  trait_empathy: Signature
+  trait_fairness: Slight
+  trait_forgiveness: Signature
+  trait_generosity: Strong
+  trait_gratitude: Slight
+  trait_honesty: Signature
+  trait_hope_optimism: Moderate
+  trait_humility: Absent
+  trait_kindness: Strong
+  trait_leadership: Slight
+  trait_love_of_learning: Slight
+  trait_loyalty: Absent
+  trait_open_mindedness: Absent
+  trait_perseverance: Moderate
+  trait_perspective: Absent
+  trait_playfulness: Strong
+  trait_prudence: Absent
+  trait_resilience: Signature
+  trait_self_regulation: Absent
+  trait_social_intelligence: Strong
+  trait_spirituality: Strong
+  trait_teamwork: Moderate
+  trait_zest: Signature
+  urbanicity: 'null'
+  val_achievement: Important
+  val_career_success: Minor
+  val_personal_growth: Irrelevant
+  val_recognition: Core value
+  val_social_status: Moderate
+  values_priority: Security
+  years_experience: 3-5

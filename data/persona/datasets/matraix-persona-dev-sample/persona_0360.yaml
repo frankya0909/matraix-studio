@@ -1,0 +1,84 @@
+persona_id: '0360'
+version: '1.0'
+source: synthetic
+display_name: Mai Tran
+dimensions:
+  age_bracket: 35-44
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Currently mostly AI-assisted
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Currently mostly AI-assisted
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Currently partially AI-assisted
+  att_ai: Skeptical
+  att_rapid_change: Skeptical
+  code_error_handling: Explicit error returns/validation
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_failure_tolerance: Low tolerance with easy rollback
+  coding_agent_usage_frequency: No plans
+  coding_agent_workflow_impact: Major productivity increase
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Weekly
+  cog_learning_pace: Slow
+  cog_question_asking: Asks often
+  demo_employment_status: Student
+  demo_generation: Gen X
+  demo_household_income: $50k-100k
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Student developer
+  dev_role_archetype: Data / ML developer
+  developer_help_seeking_preference: Mixed strategy
+  domain: Arts & Humanities
+  domain_characteristics: Practitioner
+  dominant_trait: High openness
+  emotional_state: Excited
+  fam_cloud_infrastructure: Familiar
+  fam_data_science: Aware
+  fam_databases: Proficient
+  fam_machine_learning: Aware
+  fam_operating_systems: Expert
+  gender_identity: Self-described
+  highest_education: Postdoc
+  ind_technology: Veteran
+  institution_tier: Community college
+  life_stage: Retirement
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Traditional track
+  lstyle_commute_mode: Car
+  pref_speed_vs_accuracy: Speed-leaning
+  pref_team_vs_solo: Strongly team
+  prog_bash: Proficient
+  prog_python: Familiar
+  region: East Asia
+  risk_tolerance: Risk-seeking
+  role_function: Engineering
+  skill_coding: Master
+  skill_data_analysis: Beginner
+  skill_problem_solving: Master
+  skill_research: Intermediate
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Rare use
+  subject_specialty: Behavioral economics
+  tool_jira: Never used
+  tool_microsoft_teams: Never used
+  tool_python: Never used
+  topic_productivity: Averse
+  topic_self_improvement: Averse
+  trait_adaptability: Slight
+  trait_love_of_learning: Slight
+  val_achievement: Moderate
+  val_independence: Important
+  val_knowledge_truth: Minor
+  val_personal_growth: Important
+  values_priority: Achievement
+  years_experience: 3-5

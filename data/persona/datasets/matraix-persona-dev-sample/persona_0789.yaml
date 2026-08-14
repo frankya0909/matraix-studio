@@ -1,0 +1,67 @@
+persona_id: 0789
+version: '1.0'
+source: synthetic
+display_name: Maya Patel
+dimensions:
+  age_bracket: 5-12
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_testing: Plans partial AI use
+  att_new_technology: Positive
+  att_online_reviews: Opposed
+  codebase_onboarding_style: Traces execution paths
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Daily
+  debugging_strategy: Search / ask externally
+  demo_employment_status: Unemployed
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Mobile developer
+  domain: Education
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Familiar
+  fam_compilers: Expert
+  fam_computer_graphics: Aware
+  fam_databases: Expert
+  gender_identity: Self-described
+  highest_education: Secondary
+  lang_english: Basic
+  life_stage: Career change
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Traditional track
+  lstyle_commute_mode: Rideshare
+  lstyle_device_ecosystem: Mixed
+  pref_speed_vs_accuracy: Accuracy-leaning
+  prog_c: Expert
+  prog_javascript: Expert
+  prog_python: Expert
+  prog_rust: Familiar
+  region: North America
+  risk_tolerance: Risk-seeking
+  role_function: Marketing
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Never used
+  tool_chatgpt: Never used
+  tool_jetbrains_ides: Regular
+  tool_python: Regular
+  tool_r: Never used
+  tool_sql: Occasional
+  tool_vs_code: Regular
+  topic_productivity: Neutral
+  topic_self_improvement: Neutral
+  trait_adaptability: Signature
+  trait_love_of_learning: Signature
+  val_achievement: Moderate
+  val_independence: Core value
+  val_knowledge_truth: Core value
+  val_personal_growth: Moderate
+  values_priority: Novelty
+  years_experience: 3-5

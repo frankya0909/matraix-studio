@@ -1,0 +1,89 @@
+persona_id: 0387
+version: '1.0'
+source: synthetic
+display_name: Anya Volkova
+dimensions:
+  age_bracket: 55-64
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Plans mostly AI use
+  ai_task_data_generation_analytics: Does not plan AI use
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Currently mostly AI-assisted
+  ai_task_refactoring: Currently mostly AI-assisted
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Plans partial AI use
+  att_ai: Skeptical
+  codebase_onboarding_style: Experiments by changing code
+  coding_agent_usage_frequency: No plans
+  coding_ai_learning_source: Peers / mentors
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Weekly
+  cog_detail_orientation: Moderate
+  cog_reading_vs_watching: Prefers video
+  company_size: Solo / freelance
+  demo_employment_status: Full-time
+  demo_generation: Boomer
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Professional developer
+  dev_role_archetype: Mobile developer
+  dev_toolchain_complexity: Minimal toolchain
+  developer_help_seeking_preference: Mixed strategy
+  domain: Law & Policy
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High conscientiousness
+  emotional_state: Calm
+  fam_cloud_infrastructure: Familiar
+  fam_compilers: Proficient
+  fam_cybersecurity: Aware
+  fam_databases: Expert
+  fam_devops: Proficient
+  fam_machine_learning: Familiar
+  fam_operating_systems: Familiar
+  gender_identity: Self-described
+  highest_education: Secondary
+  ind_technology: Veteran
+  life_stage: Early career
+  lifex_education_journey: Largely self-taught
+  lstyle_commute_mode: Walk
+  lstyle_device_ecosystem: Mixed
+  pref_speed_vs_accuracy: Speed-leaning
+  prog_bash: Expert
+  prog_javascript: Proficient
+  prog_powershell: Expert
+  prog_sql: Expert
+  prog_typescript: Expert
+  region: Latin America
+  risk_tolerance: Cautious
+  role_function: Teaching
+  skill_code_review: Intermediate
+  skill_coding: Beginner
+  skill_critical_thinking: Advanced
+  skill_debugging: Beginner
+  skill_logical_reasoning: Intermediate
+  skill_problem_solving: Intermediate
+  skill_research: Advanced
+  skill_system_design: Master
+  skill_writing: Intermediate
+  socioeconomic_band: Middle
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Multiple times daily
+  tech_savviness: Comfortable
+  tool_azure: Occasional
+  tool_docker: Regular
+  tool_jira: Regular
+  tool_kubernetes: Occasional
+  tool_microsoft_teams: Never used
+  tool_sql: Occasional
+  tool_vs_code: Occasional
+  trait_adaptability: Moderate
+  trait_love_of_learning: Moderate
+  val_achievement: Core value
+  val_independence: Minor
+  val_knowledge_truth: Core value
+  values_priority: Achievement
+  years_experience: 11-20

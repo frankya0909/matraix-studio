@@ -1,0 +1,87 @@
+persona_id: 0679
+version: '1.0'
+source: synthetic
+display_name: Avery Kim
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Plans mostly AI use
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_refactoring: Plans mostly AI use
+  ai_task_search_answers: Plans mostly AI use
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Enthusiast
+  att_new_technology: Enthusiast
+  att_open_source: Opposed
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_tool_integration_preference: No strong preference
+  coding_agent_usage_frequency: No plans
+  coding_agent_workflow_impact: No clear change
+  coding_ai_complexity_comfort: Comfortable delegating complex tasks
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_alternative_sensitivity: Major concern
+  coding_tool_obsolescence_blocker: Minor concern
+  coding_tool_open_source_importance: Moderate
+  coding_tool_security_privacy_blocker: Hard blocker
+  company_size: Enterprise (5k+)
+  demo_employment_status: Gig / freelance
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Product / UX technical role
+  dev_toolchain_complexity: Large integrated toolchain
+  domain: Healthcare & Medicine
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Proficient
+  fam_computer_networking: Proficient
+  fam_databases: Expert
+  fam_devops: Aware
+  fam_machine_learning: Familiar
+  fam_operating_systems: Familiar
+  future_developer_skill_belief: Security and privacy judgment
+  gender_identity: Self-described
+  highest_education: No formal
+  lang_english: Fluent
+  learning_style: Kinesthetic
+  life_stage: Early career
+  lifex_career_path_shape: Portfolio / patchwork
+  lstyle_device_ecosystem: Linux
+  need_for_cognition: High
+  pref_speed_vs_accuracy: Speed first
+  prog_typescript: None
+  region: Latin America
+  risk_tolerance: Balanced
+  role_function: Engineering
+  sdt_need_autonomy: Low
+  sdt_need_competence: Very low
+  sdt_need_relatedness: Very low
+  skill_time_management: Master
+  socioeconomic_band: Upper-middle
+  stackoverflow_usage_pattern: Never used
+  tech_savviness: Digital native
+  tool_chatgpt: Regular
+  tool_github_copilot: Regular
+  tool_jetbrains_ides: Regular
+  tool_jira: Tried it
+  tool_microsoft_teams: Power user
+  tool_python: Regular
+  tool_trello: Never used
+  tool_vs_code: Never used
+  tool_zoom: Never used
+  topic_productivity: Indifferent
+  topic_self_improvement: Neutral
+  topic_technology: Indifferent
+  trait_adaptability: Strong
+  trait_curiosity: Strong
+  trait_love_of_learning: Slight
+  val_knowledge_truth: Core value
+  val_personal_growth: Important
+  values_priority: Novelty
+  years_experience: 6-10

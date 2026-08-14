@@ -1,0 +1,74 @@
+persona_id: '0477'
+version: '1.0'
+source: synthetic
+display_name: Amina Diallo
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Plans partial AI use
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_refactoring: Plans partial AI use
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Currently partially AI-assisted
+  att_ai: Opposed
+  codebase_onboarding_style: Asks teammates / AI for map
+  coding_agent_failure_tolerance: High tolerance for experimental work
+  coding_agent_usage_frequency: Monthly or infrequent
+  coding_agent_workflow_impact: Moderate productivity increase
+  coding_ai_learning_source: Documentation / tutorials
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Daily
+  cog_detail_orientation: Moderate
+  cog_reading_vs_watching: Prefers video
+  debugging_strategy: Add logging / instrumentation
+  decision_style: Consensus-driven
+  demo_employment_status: Homemaker
+  demo_generation: Gen X
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Full-stack developer
+  dev_toolchain_complexity: Moderate multi-tool workflow
+  domain: Arts & Humanities
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: High neuroticism
+  fam_compilers: Aware
+  fam_databases: Aware
+  fam_machine_learning: Familiar
+  fam_operating_systems: Aware
+  gender_identity: Self-described
+  highest_education: Doctorate
+  human_help_boundary_for_ai_coding: When learning deeply
+  ind_technology: Some exposure
+  life_stage: Early career
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Largely self-taught
+  lifex_formative_decade: 1980s
+  lstyle_commute_mode: Remote
+  lstyle_device_ecosystem: Apple
+  need_for_closure: Very low
+  pref_early_vs_late: Bleeding edge
+  pref_text_vs_call: Prefers text
+  region: North America
+  risk_tolerance: Balanced
+  role_function: Teaching
+  skill_coding: Beginner
+  skill_mentoring: Master
+  skill_problem_solving: Intermediate
+  socioeconomic_band: Middle
+  stackoverflow_usage_pattern: Multiple times daily
+  tool_chatgpt: Tried it
+  tool_vim: Never used
+  tool_zoom: Never used
+  topic_technology: Averse
+  trait_adaptability: Slight
+  trait_love_of_learning: Strong
+  trait_prudence: Slight
+  values_priority: Achievement
+  years_experience: 11-20

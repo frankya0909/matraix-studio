@@ -1,0 +1,64 @@
+persona_id: '0277'
+version: '1.0'
+source: synthetic
+display_name: Ava Martinez
+dimensions:
+  age_bracket: 55-64
+  att_ai: Skeptical
+  att_new_technology: Neutral
+  att_open_source: Opposed
+  code_dependencies_approach: Prefer custom implementations
+  code_modularity_preference: Monolithic / simple structure
+  code_type_system_orientation: Gradual typing preference
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_usage_frequency: Not yet but interested
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Daily
+  demo_employment_status: Retired
+  demo_generation: Gen Z
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Back-end developer
+  domain: Business & Management
+  domain_characteristics: Educator
+  dominant_trait: High agreeableness
+  fam_cloud_infrastructure: Expert
+  fam_computer_networking: Proficient
+  fam_databases: Familiar
+  fam_devops: Aware
+  fam_operating_systems: Expert
+  gender_identity: Self-described
+  highest_education: Doctorate
+  ind_technology: Veteran
+  lang_english: Native
+  life_stage: Student
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Dropped out
+  lifex_formative_decade: 2010s
+  prog_javascript: Expert
+  region: South Asia
+  risk_tolerance: Risk-seeking
+  role_function: Research
+  skill_coding: Beginner
+  skill_public_speaking: Master
+  skill_writing: Beginner
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Rare use
+  tech_savviness: Cautious adopter
+  tool_aws: Tried it
+  tool_azure: Never used
+  tool_chatgpt: Tried it
+  tool_jetbrains_ides: Regular
+  tool_jira: Regular
+  tool_kubernetes: Tried it
+  tool_microsoft_teams: Tried it
+  tool_notion: Occasional
+  tool_vs_code: Occasional
+  tool_zoom: Occasional
+  trait_adaptability: Signature
+  trait_love_of_learning: Absent
+  values_priority: Novelty
+  years_experience: 20+

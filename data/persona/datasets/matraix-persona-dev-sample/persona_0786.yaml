@@ -1,0 +1,92 @@
+persona_id: 0786
+version: '1.0'
+source: synthetic
+display_name: Mei Lin Tan
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Plans partial AI use
+  att_ai: Skeptical
+  code_dependencies_approach: Dependency minimalist
+  code_error_handling: Defensive with try/catch everywhere
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_adoption_barrier: Security / privacy / compliance
+  coding_agent_autonomy_preference: Suggest-only assistant
+  coding_agent_control_expectation: Approval before risky edits only
+  coding_agent_security_expectation: Requires strict security review
+  coding_agent_usage_frequency: No plans
+  coding_agent_workflow_impact: No clear change
+  coding_ai_complexity_comfort: Comfortable with bounded complex tasks
+  coding_ai_job_threat_perception: Serious threat concern
+  coding_ai_learning_source: Stack Overflow / community Q&A
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Weekly
+  coding_tool_ai_capability_importance: High
+  coding_tool_alternative_sensitivity: Moderate concern
+  coding_tool_api_completeness_importance: High
+  coding_tool_ethics_blocker: Not a concern
+  coding_tool_obsolescence_blocker: Not a concern
+  coding_tool_open_source_importance: High
+  coding_tool_reliability_latency_importance: High
+  coding_tool_security_privacy_blocker: Major concern
+  cog_curiosity: Low
+  cog_skepticism: Moderate
+  debugging_strategy: Search / ask externally
+  demo_employment_status: Unemployed
+  demo_generation: Gen Alpha
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Professional developer
+  dev_role_archetype: Back-end developer
+  dev_toolchain_complexity: Highly fragmented toolchain
+  domain: Business & Management
+  domain_characteristics: Practitioner
+  dominant_trait: High extraversion
+  emotional_state: Calm
+  fam_databases: Familiar
+  fam_machine_learning: Aware
+  fam_product_management: Familiar
+  fam_supply_chain: Proficient
+  gender_identity: Woman
+  highest_education: Some college
+  human_help_boundary_for_ai_coding: When context is hard to explain
+  ind_travel_tourism: Experienced
+  life_stage: Early career
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Vocational / trade
+  lstyle_commute_mode: Rideshare
+  lstyle_device_ecosystem: Android/Google
+  need_for_closure: Low
+  pref_early_vs_late: Laggard
+  pref_speed_vs_accuracy: Accuracy-leaning
+  prog_sql: Proficient
+  prog_typescript: Proficient
+  region: Western Europe
+  risk_tolerance: Risk-tolerant
+  role_function: Finance
+  seniority: Director
+  socioeconomic_band: Middle
+  stackoverflow_participation_style: Does not participate
+  tech_savviness: Reluctant
+  tool_chatgpt: Power user
+  tool_jira: Power user
+  trait_adaptability: Strong
+  trait_love_of_learning: Strong
+  trust_level: Verifying
+  val_independence: Important
+  val_knowledge_truth: Important
+  val_personal_growth: Core value
+  val_privacy: Important
+  val_security_stability: Important
+  values_priority: Community
+  years_experience: 6-10

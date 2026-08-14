@@ -1,0 +1,162 @@
+persona_id: 0497
+version: '1.0'
+source: synthetic
+display_name: Yuki Sato
+dimensions:
+  acad_civics: Interested
+  acad_economics: Indifferent
+  acad_philosophy: Neutral
+  acad_political_theory: Interested
+  acad_sociology: Indifferent
+  age_bracket: 13-17
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_search_answers: Does not plan AI use
+  att_ai: Positive
+  att_data_privacy: Enthusiast
+  att_free_markets: Opposed
+  att_government_regulation: Neutral
+  att_higher_education: Enthusiast
+  att_new_technology: Skeptical
+  att_privacy_vs_security: Enthusiast
+  bfi2_domain_agreeableness: High
+  bfi2_domain_conscientiousness: Very low
+  bfi2_domain_open_mindedness: Average
+  bfi2_facet_compassion: Average
+  bfi2_facet_respectfulness: High
+  bfi2_facet_responsibility: Very high
+  bfi2_facet_trust: Average
+  big5_altruism: Low
+  big5_liberalism: Very low
+  big5_morality: Low
+  big5_sympathy: Average
+  big5_trust: Average
+  coding_agent_security_expectation: Requires strict security review
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_complexity_comfort: Comfortable with bounded complex tasks
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_ai_capability_importance: Moderate
+  coding_tool_ethics_blocker: Major concern
+  coding_tool_reliability_latency_importance: Not a factor
+  coding_tool_security_privacy_blocker: Not a concern
+  cog_abstraction: Very concrete
+  cog_ambiguity_tolerance: High
+  cog_assertiveness: Low
+  cog_big_picture_vs_detail: Big-picture
+  cog_confidence_calibration: Underconfident
+  cog_curiosity: Low
+  cog_detail_orientation: High
+  cog_directness: Evasive
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: High
+  cog_formality: Neutral
+  cog_humor: Wholesome
+  cog_learning_pace: Fast
+  cog_open_mindedness: Very high
+  cog_optimism: Low
+  cog_perfectionism: Moderate
+  cog_politeness: Polite
+  cog_precision_of_language: Very precise
+  cog_question_asking: Sometimes
+  cog_risk_framing: Balanced
+  cog_skepticism: High
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Wordy
+  cultural_background: Individualist (Western)
+  demo_children_count: 3+ children
+  demo_employment_status: Self-employed
+  demo_ethnicity_broad: Pacific Islander
+  demo_generation: Gen Alpha
+  demo_marital_status: Engaged
+  demo_parental_status: Not a parent
+  demo_political_engagement: Disengaged
+  demo_relationship_length: 15+ years
+  demo_religion_affiliation: None
+  domain: Education
+  dominant_trait: High neuroticism
+  english_proficiency: Intermediate (B1-B2)
+  expertise_gap: Peer-level
+  fam_deep_learning: Familiar
+  fam_ethics: Proficient
+  fam_machine_learning: Expert
+  fam_natural_language_processing: Familiar
+  fam_political_science: Aware
+  fam_theology: Expert
+  gender_identity: Non-binary
+  highest_education: No formal
+  human_help_boundary_for_ai_coding: When learning deeply
+  ind_technology: Some exposure
+  intent: Learn / explain
+  interpersonal_communion_warmth: Very high
+  lang_english: Fluent
+  life_stage: Mid-life
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Dropped out
+  lifex_entrepreneurship_history: Exited a company
+  lifex_faith_journey: Always secular
+  lifex_financial_trajectory: Rebuilt after setback
+  lifex_formative_decade: 1960s-70s
+  lifex_geographic_mobility: Moved within region
+  lifex_hometown_tie: Still there
+  lifex_parenting_journey: Teenagers
+  lifex_relationship_history: Long-term partnership
+  lifex_travel_breadth: Never left country
+  mft_care_harm: Low
+  mft_fairness_cheating: Low
+  mft_liberty_oppression: Low
+  mft_loyalty_betrayal: High
+  multilingualism: Monolingual
+  need_for_cognition: Very low
+  political_lean: Left
+  pref_detail_brief_vs_full: Detail-leaning
+  prior_context: Cold start
+  query_complexity: Open-ended creative
+  region: Oceania
+  religiosity: Spiritual
+  risk_tolerance: Cautious
+  safety_sensitivity: Sensitive personal
+  schwartz_value_achievement: Average
+  schwartz_value_benevolence: High
+  schwartz_value_power: Very low
+  schwartz_value_self_direction: Low
+  schwartz_value_universalism: High
+  sdt_need_autonomy: Average
+  sdt_need_competence: High
+  seniority: Manager
+  skill_fact_checking: Advanced
+  socioeconomic_band: Upper-middle
+  tech_savviness: Avoidant
+  tone_expected: Detailed
+  tool_chatgpt: Regular
+  topic_activism: Averse
+  topic_languages: Interested
+  topic_parenting: Indifferent
+  topic_personal_finance: Averse
+  topic_philosophy: Averse
+  topic_politics: Neutral
+  topic_religion: Averse
+  topic_self_improvement: Interested
+  topic_technology: Averse
+  trait_fairness: Signature
+  trait_honesty: Strong
+  trait_kindness: Signature
+  trait_loyalty: Moderate
+  trait_spirituality: Strong
+  trust_level: Verifying
+  val_achievement: Minor
+  val_community: Minor
+  val_equality: Core value
+  val_family: Minor
+  val_helping_others: Core value
+  val_integrity_honesty: Core value
+  val_justice_fairness: Minor
+  val_knowledge_truth: Irrelevant
+  val_loyalty: Important
+  val_power_influence: Irrelevant
+  val_social_status: Moderate
+  val_spirituality_faith: Moderate
+  val_tradition: Core value
+  val_wealth: Minor
+  values_priority: Security
+  years_experience: 6-10

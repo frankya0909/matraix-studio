@@ -1,0 +1,71 @@
+persona_id: '0542'
+version: '1.0'
+source: synthetic
+display_name: Sam Okafor
+dimensions:
+  age_bracket: 65-74
+  att_ai: Enthusiast
+  att_new_technology: Skeptical
+  att_open_source: Enthusiast
+  code_function_length: Medium functions (30-100 lines)
+  codebase_onboarding_style: Starts from tests
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_job_threat_perception: Unsure / mixed
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  cog_reading_vs_watching: Strongly prefers reading
+  company_size: SMB (50-500)
+  demo_employment_status: Homemaker
+  demo_generation: Boomer
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Embedded / systems developer
+  domain: Education
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High neuroticism
+  dospert_ethical_risk_tolerance: Very high
+  emotional_state: Anxious
+  fam_cloud_infrastructure: Expert
+  fam_databases: Familiar
+  fam_devops: Aware
+  fam_operating_systems: Expert
+  gender_identity: Woman
+  highest_education: Bachelor's
+  human_help_boundary_for_ai_coding: When context is hard to explain
+  ind_retail: Experienced
+  lang_english: Basic
+  learning_style: Kinesthetic
+  life_stage: Career change
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Traditional track
+  lstyle_commute_mode: Bike
+  mft_care_harm: Low
+  mft_fairness_cheating: Low
+  mft_liberty_oppression: Average
+  open_source_activity_level: No coding activity
+  pref_speed_vs_accuracy: Speed-leaning
+  region: South Asia
+  risk_tolerance: Cautious
+  role_function: Finance
+  schwartz_value_achievement: Low
+  schwartz_value_self_direction: High
+  sdt_need_autonomy: Average
+  sdt_need_competence: Very low
+  sdt_need_relatedness: Low
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Asks questions
+  stackoverflow_usage_pattern: Rare use
+  tool_chatgpt: Never used
+  tool_jira: Occasional
+  tool_microsoft_teams: Power user
+  tool_notion: Tried it
+  tool_python: Power user
+  tool_slack: Tried it
+  trait_adaptability: Absent
+  trait_teamwork: Absent
+  val_achievement: Moderate
+  val_community: Moderate
+  val_knowledge_truth: Core value
+  values_priority: Security
+  years_experience: 3-5

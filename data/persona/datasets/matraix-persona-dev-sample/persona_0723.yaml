@@ -1,0 +1,87 @@
+persona_id: '0723'
+version: '1.0'
+source: synthetic
+display_name: Rizal Putra
+dimensions:
+  age_bracket: 55-64
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Currently partially AI-assisted
+  att_ai: Enthusiast
+  att_new_technology: Neutral
+  att_open_source: Neutral
+  codebase_onboarding_style: Starts from tests
+  coding_agent_tool_integration_preference: GitHub / PR integrated
+  coding_agent_usage_frequency: Experimental only
+  coding_agent_workflow_impact: Negative / slowdown
+  coding_ai_complexity_comfort: Only simple / boilerplate tasks
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_alternative_sensitivity: Not a concern
+  coding_tool_obsolescence_blocker: Hard blocker
+  coding_tool_open_source_importance: Not a factor
+  coding_tool_security_privacy_blocker: Hard blocker
+  company_size: Solo / freelance
+  demo_employment_status: Self-employed
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Product / UX technical role
+  dev_toolchain_complexity: Moderate multi-tool workflow
+  domain: Finance & Economics
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: Familiar
+  fam_computer_networking: Proficient
+  fam_databases: Aware
+  fam_devops: Aware
+  fam_machine_learning: Expert
+  fam_operating_systems: Aware
+  future_developer_skill_belief: Security and privacy judgment
+  gender_identity: Man
+  highest_education: Some college
+  lang_english: Conversational
+  learning_style: Auditory
+  life_stage: Empty nester
+  lifex_career_path_shape: Entrepreneurial
+  lstyle_device_ecosystem: Windows
+  need_for_cognition: Low
+  pref_speed_vs_accuracy: Speed-leaning
+  prog_typescript: None
+  region: Western Europe
+  risk_tolerance: Risk-seeking
+  role_function: Design
+  sdt_need_autonomy: Low
+  sdt_need_competence: Low
+  sdt_need_relatedness: Low
+  skill_time_management: Master
+  socioeconomic_band: Low income
+  stackoverflow_usage_pattern: Rare use
+  tech_savviness: Reluctant
+  tool_chatgpt: Occasional
+  tool_github_copilot: Power user
+  tool_jetbrains_ides: Tried it
+  tool_jira: Regular
+  tool_microsoft_teams: Power user
+  tool_python: Occasional
+  tool_trello: Occasional
+  tool_vs_code: Regular
+  tool_zoom: Tried it
+  topic_productivity: Averse
+  topic_self_improvement: Passionate
+  topic_technology: Passionate
+  trait_adaptability: Strong
+  trait_curiosity: Moderate
+  trait_love_of_learning: Strong
+  val_knowledge_truth: Irrelevant
+  val_personal_growth: Important
+  values_priority: Tradition
+  years_experience: 3-5

@@ -1,0 +1,181 @@
+persona_id: '0636'
+version: '1.0'
+source: synthetic
+display_name: Emma Dubois
+dimensions:
+  age_bracket: 85+
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  company_size: SMB (50-500)
+  cult_argentina: Unfamiliar
+  cult_australia: Native
+  cult_bangladesh: Studied
+  cult_brazil: Native
+  cult_canada: Lived there
+  cult_china: Native
+  cult_egypt: Unfamiliar
+  cult_ethiopia: Visited
+  cult_france: Lived there
+  cult_germany: Studied
+  cult_greece: Lived there
+  cult_india: Lived there
+  cult_indonesia: Studied
+  cult_iran: Native
+  cult_israel: Studied
+  cult_italy: Studied
+  cult_japan: Visited
+  cult_kenya: Studied
+  cult_malaysia: Native
+  cult_mexico: Studied
+  cult_netherlands: Studied
+  cult_new_zealand: Studied
+  cult_nigeria: Unfamiliar
+  cult_pakistan: Unfamiliar
+  cult_philippines: Studied
+  cult_poland: Studied
+  cult_portugal: Unfamiliar
+  cult_russia: Studied
+  cult_saudi_arabia: Studied
+  cult_singapore: Lived there
+  cult_south_africa: Studied
+  cult_south_korea: Lived there
+  cult_spain: Unfamiliar
+  cult_sweden: Native
+  cult_thailand: Studied
+  cult_turkey: Lived there
+  cult_uae: Lived there
+  cult_united_kingdom: Studied
+  cult_united_states: Unfamiliar
+  cult_vietnam: Visited
+  cultural_background: Indigenous
+  demo_children_count: None
+  demo_citizenship_status: Permanent resident
+  demo_disability_status: Physical
+  demo_employment_status: Full-time
+  demo_ethnicity_broad: Black / African
+  demo_generation: Millennial
+  demo_home_language: Same as primary
+  demo_parental_status: New parent
+  demo_veteran_status: Active duty
+  dev_professional_status: Non-developer technologist
+  domain: Law & Policy
+  domain_characteristics: Practitioner
+  dominant_trait: High extraversion
+  gender_identity: Man
+  github_contribution_mode: Code pusher
+  health_assistive_tech: None
+  health_attention_condition: None
+  health_caregiver_status: Elder caregiver
+  health_chronic_condition: None
+  health_cognitive_load_capacity: None
+  health_color_vision: Color-blind
+  health_contrast_need: 'No'
+  health_dexterity: Reduced
+  health_dietary_restriction: Medical
+  health_energy_level: Very high
+  health_fitness_level: Sedentary
+  health_general_health: Excellent
+  health_health_literacy: None
+  health_hearing: Mild loss
+  health_insurance_status: None
+  health_medication_use: None
+  health_mental_health: Thriving
+  health_mobility: Full
+  health_motion_sensitivity: None
+  health_neurodivergence: Autistic
+  health_pain_level: None
+  health_sleep_quality: None
+  health_stress_level: None
+  health_text_size_need: Requires
+  health_vision: Normal
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: Some exposure
+  ind_e_commerce: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: Veteran
+  ind_mining: None
+  ind_music: Experienced
+  ind_nonprofit: None
+  ind_oil_gas: Veteran
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: Experienced
+  ind_technology: None
+  ind_telecommunications: None
+  ind_textiles: None
+  ind_transportation: Experienced
+  ind_travel_tourism: None
+  ind_utilities: None
+  issue_engagement_style: No coding activity
+  life_stage: Retirement
+  lifex_career_path_shape: Entrepreneurial
+  lifex_cultural_exposure: Lived across cultures
+  lifex_entrepreneurship_history: Founded once
+  lifex_formative_decade: 1980s
+  lifex_geographic_mobility: Moved within region
+  lifex_immigration_generation: Native multi-generational
+  lifex_languages_lifetime: Four+
+  lifex_military_history: Military family
+  lifex_parenting_journey: No children
+  lifex_public_recognition: Publicly notable
+  lifex_travel_breadth: Well-traveled
+  linkedin_activity: 'null'
+  lstyle_exercise_freq: Monthly
+  lstyle_work_schedule: Unemployed
+  major_life_events: None notable
+  open_source_activity_level: No coding activity
+  pr_collaboration_style: No coding activity
+  pref_competition_vs_collab: Balanced
+  pref_team_vs_solo: Team-leaning
+  pref_work_location: Remote-leaning
+  region: Sub-Saharan Africa
+  register: Code-switching
+  release_maintenance_orientation: Occasional release contributor
+  research_output: None
+  risk_tolerance: Risk-seeking
+  role_function: Legal
+  safety_sensitivity: High-stakes (medical/legal/financial)
+  schwartz_value_achievement: Very high
+  sdt_need_competence: Very low
+  seniority: Entry
+  socioeconomic_band: Upper-middle
+  sport_soccer: Casual
+  topic_fitness: Neutral
+  topic_sports: Neutral
+  urbanicity: Suburban
+  val_achievement: Minor
+  val_career_success: Minor
+  val_health: Important
+  values_priority: Autonomy
+  years_experience: 11-20

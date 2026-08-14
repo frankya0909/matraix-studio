@@ -1,0 +1,85 @@
+persona_id: '0736'
+version: '1.0'
+source: synthetic
+display_name: Hana Kim
+dimensions:
+  age_bracket: 18-24
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  att_ai: Skeptical
+  att_open_source: Positive
+  code_comment_style: Self-documenting code preference
+  code_type_system_orientation: Strong static typing preference
+  codebase_onboarding_style: Asks teammates / AI for map
+  coding_agent_usage_frequency: Daily
+  coding_ai_usage_frequency: Daily
+  coding_tool_ethics_blocker: Hard blocker
+  cog_reading_vs_watching: Prefers video
+  cog_skepticism: Very high
+  company_size: Public sector
+  debugging_strategy: Trial-and-error
+  demo_employment_status: Student
+  demo_generation: Silent
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Engineering manager / lead
+  developer_help_seeking_preference: Search docs first
+  domain: Software & AI
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High openness
+  dospert_ethical_risk_tolerance: Low
+  emotional_state: Urgent
+  fam_cloud_infrastructure: Aware
+  fam_computer_graphics: Expert
+  fam_databases: Aware
+  fam_devops: Proficient
+  fam_operating_systems: Familiar
+  gender_identity: Non-binary
+  highest_education: Some college
+  ind_technology: Veteran
+  lang_english: Conversational
+  learning_style: Visual
+  life_stage: Career change
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Largely self-taught
+  lstyle_commute_mode: Public transit
+  mft_care_harm: High
+  mft_fairness_cheating: Average
+  need_for_closure: Very low
+  open_source_activity_level: Watcher / fork-only user
+  peeve_being_interrupted: Neutral
+  pref_speed_vs_accuracy: Accuracy first
+  pref_team_vs_solo: Team-leaning
+  region: East Asia
+  risk_tolerance: Cautious
+  role_function: Finance
+  schwartz_value_security: Very low
+  sdt_need_autonomy: Average
+  sdt_need_competence: Low
+  sdt_need_relatedness: Very low
+  seniority: Manager
+  skill_debugging: Intermediate
+  skill_problem_solving: Intermediate
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Never used
+  tech_savviness: Avoidant
+  tool_asana: Tried it
+  tool_aws: Never used
+  tool_chatgpt: Power user
+  tool_docker: Tried it
+  tool_github_copilot: Tried it
+  tool_slack: Power user
+  tool_sql: Never used
+  tool_trello: Power user
+  tool_vs_code: Tried it
+  tool_zoom: Regular
+  topic_productivity: Indifferent
+  trait_love_of_learning: Signature
+  val_achievement: Moderate
+  val_independence: Important
+  val_knowledge_truth: Irrelevant
+  val_personal_growth: Important
+  val_security_stability: Core value
+  values_priority: Novelty
+  years_experience: 6-10

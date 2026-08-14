@@ -1,0 +1,55 @@
+persona_id: 0685
+version: '1.0'
+source: synthetic
+display_name: Marco Rossi
+dimensions:
+  age_bracket: 65-74
+  att_online_reviews: Enthusiast
+  demo_children_count: 2 children
+  demo_generation: Boomer
+  demo_parental_status: New parent
+  domain: Software & AI
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: High conscientiousness
+  economic_motivation: Cost-sensitive
+  fam_textiles: Expert
+  gender_identity: Woman
+  health_dietary_restriction: Allergy
+  life_stage: Retirement
+  lifex_adversity_level: Sheltered
+  lifex_parenting_journey: No children
+  lstyle_diet_type: Vegetarian
+  major_life_events: Migration / immigration
+  region: Western Europe
+  risk_tolerance: Risk-averse
+  skill_cooking: Advanced
+  skill_critical_thinking: Intermediate
+  skill_empathy: Beginner
+  skill_research: Beginner
+  skill_storytelling: Intermediate
+  skill_writing: Intermediate
+  socioeconomic_band: Middle
+  sport_swimming: Casual
+  topic_fitness: Averse
+  topic_interior_design: Passionate
+  topic_spirituality: Indifferent
+  trait_adaptability: Slight
+  trait_ambition: Moderate
+  trait_bravery: Slight
+  trait_creativity: Absent
+  trait_curiosity: Signature
+  trait_forgiveness: Strong
+  trait_hope_optimism: Moderate
+  trait_humility: Slight
+  trait_kindness: Absent
+  trait_love_of_learning: Slight
+  trait_loyalty: Absent
+  trait_perseverance: Slight
+  trait_playfulness: Slight
+  trait_self_regulation: Moderate
+  trait_spirituality: Slight
+  trust_level: Verifying
+  val_creativity_self_expression: Important
+  val_family: Important
+  val_health: Important
+  values_priority: Security

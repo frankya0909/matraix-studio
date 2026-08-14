@@ -1,0 +1,301 @@
+persona_id: 0595
+version: '1.0'
+source: synthetic
+display_name: Karim Nasser
+dimensions:
+  age_bracket: 35-44
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Not applicable
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Not applicable
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Not applicable
+  ai_task_project_planning: Currently mostly AI-assisted
+  ai_task_refactoring: Currently mostly AI-assisted
+  ai_task_search_answers: Not applicable
+  ai_task_testing: Plans partial AI use
+  att_immigration: Positive
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  cult_argentina: Visited
+  cult_australia: Native
+  cult_bangladesh: Lived there
+  cult_brazil: Unfamiliar
+  cult_canada: Visited
+  cult_china: Visited
+  cult_egypt: Native
+  cult_ethiopia: Studied
+  cult_france: Visited
+  cult_germany: Studied
+  cult_greece: Lived there
+  cult_india: Studied
+  cult_indonesia: Native
+  cult_iran: Studied
+  cult_israel: Studied
+  cult_italy: Visited
+  cult_japan: Unfamiliar
+  cult_kenya: Unfamiliar
+  cult_malaysia: Lived there
+  cult_mexico: Studied
+  cult_netherlands: Studied
+  cult_new_zealand: Unfamiliar
+  cult_nigeria: Lived there
+  cult_pakistan: Lived there
+  cult_philippines: Native
+  cult_poland: Lived there
+  cult_portugal: Unfamiliar
+  cult_russia: Visited
+  cult_saudi_arabia: Visited
+  cult_singapore: Native
+  cult_south_africa: Unfamiliar
+  cult_south_korea: Visited
+  cult_spain: Visited
+  cult_sweden: Studied
+  cult_thailand: Native
+  cult_turkey: Studied
+  cult_uae: Visited
+  cult_united_kingdom: Studied
+  cult_united_states: Lived there
+  cult_vietnam: Visited
+  cultural_background: African
+  demo_generation: Gen Z
+  domain: Software & AI
+  domain_characteristics: Student
+  dominant_trait: High extraversion
+  dospert_recreational_risk_tolerance: Very high
+  english_proficiency: None
+  fam_sports_science: Proficient
+  gender_identity: Woman
+  github_contribution_mode: No coding activity
+  health_assistive_tech: None
+  health_attention_condition: Mild
+  health_caregiver_status: Elder caregiver
+  health_chronic_condition: None
+  health_cognitive_load_capacity: High
+  health_color_vision: Typical
+  health_contrast_need: Prefers
+  health_dexterity: Assistive needed
+  health_dietary_restriction: None
+  health_energy_level: High
+  health_fitness_level: Athlete
+  health_general_health: Good
+  health_health_literacy: High
+  health_hearing: Normal
+  health_insurance_status: Comprehensive
+  health_medication_use: None
+  health_mental_health: Struggling
+  health_mobility: Mild limitation
+  health_motion_sensitivity: None
+  health_neurodivergence: ADHD
+  health_pain_level: None
+  health_sleep_quality: Fair
+  health_stress_level: Moderate
+  health_text_size_need: Requires
+  health_vision: Normal
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: Some exposure
+  ind_chemicals: None
+  ind_construction: Experienced
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: Experienced
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: Some exposure
+  ind_shipping: None
+  ind_sports: Experienced
+  ind_technology: Some exposure
+  ind_telecommunications: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: Veteran
+  issue_engagement_style: No coding activity
+  lang_afrikaans: None
+  lang_amharic: None
+  lang_arabic: None
+  lang_bengali: Fluent
+  lang_cantonese: Fluent
+  lang_czech: None
+  lang_danish: Native
+  lang_dutch: Fluent
+  lang_english: None
+  lang_finnish: None
+  lang_french: None
+  lang_german: Fluent
+  lang_greek: None
+  lang_gujarati: Fluent
+  lang_hausa: None
+  lang_hebrew: None
+  lang_hindi: None
+  lang_hungarian: None
+  lang_igbo: None
+  lang_indonesian: None
+  lang_italian: Basic
+  lang_japanese: None
+  lang_korean: None
+  lang_malay: None
+  lang_mandarin: None
+  lang_marathi: None
+  lang_norwegian: None
+  lang_persian: None
+  lang_polish: None
+  lang_portuguese: None
+  lang_punjabi: None
+  lang_romanian: None
+  lang_russian: Fluent
+  lang_serbian: None
+  lang_spanish: None
+  lang_swahili: None
+  lang_swedish: None
+  lang_tagalog: None
+  lang_tamil: None
+  lang_telugu: None
+  lang_thai: None
+  lang_turkish: None
+  lang_ukrainian: None
+  lang_urdu: Fluent
+  lang_vietnamese: Basic
+  lang_yoruba: None
+  lang_zulu: Native
+  life_stage: Mid-life
+  lifex_career_path_shape: Multiple pivots
+  lifex_cultural_exposure: Multicultural upbringing
+  lifex_formative_decade: 2010s
+  lifex_public_recognition: Famous
+  lifex_travel_breadth: Never left country
+  lstyle_exercise_freq: Weekly
+  multilingualism: Monolingual
+  need_for_cognition: High
+  open_source_activity_level: No coding activity
+  pr_collaboration_style: No coding activity
+  primary_language: Spanish
+  region: MENA
+  release_maintenance_orientation: No coding activity
+  risk_tolerance: Risk-averse
+  safety_sensitivity: Benign
+  schwartz_value_achievement: Average
+  schwartz_value_benevolence: High
+  schwartz_value_conformity: Very low
+  schwartz_value_hedonism: Very low
+  schwartz_value_power: High
+  schwartz_value_security: High
+  schwartz_value_self_direction: Low
+  schwartz_value_stimulation: Very low
+  schwartz_value_tradition: Average
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: High
+  sdt_need_competence: Very low
+  sdt_need_relatedness: Low
+  socioeconomic_band: Middle
+  sport_american_football: None
+  sport_archery: None
+  sport_badminton: None
+  sport_baseball: None
+  sport_basketball: Casual
+  sport_bowling: Follow
+  sport_boxing: None
+  sport_climbing: Follow
+  sport_cricket: None
+  sport_crossfit: None
+  sport_cycling: None
+  sport_darts: None
+  sport_equestrian: Follow
+  sport_esports: None
+  sport_fencing: None
+  sport_golf: None
+  sport_gymnastics: None
+  sport_hockey: None
+  sport_martial_arts: None
+  sport_mma: None
+  sport_pilates: None
+  sport_rowing: None
+  sport_rugby: None
+  sport_running: None
+  sport_sailing: None
+  sport_skateboarding: None
+  sport_skiing: None
+  sport_snowboarding: None
+  sport_soccer: None
+  sport_squash: None
+  sport_surfing: None
+  sport_swimming: None
+  sport_table_tennis: None
+  sport_tennis: None
+  sport_track_field: None
+  sport_triathlon: None
+  sport_volleyball: None
+  sport_weightlifting: None
+  sport_wrestling: None
+  sport_yoga: None
+  topic_fitness: Averse
+  topic_sports: Averse
+  trait_adaptability: Signature
+  trait_ambition: Moderate
+  trait_appreciation_of_beauty: Absent
+  trait_bravery: Slight
+  trait_capacity_for_love: Moderate
+  trait_competitiveness: Signature
+  trait_creativity: Moderate
+  trait_curiosity: Strong
+  trait_discipline: Absent
+  trait_empathy: Absent
+  trait_fairness: Moderate
+  trait_forgiveness: Strong
+  trait_generosity: Signature
+  trait_gratitude: Signature
+  trait_honesty: Signature
+  trait_hope_optimism: Strong
+  trait_humility: Moderate
+  trait_kindness: Strong
+  trait_leadership: Strong
+  trait_love_of_learning: Slight
+  trait_loyalty: Slight
+  trait_open_mindedness: Moderate
+  trait_perseverance: Slight
+  trait_perspective: Absent
+  trait_playfulness: Absent
+  trait_prudence: Moderate
+  trait_resilience: Moderate
+  trait_self_regulation: Signature
+  trait_social_intelligence: Absent
+  trait_spirituality: Moderate
+  trait_teamwork: Absent
+  trait_zest: Moderate
+  val_achievement: Moderate
+  val_career_success: Core value
+  val_recognition: Core value
+  values_priority: Security

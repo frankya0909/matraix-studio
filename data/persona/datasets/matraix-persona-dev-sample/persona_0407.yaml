@@ -1,0 +1,85 @@
+persona_id: '0407'
+version: '1.0'
+source: synthetic
+display_name: Ivan Kowalski
+dimensions:
+  age_bracket: 18-24
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  att_ai: Opposed
+  att_open_source: Opposed
+  code_comment_style: No comments
+  code_type_system_orientation: Gradual typing preference
+  codebase_onboarding_style: Experiments by changing code
+  coding_agent_usage_frequency: Monthly or infrequent
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_ethics_blocker: Not a concern
+  cog_reading_vs_watching: Prefers video
+  cog_skepticism: Very high
+  company_size: Public sector
+  debugging_strategy: Trial-and-error
+  demo_employment_status: Homemaker
+  demo_generation: Boomer
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Student developer
+  dev_role_archetype: Front-end developer
+  developer_help_seeking_preference: Search docs first
+  domain: Social Sciences
+  domain_characteristics: Educator
+  dominant_trait: High openness
+  dospert_ethical_risk_tolerance: Average
+  emotional_state: Skeptical
+  fam_cloud_infrastructure: Expert
+  fam_computer_graphics: Proficient
+  fam_databases: Expert
+  fam_devops: Aware
+  fam_operating_systems: Familiar
+  gender_identity: Non-binary
+  highest_education: Postdoc
+  ind_technology: Experienced
+  lang_english: Basic
+  learning_style: Visual
+  life_stage: Career change
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Dropped out
+  lstyle_commute_mode: Car
+  mft_care_harm: Low
+  mft_fairness_cheating: Very high
+  need_for_closure: Average
+  open_source_activity_level: Private-only developer
+  peeve_being_interrupted: Major peeve
+  pref_speed_vs_accuracy: Accuracy-leaning
+  pref_team_vs_solo: Team-leaning
+  region: Oceania
+  risk_tolerance: Risk-averse
+  role_function: Executive
+  schwartz_value_security: Average
+  sdt_need_autonomy: Very low
+  sdt_need_competence: Very high
+  sdt_need_relatedness: High
+  seniority: Mid
+  skill_debugging: Beginner
+  skill_problem_solving: Master
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Answers questions
+  stackoverflow_usage_pattern: Rare use
+  tech_savviness: Reluctant
+  tool_asana: Tried it
+  tool_aws: Regular
+  tool_chatgpt: Never used
+  tool_docker: Power user
+  tool_github_copilot: Power user
+  tool_slack: Tried it
+  tool_sql: Never used
+  tool_trello: Occasional
+  tool_vs_code: Power user
+  tool_zoom: Tried it
+  topic_productivity: Neutral
+  trait_love_of_learning: Absent
+  val_achievement: Minor
+  val_independence: Minor
+  val_knowledge_truth: Core value
+  val_personal_growth: Important
+  val_security_stability: Moderate
+  values_priority: Achievement
+  years_experience: 20+

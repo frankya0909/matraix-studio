@@ -1,0 +1,116 @@
+persona_id: '0643'
+version: '1.0'
+source: synthetic
+display_name: Wei Zhang
+dimensions:
+  age_bracket: 5-12
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Currently mostly AI-assisted
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Neutral
+  att_open_source: Opposed
+  code_observability_habit: Logs important flows / errors
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_adoption_barrier: Integration with existing tools
+  coding_agent_control_expectation: Approval before risky edits only
+  coding_agent_failure_tolerance: Does not use agents
+  coding_agent_usage_frequency: Daily
+  coding_ai_job_threat_perception: Unsure / mixed
+  coding_ai_learning_source: Not learning AI tooling
+  coding_ai_usage_frequency: Daily
+  coding_tool_ai_capability_importance: Not a factor
+  coding_tool_alternative_sensitivity: Moderate concern
+  coding_tool_api_completeness_importance: High
+  coding_tool_ethics_blocker: Not a concern
+  coding_tool_obsolescence_blocker: Not a concern
+  coding_tool_open_source_importance: Not a factor
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Minor concern
+  cog_curiosity: Low
+  cog_skepticism: High
+  decision_style: Consensus-driven
+  demo_employment_status: Part-time
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Professional developer
+  dev_role_archetype: Embedded / systems developer
+  dev_toolchain_complexity: Large integrated toolchain
+  domain: Law & Policy
+  dominant_trait: High conscientiousness
+  emotional_state: Frustrated
+  fam_cloud_infrastructure: Expert
+  fam_databases: Aware
+  fam_devops: Proficient
+  fam_natural_language_processing: Familiar
+  fam_operating_systems: Expert
+  future_developer_skill_belief: Systems understanding
+  gender_identity: Self-described
+  health_caregiver_status: Both
+  highest_education: No formal
+  human_help_boundary_for_ai_coding: When learning deeply
+  ind_technology: Some exposure
+  lang_english: Conversational
+  learning_style: Mixed
+  life_stage: Parent of young kids
+  lstyle_commute_mode: Bike
+  need_for_closure: Very high
+  pref_early_vs_late: Early adopter
+  pref_novelty_vs_familiarity: Novelty-leaning
+  pref_team_vs_solo: Strongly team
+  prog_bash: Proficient
+  prog_javascript: Expert
+  prog_php: Familiar
+  prog_sql: Familiar
+  prog_typescript: Proficient
+  region: Latin America
+  risk_tolerance: Risk-averse
+  role_function: Engineering
+  schwartz_value_security: Average
+  sdt_need_autonomy: Average
+  seniority: Founder
+  skill_code_review: Advanced
+  skill_coding: Beginner
+  skill_debugging: Beginner
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Does not participate
+  stackoverflow_usage_pattern: Multiple times daily
+  tech_savviness: Avoidant
+  tool_aws: Occasional
+  tool_azure: Power user
+  tool_chatgpt: Power user
+  tool_docker: Never used
+  tool_git: Power user
+  tool_github: Power user
+  tool_github_copilot: Occasional
+  tool_gitlab: Power user
+  tool_jira: Tried it
+  tool_kubernetes: Power user
+  tool_notion: Never used
+  tool_sql: Regular
+  tool_trello: Regular
+  tool_vs_code: Power user
+  tool_wordpress: Occasional
+  topic_parenting: Interested
+  topic_self_improvement: Neutral
+  topic_technology: Averse
+  trait_love_of_learning: Signature
+  trait_prudence: Slight
+  val_community: Core value
+  val_family: Core value
+  val_independence: Irrelevant
+  val_knowledge_truth: Minor
+  val_personal_freedom: Irrelevant
+  val_personal_growth: Core value
+  val_privacy: Core value
+  val_recognition: Irrelevant
+  val_security_stability: Important
+  values_priority: Security
+  years_experience: 6-10

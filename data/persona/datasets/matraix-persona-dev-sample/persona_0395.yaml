@@ -1,0 +1,178 @@
+persona_id: 0395
+version: '1.0'
+source: synthetic
+display_name: Casey Brooks
+dimensions:
+  age_bracket: Under 5
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_search_answers: Currently mostly AI-assisted
+  att_ai: Skeptical
+  att_data_privacy: Skeptical
+  att_free_speech: Opposed
+  att_higher_education: Enthusiast
+  att_new_technology: Neutral
+  att_organized_religion: Positive
+  att_privacy_vs_security: Positive
+  bfi2_domain_agreeableness: Low
+  bfi2_domain_conscientiousness: Low
+  bfi2_domain_negative_emotionality: Very high
+  bfi2_domain_open_mindedness: High
+  bfi2_facet_compassion: Average
+  bfi2_facet_creative_imagination: Very high
+  bfi2_facet_depression: Very low
+  bfi2_facet_intellectual_curiosity: Very low
+  bfi2_facet_respectfulness: Very low
+  bfi2_facet_responsibility: Low
+  bfi2_facet_trust: Average
+  big5_adventurousness: Average
+  big5_altruism: High
+  big5_artistic_interest: Very high
+  big5_cheerfulness: Low
+  big5_cooperation: Low
+  big5_depression: High
+  big5_dutifulness: High
+  big5_emotionality: Very high
+  big5_friendliness: Very high
+  big5_imagination: High
+  big5_immoderation: Very low
+  big5_intellect: Very high
+  big5_liberalism: High
+  big5_morality: Very low
+  big5_self_efficacy: High
+  big5_sympathy: Average
+  big5_trust: High
+  coding_agent_usage_frequency: Daily
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_learning_source: AI-enabled coding tools
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_ai_capability_importance: Moderate
+  coding_tool_ethics_blocker: Minor concern
+  coding_tool_security_privacy_blocker: Minor concern
+  cog_abstraction: Highly abstract
+  cog_ambiguity_tolerance: High
+  cog_big_picture_vs_detail: Big-picture
+  cog_confidence_calibration: Overconfident
+  cog_conflict_approach: Confronting
+  cog_curiosity: High
+  cog_decision_speed: Agonizes
+  cog_directness: Balanced
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: Moderate
+  cog_feedback_receptiveness: Very high
+  cog_formality: Very formal
+  cog_humor: Sarcastic
+  cog_learning_pace: Fast
+  cog_open_mindedness: Low
+  cog_optimism: Low
+  cog_patience: High
+  cog_perfectionism: High
+  cog_politeness: Polite
+  cog_precision_of_language: Very precise
+  cog_risk_framing: Threat-focused
+  cog_skepticism: Low
+  cog_verbosity: Balanced
+  cult_united_states: Visited
+  cultural_background: Individualist (Western)
+  demo_employment_status: Unemployed
+  demo_ethnicity_broad: Black / African
+  demo_generation: Gen Alpha
+  demo_marital_status: Separated
+  demo_religion_affiliation: Muslim
+  device_context: Mobile, on-the-go
+  domain: Hospitality
+  dominant_trait: High neuroticism
+  dospert_ethical_risk_tolerance: Very high
+  emotional_state: Frustrated
+  english_proficiency: Intermediate (B1-B2)
+  expertise_gap: Expert testing the system
+  fam_deep_learning: Aware
+  fam_ethics: Aware
+  fam_machine_learning: Familiar
+  fam_natural_language_processing: Aware
+  fam_philosophy: Familiar
+  fam_religious_studies: Familiar
+  fam_theology: Aware
+  future_developer_skill_belief: Systems understanding
+  gender_identity: Self-described
+  highest_education: Associate's
+  ind_technology: Veteran
+  intent: Vent / support
+  interpersonal_communion_warmth: Low
+  lang_english: Basic
+  life_stage: Career change
+  lifex_cultural_exposure: Some exposure
+  lifex_education_journey: Largely self-taught
+  lifex_faith_journey: Converted
+  lifex_formative_decade: 2020s
+  lifex_languages_lifetime: Two
+  lifex_relationship_history: Widowed
+  lstyle_work_schedule: Shift work
+  mft_care_harm: Low
+  mft_fairness_cheating: Low
+  mft_liberty_oppression: High
+  need_for_cognition: Very low
+  pref_competition_vs_collab: Highly competitive
+  pref_detail_brief_vs_full: Just the gist
+  pref_early_vs_late: Bleeding edge
+  pref_logic_vs_intuition: Pure intuition
+  pref_novelty_vs_familiarity: Always novel
+  pref_quality_vs_quantity: Quality first
+  pref_speed_vs_accuracy: Accuracy-leaning
+  pref_stability_vs_change: Craves change
+  primary_language: French
+  prior_context: Cold start
+  query_complexity: Ambiguous / underspecified
+  region: Eastern Europe
+  religiosity: Secular
+  risk_tolerance: Balanced
+  safety_sensitivity: High-stakes (medical/legal/financial)
+  schwartz_value_achievement: Low
+  schwartz_value_benevolence: Average
+  schwartz_value_conformity: High
+  schwartz_value_hedonism: Average
+  schwartz_value_self_direction: Very high
+  schwartz_value_tradition: Average
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: Very high
+  sdt_need_competence: High
+  sdt_need_relatedness: Low
+  seniority: Student / intern
+  skill_empathy: Beginner
+  skill_fact_checking: Advanced
+  socioeconomic_band: Upper-middle
+  tech_savviness: Avoidant
+  tool_chatgpt: Tried it
+  tool_claude: Tried it
+  topic_mindfulness: Passionate
+  topic_philosophy: Interested
+  topic_religion: Indifferent
+  topic_self_improvement: Neutral
+  topic_spirituality: Neutral
+  topic_technology: Interested
+  trait_capacity_for_love: Signature
+  trait_creativity: Strong
+  trait_curiosity: Absent
+  trait_empathy: Absent
+  trait_fairness: Absent
+  trait_honesty: Moderate
+  trait_kindness: Signature
+  trait_love_of_learning: Slight
+  trait_open_mindedness: Moderate
+  trait_perspective: Strong
+  trait_social_intelligence: Slight
+  trait_spirituality: Signature
+  trust_level: Trusting
+  val_achievement: Moderate
+  val_community: Minor
+  val_creativity_self_expression: Minor
+  val_equality: Core value
+  val_helping_others: Minor
+  val_independence: Moderate
+  val_integrity_honesty: Important
+  val_justice_fairness: Moderate
+  val_knowledge_truth: Minor
+  val_spirituality_faith: Minor
+  val_tradition: Minor
+  values_priority: Achievement
+  years_experience: 6-10

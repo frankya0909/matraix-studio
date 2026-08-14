@@ -1,0 +1,181 @@
+persona_id: 0259
+version: '1.0'
+source: synthetic
+display_name: Jordan Lee
+dimensions:
+  age_bracket: 55-64
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_search_answers: Does not plan AI use
+  att_ai: Positive
+  att_climate_action: Positive
+  att_consumerism: Skeptical
+  att_fast_fashion: Skeptical
+  att_free_speech: Enthusiast
+  att_higher_education: Enthusiast
+  att_minimalism: Opposed
+  att_new_technology: Skeptical
+  att_organized_religion: Opposed
+  bfi2_domain_agreeableness: Low
+  bfi2_domain_conscientiousness: Very high
+  bfi2_domain_open_mindedness: Low
+  bfi2_facet_compassion: High
+  bfi2_facet_intellectual_curiosity: Low
+  bfi2_facet_respectfulness: Average
+  bfi2_facet_responsibility: Average
+  bfi2_facet_trust: High
+  big5_altruism: Low
+  big5_immoderation: Average
+  big5_intellect: Average
+  big5_morality: Very high
+  big5_sympathy: Very low
+  big5_trust: Average
+  coding_agent_explanation_preference: Concise summary only
+  coding_agent_security_expectation: Requires strict security review
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_ai_capability_importance: High
+  coding_tool_ethics_blocker: Moderate concern
+  coding_tool_reliability_latency_importance: High
+  coding_tool_security_privacy_blocker: Hard blocker
+  cog_abstraction: Balanced
+  cog_ambiguity_tolerance: Very high
+  cog_assertiveness: Moderate
+  cog_attention_span: Very long
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_confidence_calibration: Underconfident
+  cog_conflict_approach: Accommodating
+  cog_curiosity: Low
+  cog_decision_speed: Agonizes
+  cog_detail_orientation: Very high
+  cog_directness: Blunt
+  cog_emoji_use: Rare
+  cog_emotional_expressiveness: Moderate
+  cog_empathy_expression: Very high
+  cog_feedback_receptiveness: High
+  cog_formality: Very formal
+  cog_humor: Dry
+  cog_learning_pace: Slow
+  cog_open_mindedness: High
+  cog_optimism: High
+  cog_patience: Low
+  cog_perfectionism: Very high
+  cog_politeness: Brusque
+  cog_precision_of_language: Precise
+  cog_question_asking: Asks constantly
+  cog_reading_vs_watching: Strongly prefers video
+  cog_risk_framing: Threat-focused
+  cog_skepticism: Moderate
+  cog_storytelling: High
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Balanced
+  cog_visual_vs_verbal: Verbal
+  cult_united_kingdom: Unfamiliar
+  cultural_background: South Asian
+  demo_employment_status: Part-time
+  demo_ethnicity_broad: South Asian
+  demo_generation: Gen Z
+  demo_home_language: Mixed languages
+  demo_marital_status: Engaged
+  demo_parental_status: Grandparent
+  demo_relationship_length: Under 1 year
+  demo_religion_affiliation: None
+  domain: Engineering
+  dominant_trait: High openness
+  economic_motivation: Cost-sensitive
+  english_proficiency: Native
+  expertise_gap: Peer-level
+  fam_deep_learning: Aware
+  fam_ethics: Familiar
+  fam_machine_learning: Familiar
+  future_developer_skill_belief: Product and user judgment
+  gender_identity: Self-described
+  highest_education: Master's
+  human_help_boundary_for_ai_coding: Rarely needs human help
+  ind_technology: Some exposure
+  intent: Decide
+  lang_english: Conversational
+  life_stage: Student
+  lifex_education_journey: Returned as adult
+  lifex_faith_journey: Still searching
+  lifex_formative_decade: 1990s
+  lifex_languages_lifetime: One
+  lifex_parenting_journey: Young children
+  lifex_relationship_history: Widowed
+  lstyle_frugality: Spender
+  lstyle_shopping_style: Impulse buyer
+  lstyle_work_schedule: Freelance
+  mft_care_harm: Low
+  mft_fairness_cheating: Very high
+  need_for_cognition: High
+  peeve_unexplained_jargon: Neutral
+  pref_city_vs_nature: Prefers nature
+  pref_detail_brief_vs_full: Brief-leaning
+  pref_early_vs_late: Late adopter
+  pref_indoor_vs_outdoor: Either
+  pref_logic_vs_intuition: Balanced
+  pref_quality_vs_quantity: Balanced
+  pref_save_vs_spend: Balanced
+  pref_speed_vs_accuracy: Speed-leaning
+  pref_stability_vs_change: Craves stability
+  primary_language: Japanese
+  prior_context: Cold start
+  query_complexity: Ambiguous / underspecified
+  region: East Asia
+  religiosity: Spiritual
+  risk_tolerance: Cautious
+  safety_sensitivity: Sensitive personal
+  schwartz_value_achievement: Very low
+  schwartz_value_benevolence: Average
+  schwartz_value_conformity: Average
+  schwartz_value_hedonism: Very high
+  schwartz_value_self_direction: Low
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: Very high
+  sdt_need_competence: Very high
+  seniority: Lead / Principal
+  skill_empathy: Master
+  skill_fact_checking: Advanced
+  socioeconomic_band: Low income
+  tech_savviness: Cautious adopter
+  tone_expected: Warm / empathetic
+  tool_chatgpt: Tried it
+  topic_activism: Neutral
+  topic_environment: Indifferent
+  topic_history: Averse
+  topic_mindfulness: Averse
+  topic_pets: Neutral
+  topic_philosophy: Passionate
+  topic_productivity: Indifferent
+  topic_religion: Interested
+  topic_science: Averse
+  topic_self_improvement: Interested
+  topic_spirituality: Indifferent
+  topic_sustainability: Neutral
+  topic_technology: Passionate
+  topic_travel: Interested
+  topic_volunteering: Averse
+  trait_adaptability: Moderate
+  trait_capacity_for_love: Absent
+  trait_discipline: Strong
+  trait_empathy: Signature
+  trait_fairness: Signature
+  trait_honesty: Moderate
+  trait_kindness: Signature
+  trait_open_mindedness: Strong
+  trait_perspective: Absent
+  trait_prudence: Moderate
+  trait_self_regulation: Slight
+  trait_social_intelligence: Signature
+  val_equality: Important
+  val_helping_others: Core value
+  val_integrity_honesty: Moderate
+  val_justice_fairness: Minor
+  val_knowledge_truth: Moderate
+  val_personal_growth: Minor
+  val_sustainability: Core value
+  val_tradition: Minor
+  values_priority: Security
+  years_experience: 3-5

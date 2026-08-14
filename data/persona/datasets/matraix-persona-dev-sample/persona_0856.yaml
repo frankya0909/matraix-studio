@@ -1,0 +1,190 @@
+persona_id: 0856
+version: '1.0'
+source: synthetic
+display_name: Petra Jansen
+dimensions:
+  age_bracket: 13-17
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Plans partial AI use
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Plans mostly AI use
+  att_ai: Opposed
+  att_data_privacy: Enthusiast
+  att_higher_education: Enthusiast
+  att_new_technology: Skeptical
+  att_privacy_vs_security: Opposed
+  bfi2_domain_agreeableness: Low
+  bfi2_facet_respectfulness: High
+  bfi2_facet_responsibility: Average
+  bfi2_facet_trust: Very high
+  big5_morality: Average
+  big5_trust: Very low
+  coding_agent_failure_tolerance: Very low tolerance
+  coding_agent_usage_frequency: Daily
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_learning_source: Documentation / tutorials
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Daily
+  coding_tool_ai_capability_importance: High
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Not a concern
+  cog_abstraction: Very concrete
+  cog_ambiguity_tolerance: Moderate
+  cog_assertiveness: Very high
+  cog_attention_span: Long
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_confidence_calibration: Overconfident
+  cog_conflict_approach: Avoidant
+  cog_curiosity: Moderate
+  cog_decision_speed: Snap decisions
+  cog_detail_orientation: Very high
+  cog_directness: Indirect
+  cog_emoji_use: Never
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: Moderate
+  cog_feedback_receptiveness: Very high
+  cog_formality: Very formal
+  cog_humor: Dry
+  cog_learning_pace: Deliberate
+  cog_open_mindedness: Very high
+  cog_optimism: Low
+  cog_patience: Very high
+  cog_perfectionism: Very high
+  cog_politeness: Rude
+  cog_precision_of_language: Average
+  cog_question_asking: Rarely asks
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Low
+  cog_storytelling: Low
+  cog_use_of_jargon: Avoids jargon
+  cog_verbosity: Wordy
+  cult_argentina: Visited
+  cult_australia: Native
+  cult_bangladesh: Studied
+  cult_brazil: Unfamiliar
+  cult_canada: Unfamiliar
+  cult_china: Unfamiliar
+  cult_egypt: Studied
+  cult_ethiopia: Visited
+  cult_france: Visited
+  cult_germany: Visited
+  cult_greece: Visited
+  cult_india: Visited
+  cult_indonesia: Studied
+  cult_iran: Visited
+  cult_israel: Studied
+  cult_italy: Studied
+  cult_japan: Lived there
+  cult_kenya: Visited
+  cult_malaysia: Unfamiliar
+  cult_mexico: Lived there
+  cult_netherlands: Visited
+  cult_new_zealand: Native
+  cult_nigeria: Lived there
+  cult_pakistan: Visited
+  cult_philippines: Unfamiliar
+  cult_poland: Visited
+  cult_portugal: Unfamiliar
+  cult_russia: Native
+  cult_saudi_arabia: Visited
+  cult_singapore: Native
+  cult_south_africa: Lived there
+  cult_south_korea: Visited
+  cult_spain: Visited
+  cult_sweden: Visited
+  cult_thailand: Studied
+  cult_turkey: Visited
+  cult_uae: Visited
+  cult_united_kingdom: Native
+  cult_united_states: Unfamiliar
+  cult_vietnam: Unfamiliar
+  cultural_background: Mixed / diaspora
+  demo_employment_status: Unemployed
+  demo_ethnicity_broad: Black / African
+  demo_generation: Gen Alpha
+  demo_home_language: Bilingual home
+  demo_marital_status: Engaged
+  demo_relationship_length: 15+ years
+  demo_religion_affiliation: Buddhist
+  device_context: Mobile, on-the-go
+  domain: Education
+  dominant_trait: High conscientiousness
+  english_proficiency: Basic (A1-A2)
+  expertise_gap: Novice asking expert
+  fam_deep_learning: Expert
+  fam_ethics: Expert
+  fam_machine_learning: Familiar
+  fam_philosophy: Familiar
+  future_developer_skill_belief: Security and privacy judgment
+  gender_identity: Woman
+  highest_education: Vocational / cert
+  human_help_boundary_for_ai_coding: When comparing approaches
+  ind_technology: None
+  intent: Debug / troubleshoot
+  lang_english: Conversational
+  life_stage: Empty nester
+  lifex_cultural_exposure: Lived across cultures
+  lifex_education_journey: Advanced degrees
+  lifex_faith_journey: Returned to faith
+  lifex_formative_decade: 1990s
+  lifex_languages_lifetime: Polyglot
+  lifex_relationship_history: Limited
+  peeve_unexplained_jargon: Fine
+  pref_detail_brief_vs_full: Every detail
+  pref_early_vs_late: Bleeding edge
+  pref_quality_vs_quantity: Quantity-leaning
+  pref_speed_vs_accuracy: Accuracy-leaning
+  primary_language: Arabic
+  prior_context: Returning user
+  query_complexity: Open-ended creative
+  region: Latin America
+  register: Formal / standard
+  religiosity: Observant
+  risk_tolerance: Balanced
+  safety_sensitivity: Sensitive personal
+  seniority: Retired
+  socioeconomic_band: High income
+  tech_savviness: Avoidant
+  tone_expected: Warm / empathetic
+  tool_chatgpt: Regular
+  topic_mindfulness: Neutral
+  topic_philosophy: Passionate
+  topic_religion: Passionate
+  topic_self_improvement: Indifferent
+  topic_technology: Passionate
+  trait_adaptability: Strong
+  trait_ambition: Absent
+  trait_capacity_for_love: Absent
+  trait_creativity: Slight
+  trait_curiosity: Strong
+  trait_discipline: Strong
+  trait_empathy: Signature
+  trait_fairness: Strong
+  trait_honesty: Slight
+  trait_hope_optimism: Strong
+  trait_humility: Strong
+  trait_kindness: Slight
+  trait_love_of_learning: Slight
+  trait_open_mindedness: Signature
+  trait_perseverance: Signature
+  trait_perspective: Slight
+  trait_prudence: Absent
+  trait_self_regulation: Signature
+  trait_social_intelligence: Moderate
+  trait_spirituality: Absent
+  trait_teamwork: Strong
+  trait_zest: Signature
+  trust_level: Verifying
+  val_integrity_honesty: Important
+  val_knowledge_truth: Important
+  values_priority: Community
+  years_experience: 20+

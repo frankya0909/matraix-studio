@@ -1,0 +1,185 @@
+persona_id: 0329
+version: '1.0'
+source: synthetic
+display_name: Noah Williams
+dimensions:
+  age_bracket: 25-34
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Does not plan AI use
+  ai_task_search_answers: Currently partially AI-assisted
+  ai_task_testing: Plans partial AI use
+  att_ai: Neutral
+  att_higher_education: Neutral
+  att_new_technology: Neutral
+  bfi2_domain_agreeableness: Very high
+  bfi2_domain_conscientiousness: Very high
+  bfi2_facet_compassion: Very high
+  bfi2_facet_respectfulness: High
+  bfi2_facet_responsibility: Very high
+  big5_altruism: High
+  big5_cooperation: Average
+  big5_dutifulness: Very low
+  big5_friendliness: High
+  big5_morality: High
+  big5_self_efficacy: Very low
+  big5_sympathy: Very high
+  coding_agent_adoption_barrier: Accuracy / reliability concerns
+  coding_agent_autonomy_preference: Autonomous execution
+  coding_agent_context_sharing_comfort: Shares selected files only
+  coding_agent_control_expectation: Read-only assistance preferred
+  coding_agent_explanation_preference: Minimal explanation unless asked
+  coding_agent_failure_tolerance: Moderate tolerance for prototypes
+  coding_agent_memory_preference: Wants explicit opt-in memory
+  coding_agent_security_expectation: Security review only for sensitive areas
+  coding_agent_usage_frequency: No plans
+  coding_agent_workflow_impact: Negative / slowdown
+  coding_ai_complexity_comfort: Comfortable with bounded complex tasks
+  coding_ai_learning_source: Not learning AI tooling
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_ai_capability_importance: Low
+  coding_tool_ethics_blocker: Hard blocker
+  coding_tool_reliability_latency_importance: Low
+  coding_tool_security_privacy_blocker: Major concern
+  cog_abstraction: Concrete
+  cog_ambiguity_tolerance: Low
+  cog_assertiveness: High
+  cog_attention_span: Very short
+  cog_big_picture_vs_detail: Big-picture only
+  cog_confidence_calibration: Underconfident
+  cog_conflict_approach: Avoidant
+  cog_curiosity: High
+  cog_decision_speed: Agonizes
+  cog_detail_orientation: Moderate
+  cog_directness: Blunt
+  cog_emoji_use: Rare
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: Moderate
+  cog_feedback_receptiveness: Moderate
+  cog_formality: Casual
+  cog_humor: Serious
+  cog_learning_pace: Very fast
+  cog_open_mindedness: Low
+  cog_optimism: Moderate
+  cog_patience: High
+  cog_perfectionism: Low
+  cog_politeness: Brusque
+  cog_precision_of_language: Precise
+  cog_question_asking: Rarely asks
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Low
+  cog_storytelling: Very high
+  cog_use_of_jargon: Heavy
+  cog_verbosity: Terse
+  cult_united_kingdom: Lived there
+  cultural_background: Middle Eastern
+  demo_children_count: None
+  demo_employment_status: Homemaker
+  demo_ethnicity_broad: Pacific Islander
+  demo_generation: Gen Z
+  demo_home_language: Same as primary
+  demo_marital_status: Widowed
+  demo_parental_status: Parent of minors
+  demo_relationship_length: Not in one
+  demo_religion_affiliation: Folk / traditional
+  domain: Finance & Economics
+  dominant_trait: High conscientiousness
+  english_proficiency: Native
+  expertise_gap: Expert testing the system
+  fam_deep_learning: Proficient
+  fam_ethics: Aware
+  fam_machine_learning: Expert
+  fam_natural_language_processing: Proficient
+  future_developer_skill_belief: Ethical judgment
+  gender_identity: Self-described
+  highest_education: Vocational / cert
+  human_help_boundary_for_ai_coding: When trust is low
+  ind_technology: Experienced
+  intent: Debug / troubleshoot
+  interpersonal_communion_warmth: High
+  lang_english: Basic
+  life_stage: Mid-life
+  lifex_adversity_level: Sheltered
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Traditional track
+  lifex_entrepreneurship_history: Considered it
+  lifex_faith_journey: Lifelong faith
+  lifex_formative_decade: 2010s
+  lifex_geographic_mobility: Moved internationally
+  lifex_immigration_generation: Third+ generation
+  lifex_languages_lifetime: One
+  lifex_parenting_journey: Grown children
+  lifex_relationship_history: Long-term partnership
+  lifex_service_history: Public office
+  lifex_travel_breadth: Well-traveled
+  lifex_turning_point: No single one
+  lstyle_work_schedule: Freelance
+  major_life_events: None notable
+  mft_care_harm: Very high
+  need_for_cognition: Low
+  peeve_condescension: Annoys
+  peeve_typos: Annoys
+  peeve_unexplained_jargon: Annoys
+  pref_competition_vs_collab: Balanced
+  pref_detail_brief_vs_full: Just the gist
+  pref_early_vs_late: Laggard
+  pref_logic_vs_intuition: Pure intuition
+  pref_novelty_vs_familiarity: Always novel
+  pref_quality_vs_quantity: Balanced
+  pref_speed_vs_accuracy: Accuracy first
+  pref_stability_vs_change: Balanced
+  primary_language: Hindi
+  prior_context: Cold start
+  query_complexity: Open-ended creative
+  region: Oceania
+  register: Technical jargon
+  religiosity: Spiritual
+  risk_tolerance: Risk-seeking
+  safety_sensitivity: High-stakes (medical/legal/financial)
+  schwartz_value_benevolence: Average
+  schwartz_value_security: High
+  schwartz_value_self_direction: Very high
+  schwartz_value_universalism: High
+  sdt_need_autonomy: Low
+  sdt_need_relatedness: Average
+  seniority: Founder
+  skill_empathy: Beginner
+  skill_fact_checking: Intermediate
+  socioeconomic_band: Low income
+  tech_savviness: Digital native
+  tone_expected: Detailed
+  tool_chatgpt: Never used
+  tool_claude: Regular
+  topic_mindfulness: Passionate
+  topic_productivity: Averse
+  topic_religion: Neutral
+  topic_self_improvement: Indifferent
+  topic_sustainability: Averse
+  topic_technology: Neutral
+  topic_volunteering: Neutral
+  trait_curiosity: Absent
+  trait_empathy: Moderate
+  trait_generosity: Absent
+  trait_kindness: Moderate
+  trait_love_of_learning: Slight
+  trait_open_mindedness: Strong
+  val_community: Important
+  val_helping_others: Important
+  val_independence: Minor
+  val_integrity_honesty: Irrelevant
+  val_knowledge_truth: Important
+  val_order_structure: Moderate
+  val_personal_freedom: Minor
+  val_security_stability: Important
+  val_spirituality_faith: Minor
+  values_priority: Novelty
+  years_experience: 11-20

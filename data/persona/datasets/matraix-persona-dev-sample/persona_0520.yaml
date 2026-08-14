@@ -1,0 +1,55 @@
+persona_id: '0520'
+version: '1.0'
+source: synthetic
+display_name: Mei Lin Tan
+dimensions:
+  academic_field: Law
+  age_bracket: 55-64
+  att_ai: Skeptical
+  codebase_onboarding_style: Experiments by changing code
+  coding_agent_adoption_barrier: No barrier
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Never used
+  company_size: Enterprise (5k+)
+  debugging_strategy: Add logging / instrumentation
+  demo_employment_status: Homemaker
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Learning to code
+  dev_role_archetype: Data / ML developer
+  domain: Media & Journalism
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High agreeableness
+  fam_compilers: Proficient
+  fam_databases: Aware
+  fam_devops: Proficient
+  fam_operating_systems: Aware
+  gender_identity: Self-described
+  highest_education: Bachelor's
+  ind_technology: Veteran
+  lang_english: Fluent
+  life_stage: Student
+  lifex_education_journey: Vocational / trade
+  lstyle_commute_mode: Public transit
+  lstyle_device_ecosystem: Mixed
+  lstyle_primary_messenger: WeChat
+  pref_early_vs_late: Laggard
+  pref_team_vs_solo: Mixed
+  prog_sql: Familiar
+  region: East Asia
+  risk_tolerance: Risk-tolerant
+  role_function: Product
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Weekly reference
+  tool_chatgpt: Power user
+  tool_jetbrains_ides: Power user
+  tool_jira: Tried it
+  tool_notion: Never used
+  tool_python: Power user
+  tool_slack: Tried it
+  tool_zoom: Tried it
+  trait_love_of_learning: Absent
+  values_priority: Security
+  years_experience: 0-2

@@ -1,0 +1,64 @@
+persona_id: 0696
+version: '1.0'
+source: synthetic
+display_name: Wei Zhang
+dimensions:
+  age_bracket: 5-12
+  att_ai: Neutral
+  att_new_technology: Skeptical
+  att_open_source: Enthusiast
+  code_dependencies_approach: Balance of libraries and custom
+  code_modularity_preference: Monolithic / simple structure
+  code_type_system_orientation: No strong preference
+  codebase_onboarding_style: Reads architecture / docs first
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  demo_employment_status: Self-employed
+  demo_generation: Gen Z
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Professional developer
+  dev_role_archetype: Front-end developer
+  domain: Agriculture
+  domain_characteristics: Practitioner
+  dominant_trait: High openness
+  fam_cloud_infrastructure: Aware
+  fam_computer_networking: Expert
+  fam_databases: Aware
+  fam_devops: Proficient
+  fam_operating_systems: Familiar
+  gender_identity: Self-described
+  highest_education: No formal
+  ind_technology: Experienced
+  lang_english: Native
+  life_stage: Student
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Dropped out
+  lifex_formative_decade: 2010s
+  prog_javascript: Expert
+  region: North America
+  risk_tolerance: Risk-seeking
+  role_function: Design
+  skill_coding: Advanced
+  skill_public_speaking: Intermediate
+  skill_writing: Intermediate
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Multiple times daily
+  tech_savviness: Cautious adopter
+  tool_aws: Power user
+  tool_azure: Tried it
+  tool_chatgpt: Power user
+  tool_jetbrains_ides: Occasional
+  tool_jira: Occasional
+  tool_kubernetes: Occasional
+  tool_microsoft_teams: Tried it
+  tool_notion: Power user
+  tool_vs_code: Never used
+  tool_zoom: Power user
+  trait_adaptability: Moderate
+  trait_love_of_learning: Slight
+  values_priority: Security
+  years_experience: 11-20

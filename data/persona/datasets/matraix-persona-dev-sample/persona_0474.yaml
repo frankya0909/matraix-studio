@@ -1,0 +1,55 @@
+persona_id: '0474'
+version: '1.0'
+source: synthetic
+display_name: Rohan Kapoor
+dimensions:
+  age_bracket: 25-34
+  att_online_reviews: Positive
+  demo_children_count: 1 child
+  demo_generation: Gen Alpha
+  demo_parental_status: Grandparent
+  domain: Public Sector
+  domain_characteristics: Educator
+  dominant_trait: High neuroticism
+  economic_motivation: Premium-seeking
+  fam_textiles: Aware
+  gender_identity: Woman
+  health_dietary_restriction: Religious
+  life_stage: Retirement
+  lifex_adversity_level: Ongoing hardship
+  lifex_parenting_journey: Teenagers
+  lstyle_diet_type: Vegan
+  major_life_events: Health journey
+  region: Western Europe
+  risk_tolerance: Cautious
+  skill_cooking: Intermediate
+  skill_critical_thinking: Beginner
+  skill_empathy: Advanced
+  skill_research: Master
+  skill_storytelling: Master
+  skill_writing: Beginner
+  socioeconomic_band: Lower-middle
+  sport_swimming: Play
+  topic_fitness: Indifferent
+  topic_interior_design: Neutral
+  topic_spirituality: Neutral
+  trait_adaptability: Signature
+  trait_ambition: Strong
+  trait_bravery: Strong
+  trait_creativity: Strong
+  trait_curiosity: Slight
+  trait_forgiveness: Signature
+  trait_hope_optimism: Absent
+  trait_humility: Signature
+  trait_kindness: Slight
+  trait_love_of_learning: Absent
+  trait_loyalty: Absent
+  trait_perseverance: Absent
+  trait_playfulness: Slight
+  trait_self_regulation: Strong
+  trait_spirituality: Strong
+  trust_level: Skeptical
+  val_creativity_self_expression: Moderate
+  val_family: Important
+  val_health: Core value
+  values_priority: Achievement

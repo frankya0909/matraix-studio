@@ -1,0 +1,180 @@
+persona_id: '0661'
+version: '1.0'
+source: synthetic
+display_name: Ethan Brooks
+dimensions:
+  acad_creative_writing: Indifferent
+  age_bracket: 35-44
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_search_answers: Currently mostly AI-assisted
+  att_ai: Positive
+  att_higher_education: Neutral
+  att_new_technology: Enthusiast
+  att_organized_religion: Positive
+  bfi2_domain_agreeableness: Low
+  bfi2_domain_conscientiousness: Very high
+  bfi2_domain_negative_emotionality: Very low
+  bfi2_domain_open_mindedness: Low
+  bfi2_facet_aesthetic_sensitivity: Low
+  bfi2_facet_anxiety: Very high
+  bfi2_facet_compassion: Very low
+  bfi2_facet_creative_imagination: Very high
+  bfi2_facet_depression: High
+  bfi2_facet_emotional_volatility: Average
+  bfi2_facet_intellectual_curiosity: Low
+  bfi2_facet_respectfulness: Low
+  bfi2_facet_responsibility: Very high
+  bfi2_facet_trust: Average
+  big5_altruism: Very low
+  big5_anxiety: Low
+  big5_cheerfulness: High
+  big5_cooperation: Low
+  big5_depression: Very high
+  big5_dutifulness: Very high
+  big5_emotionality: Very low
+  big5_friendliness: Low
+  big5_imagination: Average
+  big5_intellect: Low
+  big5_morality: High
+  big5_self_efficacy: Low
+  big5_sympathy: Average
+  big5_trust: Very high
+  big5_vulnerability: Average
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_complexity_comfort: Comfortable delegating complex tasks
+  coding_ai_job_threat_perception: No perceived threat
+  coding_ai_learning_source: Self-experimentation
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_ai_capability_importance: Moderate
+  coding_tool_alternative_sensitivity: Moderate concern
+  coding_tool_ethics_blocker: Major concern
+  coding_tool_reliability_latency_importance: Moderate
+  coding_tool_security_privacy_blocker: Major concern
+  cog_ambiguity_tolerance: Very high
+  cog_assertiveness: Very high
+  cog_attention_span: Very short
+  cog_confidence_calibration: Confident
+  cog_conflict_approach: Accommodating
+  cog_curiosity: High
+  cog_decision_speed: Agonizes
+  cog_detail_orientation: High
+  cog_directness: Indirect
+  cog_emoji_use: Moderate
+  cog_emotional_expressiveness: Low
+  cog_empathy_expression: High
+  cog_feedback_receptiveness: Low
+  cog_formality: Casual
+  cog_learning_pace: Fast
+  cog_optimism: Low
+  cog_patience: Low
+  cog_perfectionism: Very high
+  cog_politeness: Brusque
+  cog_precision_of_language: Precise
+  cog_question_asking: Asks constantly
+  cog_risk_framing: Balanced
+  cog_skepticism: Very high
+  cog_storytelling: High
+  cog_use_of_jargon: Avoids jargon
+  cog_verbosity: Balanced
+  cultural_background: Middle Eastern
+  demo_employment_status: Homemaker
+  demo_ethnicity_broad: East Asian
+  demo_marital_status: Widowed
+  demo_religion_affiliation: Muslim
+  device_context: Accessibility tool
+  domain: Agriculture
+  dominant_trait: Balanced
+  emotional_state: Frustrated
+  english_proficiency: Intermediate (B1-B2)
+  expertise_gap: Novice asking expert
+  fam_deep_learning: Proficient
+  fam_machine_learning: Aware
+  fam_natural_language_processing: Familiar
+  fam_philosophy: Proficient
+  fam_psychology: Proficient
+  fam_religious_studies: Proficient
+  fam_theology: Aware
+  future_developer_skill_belief: Product and user judgment
+  gender_identity: Woman
+  health_mental_health: Struggling
+  health_stress_level: Moderate
+  highest_education: Some college
+  human_help_boundary_for_ai_coding: When security / ethics matter
+  intent: Vent / support
+  interpersonal_agency_dominance: Very low
+  interpersonal_communion_warmth: Low
+  lang_english: Basic
+  life_stage: Mid-life
+  lifex_adversity_level: Overcame major hardship
+  lifex_career_path_shape: Entrepreneurial
+  lifex_cultural_exposure: Lived across cultures
+  lifex_education_journey: Dropped out
+  lifex_faith_journey: Returned to faith
+  lifex_formative_decade: 1980s
+  lifex_immigration_generation: First-generation immigrant
+  lifex_languages_lifetime: One
+  lifex_parenting_journey: Grown children
+  lifex_relationship_history: Limited
+  major_life_events: None notable
+  need_for_cognition: Average
+  pref_competition_vs_collab: Highly collaborative
+  pref_detail_brief_vs_full: Just the gist
+  pref_early_vs_late: Bleeding edge
+  pref_quality_vs_quantity: Quality-leaning
+  pref_speed_vs_accuracy: Balanced
+  pref_stability_vs_change: Stability-leaning
+  prior_context: Cold start
+  query_complexity: Adversarial
+  region: Latin America
+  religiosity: Observant
+  risk_tolerance: Risk-averse
+  safety_sensitivity: High-stakes (medical/legal/financial)
+  schwartz_value_achievement: Low
+  schwartz_value_benevolence: Very low
+  schwartz_value_conformity: Very low
+  schwartz_value_hedonism: Very high
+  schwartz_value_security: Very high
+  schwartz_value_self_direction: Low
+  schwartz_value_stimulation: High
+  schwartz_value_tradition: Average
+  schwartz_value_universalism: Average
+  sdt_need_autonomy: Very high
+  sdt_need_competence: Low
+  sdt_need_relatedness: Very high
+  seniority: Senior
+  skill_active_listening: Beginner
+  skill_empathy: Intermediate
+  skill_fact_checking: Advanced
+  socioeconomic_band: Lower-middle
+  tech_savviness: Avoidant
+  tone_expected: Playful
+  tool_chatgpt: Power user
+  tool_claude: Occasional
+  topic_languages: Neutral
+  topic_mindfulness: Neutral
+  topic_productivity: Averse
+  topic_religion: Passionate
+  topic_self_improvement: Passionate
+  topic_spirituality: Averse
+  topic_technology: Interested
+  trait_bravery: Signature
+  trait_creativity: Moderate
+  trait_empathy: Slight
+  trait_honesty: Moderate
+  trait_kindness: Moderate
+  trait_open_mindedness: Slight
+  trait_resilience: Signature
+  trait_self_regulation: Signature
+  val_community: Irrelevant
+  val_creativity_self_expression: Moderate
+  val_fun_enjoyment: Core value
+  val_health: Important
+  val_integrity_honesty: Important
+  val_knowledge_truth: Moderate
+  val_personal_growth: Important
+  val_security_stability: Important
+  val_spirituality_faith: Moderate
+  values_priority: Autonomy
+  years_experience: 0-2

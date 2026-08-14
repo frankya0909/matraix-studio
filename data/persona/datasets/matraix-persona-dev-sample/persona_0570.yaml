@@ -1,0 +1,85 @@
+persona_id: '0570'
+version: '1.0'
+source: synthetic
+display_name: Noah Williams
+dimensions:
+  age_bracket: 13-17
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Currently mostly AI-assisted
+  ai_task_refactoring: Plans partial AI use
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Plans mostly AI use
+  att_ai: Enthusiast
+  att_new_technology: Positive
+  att_online_reviews: Opposed
+  att_open_source: Neutral
+  code_abstraction_level: Concrete problem-specific solutions
+  code_dependencies_approach: Balance of libraries and custom
+  code_performance_priority: Readability-first then optimize if needed
+  code_refactoring_frequency: Refactor when necessary
+  code_structure_preference: Mixed paradigm
+  code_type_system_orientation: Type annotations only for boundaries
+  coding_agent_usage_frequency: Weekly
+  coding_ai_usage_frequency: Weekly
+  cog_detail_orientation: High
+  cog_reading_vs_watching: No preference
+  company_size: Public sector
+  demo_employment_status: Part-time
+  demo_generation: Gen X
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Back-end developer
+  developer_help_seeking_preference: Experiment / debug first
+  domain: Skilled Trades
+  dominant_trait: Balanced
+  fam_cloud_infrastructure: Familiar
+  fam_databases: Expert
+  fam_devops: Proficient
+  gender_identity: Non-binary
+  highest_education: Secondary
+  ind_healthcare: Experienced
+  interpersonal_communion_warmth: Very low
+  life_stage: Student
+  lifex_education_journey: Dropped out
+  lstyle_commute_mode: Car
+  lstyle_device_ecosystem: Android/Google
+  need_for_closure: High
+  pref_speed_vs_accuracy: Accuracy-leaning
+  pref_team_vs_solo: Mixed
+  prog_javascript: Expert
+  prog_sql: Proficient
+  region: North America
+  risk_tolerance: Risk-tolerant
+  role_function: Research
+  schwartz_value_achievement: Average
+  schwartz_value_security: Very high
+  sdt_need_autonomy: Very high
+  sdt_need_relatedness: Average
+  skill_coding: Master
+  skill_critical_thinking: Intermediate
+  skill_debugging: Beginner
+  skill_logical_reasoning: Beginner
+  skill_prioritization: Advanced
+  skill_problem_solving: Beginner
+  skill_research: Beginner
+  skill_system_design: Intermediate
+  skill_time_management: Beginner
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Does not participate
+  stackoverflow_usage_pattern: Never used
+  tool_azure: Never used
+  tool_microsoft_teams: Never used
+  tool_slack: Never used
+  tool_sql: Regular
+  tool_vs_code: Power user
+  trait_love_of_learning: Strong
+  values_priority: Novelty
+  years_experience: 3-5

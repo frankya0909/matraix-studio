@@ -1,0 +1,72 @@
+persona_id: '0541'
+version: '1.0'
+source: synthetic
+display_name: Omar Khalil
+dimensions:
+  age_bracket: 35-44
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_learning_concepts: Plans partial AI use
+  att_ai: Skeptical
+  att_open_source: Enthusiast
+  code_comment_style: No comments
+  code_dependencies_approach: Prefer custom implementations
+  code_function_length: Large functions (100+ lines)
+  code_modularity_preference: Moderately modular
+  code_type_system_orientation: Strong static typing preference
+  coding_agent_usage_frequency: Weekly
+  coding_agent_workflow_impact: Major productivity increase
+  coding_ai_learning_source: Not learning AI tooling
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Daily
+  coding_tool_ai_capability_importance: Critical
+  coding_tool_reliability_latency_importance: Low
+  cog_learning_pace: Fast
+  company_size: NGO
+  debugging_strategy: Reproduce first
+  demo_employment_status: Full-time
+  demo_generation: Boomer
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Front-end developer
+  domain: Business & Management
+  dominant_trait: Balanced
+  fam_cloud_infrastructure: Familiar
+  fam_databases: Aware
+  fam_devops: Aware
+  fam_operating_systems: Proficient
+  gender_identity: Self-described
+  highest_education: Secondary
+  ind_technology: Some exposure
+  lang_english: Native
+  life_stage: Early career
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Largely self-taught
+  open_source_activity_level: Maintainer / core contributor
+  peeve_being_interrupted: Fine
+  prog_javascript: Proficient
+  prog_typescript: Expert
+  region: North America
+  risk_tolerance: Cautious
+  role_function: Marketing
+  skill_coding: Advanced
+  skill_mentoring: Advanced
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Does not participate
+  stackoverflow_usage_pattern: Multiple times daily
+  tech_savviness: Comfortable
+  tool_chatgpt: Occasional
+  tool_docker: Regular
+  tool_google_cloud: Tried it
+  tool_microsoft_teams: Never used
+  tool_slack: Never used
+  tool_terraform: Never used
+  tool_trello: Occasional
+  topic_productivity: Averse
+  topic_self_improvement: Averse
+  trait_love_of_learning: Signature
+  val_knowledge_truth: Minor
+  val_personal_growth: Minor
+  values_priority: Autonomy
+  years_experience: 20+

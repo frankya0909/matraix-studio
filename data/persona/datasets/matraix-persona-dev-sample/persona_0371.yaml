@@ -1,0 +1,73 @@
+persona_id: '0371'
+version: '1.0'
+source: synthetic
+display_name: Clara Müller
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_testing: Plans mostly AI use
+  att_ai: Opposed
+  att_new_technology: Skeptical
+  att_open_source: Enthusiast
+  code_comment_style: Sparse inline comments
+  code_dependencies_approach: Dependency minimalist
+  codebase_onboarding_style: Traces execution paths
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Very favorable
+  cog_big_picture_vs_detail: Big-picture
+  cog_reading_vs_watching: Prefers video
+  company_size: Academia
+  debugging_strategy: Trial-and-error
+  demo_employment_status: Self-employed
+  demo_generation: Millennial
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Game developer
+  domain: Natural Sciences
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Familiar
+  fam_databases: Expert
+  fam_devops: Familiar
+  fam_operating_systems: Proficient
+  gender_identity: Self-described
+  highest_education: Secondary
+  ind_technology: Some exposure
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Largely self-taught
+  lstyle_device_ecosystem: Android/Google
+  lstyle_primary_messenger: WeChat
+  need_for_closure: Low
+  open_source_activity_level: Watcher / fork-only user
+  peeve_being_interrupted: Fine
+  pref_team_vs_solo: Team-leaning
+  region: Latin America
+  risk_tolerance: Risk-seeking
+  role_function: Product
+  skill_code_review: Intermediate
+  skill_coding: Master
+  skill_debugging: Advanced
+  skill_problem_solving: Master
+  skill_research: Intermediate
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Weekly reference
+  tech_savviness: Cautious adopter
+  tool_chatgpt: Never used
+  tool_github_copilot: Power user
+  tool_zoom: Regular
+  topic_productivity: Averse
+  topic_self_improvement: Neutral
+  trait_adaptability: Moderate
+  trait_curiosity: Strong
+  trait_love_of_learning: Slight
+  values_priority: Autonomy
+  years_experience: 6-10

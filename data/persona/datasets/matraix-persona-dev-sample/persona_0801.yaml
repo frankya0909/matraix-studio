@@ -1,0 +1,180 @@
+persona_id: 0801
+version: '1.0'
+source: synthetic
+display_name: Amina Diallo
+dimensions:
+  acad_creative_writing: Indifferent
+  age_bracket: 13-17
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_search_answers: Plans partial AI use
+  att_ai: Opposed
+  att_higher_education: Neutral
+  att_new_technology: Neutral
+  att_organized_religion: Opposed
+  bfi2_domain_agreeableness: Low
+  bfi2_domain_conscientiousness: Very high
+  bfi2_domain_negative_emotionality: Very high
+  bfi2_domain_open_mindedness: High
+  bfi2_facet_aesthetic_sensitivity: Very high
+  bfi2_facet_anxiety: High
+  bfi2_facet_compassion: Very low
+  bfi2_facet_creative_imagination: Low
+  bfi2_facet_depression: Low
+  bfi2_facet_emotional_volatility: Low
+  bfi2_facet_intellectual_curiosity: Average
+  bfi2_facet_respectfulness: Very high
+  bfi2_facet_responsibility: Average
+  bfi2_facet_trust: Average
+  big5_altruism: Average
+  big5_anxiety: Very low
+  big5_cheerfulness: Low
+  big5_cooperation: Very high
+  big5_depression: High
+  big5_dutifulness: High
+  big5_emotionality: High
+  big5_friendliness: Low
+  big5_imagination: Low
+  big5_intellect: High
+  big5_morality: Average
+  big5_self_efficacy: High
+  big5_sympathy: Low
+  big5_trust: Very low
+  big5_vulnerability: Low
+  coding_agent_usage_frequency: Not yet but interested
+  coding_ai_complexity_comfort: Comfortable with bounded complex tasks
+  coding_ai_job_threat_perception: No perceived threat
+  coding_ai_learning_source: Self-experimentation
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Weekly
+  coding_tool_ai_capability_importance: High
+  coding_tool_alternative_sensitivity: Hard blocker
+  coding_tool_ethics_blocker: Not a concern
+  coding_tool_reliability_latency_importance: Low
+  coding_tool_security_privacy_blocker: Not a concern
+  cog_ambiguity_tolerance: Moderate
+  cog_assertiveness: Low
+  cog_attention_span: Average
+  cog_confidence_calibration: Underconfident
+  cog_conflict_approach: Accommodating
+  cog_curiosity: High
+  cog_decision_speed: Agonizes
+  cog_detail_orientation: Moderate
+  cog_directness: Direct
+  cog_emoji_use: Never
+  cog_emotional_expressiveness: Moderate
+  cog_empathy_expression: Low
+  cog_feedback_receptiveness: Moderate
+  cog_formality: Very formal
+  cog_learning_pace: Slow
+  cog_optimism: Moderate
+  cog_patience: High
+  cog_perfectionism: Very high
+  cog_politeness: Polite
+  cog_precision_of_language: Loose
+  cog_question_asking: Asks constantly
+  cog_risk_framing: Threat-focused
+  cog_skepticism: Low
+  cog_storytelling: High
+  cog_use_of_jargon: Heavy
+  cog_verbosity: Balanced
+  cultural_background: Latin
+  demo_employment_status: Homemaker
+  demo_ethnicity_broad: Southeast Asian
+  demo_marital_status: Single
+  demo_religion_affiliation: Folk / traditional
+  device_context: Low-bandwidth
+  domain: Social Sciences
+  dominant_trait: High openness
+  emotional_state: Excited
+  english_proficiency: Fluent (C1-C2)
+  expertise_gap: Novice asking expert
+  fam_deep_learning: Aware
+  fam_machine_learning: Proficient
+  fam_natural_language_processing: Aware
+  fam_philosophy: Aware
+  fam_psychology: Familiar
+  fam_religious_studies: Aware
+  fam_theology: Familiar
+  future_developer_skill_belief: Product and user judgment
+  gender_identity: Man
+  health_mental_health: Stable
+  health_stress_level: Low
+  highest_education: Secondary
+  human_help_boundary_for_ai_coding: When learning deeply
+  intent: Get task done
+  interpersonal_agency_dominance: Low
+  interpersonal_communion_warmth: Average
+  lang_english: Native
+  life_stage: Parent of young kids
+  lifex_adversity_level: Overcame major hardship
+  lifex_career_path_shape: Entrepreneurial
+  lifex_cultural_exposure: Monocultural
+  lifex_education_journey: Largely self-taught
+  lifex_faith_journey: Lifelong faith
+  lifex_formative_decade: 1990s
+  lifex_immigration_generation: Native multi-generational
+  lifex_languages_lifetime: Three
+  lifex_parenting_journey: Grown children
+  lifex_relationship_history: Widowed
+  major_life_events: None notable
+  need_for_cognition: Low
+  pref_competition_vs_collab: Competitive
+  pref_detail_brief_vs_full: Just the gist
+  pref_early_vs_late: Late adopter
+  pref_quality_vs_quantity: Quality first
+  pref_speed_vs_accuracy: Speed first
+  pref_stability_vs_change: Balanced
+  prior_context: Returning user
+  query_complexity: Open-ended creative
+  region: MENA
+  religiosity: Spiritual
+  risk_tolerance: Balanced
+  safety_sensitivity: Benign
+  schwartz_value_achievement: Very low
+  schwartz_value_benevolence: Very low
+  schwartz_value_conformity: Very high
+  schwartz_value_hedonism: High
+  schwartz_value_security: High
+  schwartz_value_self_direction: Very high
+  schwartz_value_stimulation: High
+  schwartz_value_tradition: High
+  schwartz_value_universalism: Average
+  sdt_need_autonomy: Low
+  sdt_need_competence: Very low
+  sdt_need_relatedness: Very high
+  seniority: VP
+  skill_active_listening: Master
+  skill_empathy: Intermediate
+  skill_fact_checking: Master
+  socioeconomic_band: Middle
+  tech_savviness: Reluctant
+  tone_expected: Warm / empathetic
+  tool_chatgpt: Power user
+  tool_claude: Tried it
+  topic_languages: Passionate
+  topic_mindfulness: Neutral
+  topic_productivity: Neutral
+  topic_religion: Interested
+  topic_self_improvement: Passionate
+  topic_spirituality: Neutral
+  topic_technology: Neutral
+  trait_bravery: Absent
+  trait_creativity: Absent
+  trait_empathy: Slight
+  trait_honesty: Absent
+  trait_kindness: Moderate
+  trait_open_mindedness: Moderate
+  trait_resilience: Signature
+  trait_self_regulation: Slight
+  val_community: Important
+  val_creativity_self_expression: Core value
+  val_fun_enjoyment: Moderate
+  val_health: Core value
+  val_integrity_honesty: Minor
+  val_knowledge_truth: Core value
+  val_personal_growth: Important
+  val_security_stability: Moderate
+  val_spirituality_faith: Moderate
+  values_priority: Novelty
+  years_experience: 0-2

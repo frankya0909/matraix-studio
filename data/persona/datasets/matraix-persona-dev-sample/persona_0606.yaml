@@ -1,0 +1,55 @@
+persona_id: '0606'
+version: '1.0'
+source: synthetic
+display_name: Aiko Nakamura
+dimensions:
+  age_bracket: 45-54
+  att_online_reviews: Skeptical
+  demo_children_count: Adult children
+  demo_generation: Boomer
+  demo_parental_status: Not a parent
+  domain: Law & Policy
+  domain_characteristics: Student
+  dominant_trait: High conscientiousness
+  economic_motivation: Premium-seeking
+  fam_textiles: Aware
+  gender_identity: Man
+  health_dietary_restriction: Religious
+  life_stage: Career change
+  lifex_adversity_level: Minor setbacks
+  lifex_parenting_journey: Raising grandchildren
+  lstyle_diet_type: Pescatarian
+  major_life_events: Health journey
+  region: Sub-Saharan Africa
+  risk_tolerance: Risk-seeking
+  skill_cooking: Master
+  skill_critical_thinking: Advanced
+  skill_empathy: Master
+  skill_research: Advanced
+  skill_storytelling: Advanced
+  skill_writing: Beginner
+  socioeconomic_band: High income
+  sport_swimming: Play
+  topic_fitness: Indifferent
+  topic_interior_design: Neutral
+  topic_spirituality: Indifferent
+  trait_adaptability: Moderate
+  trait_ambition: Absent
+  trait_bravery: Signature
+  trait_creativity: Signature
+  trait_curiosity: Strong
+  trait_forgiveness: Strong
+  trait_hope_optimism: Moderate
+  trait_humility: Moderate
+  trait_kindness: Absent
+  trait_love_of_learning: Moderate
+  trait_loyalty: Signature
+  trait_perseverance: Moderate
+  trait_playfulness: Strong
+  trait_self_regulation: Absent
+  trait_spirituality: Signature
+  trust_level: Trusting
+  val_creativity_self_expression: Core value
+  val_family: Moderate
+  val_health: Minor
+  values_priority: Autonomy

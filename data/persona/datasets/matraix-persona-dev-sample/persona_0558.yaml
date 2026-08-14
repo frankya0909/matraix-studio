@@ -1,0 +1,55 @@
+persona_id: 0558
+version: '1.0'
+source: synthetic
+display_name: Wei Zhang
+dimensions:
+  academic_field: Medicine
+  age_bracket: 5-12
+  att_ai: Positive
+  codebase_onboarding_style: Starts from tests
+  coding_agent_adoption_barrier: Accuracy / reliability concerns
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Tried but not active
+  company_size: SMB (50-500)
+  debugging_strategy: Add logging / instrumentation
+  demo_employment_status: Gig / freelance
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Data / ML developer
+  domain: Arts & Humanities
+  domain_characteristics: Practitioner
+  dominant_trait: High neuroticism
+  fam_compilers: Expert
+  fam_databases: Proficient
+  fam_devops: Familiar
+  fam_operating_systems: Aware
+  gender_identity: Non-binary
+  highest_education: Bachelor's
+  ind_technology: Some exposure
+  lang_english: Basic
+  life_stage: Empty nester
+  lifex_education_journey: Returned as adult
+  lstyle_commute_mode: Car
+  lstyle_device_ecosystem: Mixed
+  lstyle_primary_messenger: Messenger
+  pref_early_vs_late: Laggard
+  pref_team_vs_solo: Solo-leaning
+  prog_sql: Expert
+  region: Western Europe
+  risk_tolerance: Risk-seeking
+  role_function: Executive
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Does not participate
+  stackoverflow_usage_pattern: Rare use
+  tool_chatgpt: Tried it
+  tool_jetbrains_ides: Occasional
+  tool_jira: Never used
+  tool_notion: Never used
+  tool_python: Never used
+  tool_slack: Never used
+  tool_zoom: Occasional
+  trait_love_of_learning: Slight
+  values_priority: Community
+  years_experience: 20+

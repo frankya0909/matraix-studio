@@ -1,0 +1,67 @@
+persona_id: 0348
+version: '1.0'
+source: synthetic
+display_name: Li Wei Chen
+dimensions:
+  age_bracket: 65-74
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Plans partial AI use
+  ai_task_testing: Currently mostly AI-assisted
+  att_new_technology: Enthusiast
+  att_online_reviews: Skeptical
+  codebase_onboarding_style: Starts from tests
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  debugging_strategy: Read code / traces first
+  demo_employment_status: Unemployed
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Full-stack developer
+  domain: Public Sector
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: Proficient
+  fam_compilers: Expert
+  fam_computer_graphics: Proficient
+  fam_databases: Expert
+  gender_identity: Woman
+  highest_education: Postdoc
+  lang_english: Conversational
+  life_stage: Career change
+  lifex_career_path_shape: Pivoted once
+  lifex_education_journey: Vocational / trade
+  lstyle_commute_mode: Rideshare
+  lstyle_device_ecosystem: Windows
+  pref_speed_vs_accuracy: Speed-leaning
+  prog_c: Expert
+  prog_javascript: Proficient
+  prog_python: Proficient
+  prog_rust: Proficient
+  region: Eastern Europe
+  risk_tolerance: Cautious
+  role_function: Finance
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tool_chatgpt: Occasional
+  tool_jetbrains_ides: Never used
+  tool_python: Power user
+  tool_r: Never used
+  tool_sql: Never used
+  tool_vs_code: Tried it
+  topic_productivity: Averse
+  topic_self_improvement: Interested
+  trait_adaptability: Signature
+  trait_love_of_learning: Absent
+  val_achievement: Moderate
+  val_independence: Moderate
+  val_knowledge_truth: Moderate
+  val_personal_growth: Irrelevant
+  values_priority: Tradition
+  years_experience: 11-20

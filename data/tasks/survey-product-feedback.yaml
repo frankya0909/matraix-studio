@@ -1,0 +1,71 @@
+task_id: survey-product-feedback
+name: 产品反馈调研（FocusLoop 家庭日历）
+env: survey
+description: 让不同人群对"FocusLoop"家庭日历产品概念打分并提出反馈，评估产品概念的接受度分布。
+instruction: 阅读产品简介后，以你自己的真实视角完成问卷。
+
+questionnaire:
+  id: product_feedback_v1
+  title: FocusLoop 家庭日历产品反馈
+  description: |
+    FocusLoop 是一款家庭日历应用：自动同步家人的日程，并用 AI 把零散消息
+    （"周六奶奶来吃饭"）转成日历事件，支持语音录入与多设备提醒。
+  questions:
+    - id: q_impression
+      prompt: 你对这个产品的第一印象如何？
+      type: likert
+      construct: 产品印象
+      options:
+        - {id: very_negative, label: 非常差}
+        - {id: negative, label: 比较差}
+        - {id: neutral, label: 一般}
+        - {id: positive, label: 比较好}
+        - {id: very_positive, label: 非常好}
+    - id: q_willingness
+      prompt: 你有多大意愿试用这款产品？
+      type: single_choice
+      construct: 试用意愿
+      options:
+        - {id: definitely_no, label: 完全不想}
+        - {id: probably_no, label: 可能不会}
+        - {id: maybe, label: 看情况}
+        - {id: probably_yes, label: 可能会试}
+        - {id: definitely_yes, label: 一定会试}
+    - id: q_price
+      prompt: 若月费 30 元，你觉得这个价格如何？
+      type: single_choice
+      construct: 价格敏感度
+      options:
+        - {id: too_expensive, label: 太贵了}
+        - {id: slightly_high, label: 偏贵}
+        - {id: fair, label: 合理}
+        - {id: cheap, label: 便宜}
+    - id: q_concerns
+      prompt: 你最担心的方面是什么？（可多选）
+      type: multi_choice
+      construct: 顾虑
+      options:
+        - {id: privacy, label: 家人隐私}
+        - {id: complexity, label: 操作复杂}
+        - {id: accuracy, label: AI 识别不准}
+        - {id: useless, label: 用不上}
+        - {id: cost, label: 费用}
+    - id: q_freetext
+      prompt: 一句话说说你希望它改进或增加什么？
+      type: free_text
+      construct: 开放式反馈
+
+persona_strategy:
+  filters:
+    age_bracket: ["25-34", "35-44", "45-54"]
+  sampling:
+    mode: stratified
+    fields: [age_bracket]
+    sample_size: 8
+    seed: 42
+
+rubric:
+  weights:
+    adherence: 0.4
+    completeness: 0.3
+    quality: 0.3

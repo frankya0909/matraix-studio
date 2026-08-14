@@ -1,0 +1,84 @@
+persona_id: 0429
+version: '1.0'
+source: synthetic
+display_name: Marco Rossi
+dimensions:
+  age_bracket: 5-12
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Plans mostly AI use
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_refactoring: Does not plan AI use
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Plans partial AI use
+  att_ai: Skeptical
+  att_rapid_change: Enthusiast
+  code_error_handling: Silent failure tolerance
+  codebase_onboarding_style: Asks teammates / AI for map
+  coding_agent_failure_tolerance: Low tolerance with easy rollback
+  coding_agent_usage_frequency: No plans
+  coding_agent_workflow_impact: Moderate productivity increase
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  cog_learning_pace: Deliberate
+  cog_question_asking: Asks constantly
+  demo_employment_status: Part-time
+  demo_generation: Gen Alpha
+  demo_household_income: $200k+
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Student / learner
+  developer_help_seeking_preference: Ask teammates first
+  domain: Hospitality
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High neuroticism
+  emotional_state: Excited
+  fam_cloud_infrastructure: Expert
+  fam_data_science: Aware
+  fam_databases: Proficient
+  fam_machine_learning: Proficient
+  fam_operating_systems: Expert
+  gender_identity: Woman
+  highest_education: Associate's
+  ind_technology: Some exposure
+  institution_tier: Online / bootcamp
+  life_stage: Empty nester
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Largely self-taught
+  lstyle_commute_mode: Walk
+  pref_speed_vs_accuracy: Accuracy first
+  pref_team_vs_solo: Strongly solo
+  prog_bash: Expert
+  prog_python: Expert
+  region: East Asia
+  risk_tolerance: Cautious
+  role_function: Finance
+  skill_coding: Intermediate
+  skill_data_analysis: Advanced
+  skill_problem_solving: Beginner
+  skill_research: Master
+  socioeconomic_band: Middle
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  subject_specialty: Cardiology
+  tool_jira: Occasional
+  tool_microsoft_teams: Never used
+  tool_python: Power user
+  topic_productivity: Neutral
+  topic_self_improvement: Passionate
+  trait_adaptability: Signature
+  trait_love_of_learning: Absent
+  val_achievement: Minor
+  val_independence: Important
+  val_knowledge_truth: Moderate
+  val_personal_growth: Moderate
+  values_priority: Security
+  years_experience: 3-5

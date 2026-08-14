@@ -1,0 +1,89 @@
+persona_id: '0460'
+version: '1.0'
+source: synthetic
+display_name: Wei Zhang
+dimensions:
+  age_bracket: 5-12
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_data_generation_analytics: Does not plan AI use
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Currently partially AI-assisted
+  att_ai: Opposed
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_usage_frequency: Weekly
+  coding_ai_learning_source: Peers / mentors
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Actively avoids
+  cog_detail_orientation: Moderate
+  cog_reading_vs_watching: Prefers video
+  company_size: SMB (50-500)
+  demo_employment_status: Homemaker
+  demo_generation: Millennial
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Student developer
+  dev_role_archetype: Product / UX technical role
+  dev_toolchain_complexity: Moderate multi-tool workflow
+  developer_help_seeking_preference: Ask AI first
+  domain: Public Sector
+  domain_characteristics: Practitioner
+  dominant_trait: High neuroticism
+  emotional_state: Frustrated
+  fam_cloud_infrastructure: Aware
+  fam_compilers: Proficient
+  fam_cybersecurity: Aware
+  fam_databases: Proficient
+  fam_devops: Aware
+  fam_machine_learning: Familiar
+  fam_operating_systems: Proficient
+  gender_identity: Non-binary
+  highest_education: No formal
+  ind_technology: Experienced
+  life_stage: Student
+  lifex_education_journey: Dropped out
+  lstyle_commute_mode: Walk
+  lstyle_device_ecosystem: Apple
+  pref_speed_vs_accuracy: Speed first
+  prog_bash: Proficient
+  prog_javascript: Familiar
+  prog_powershell: Expert
+  prog_sql: Expert
+  prog_typescript: Familiar
+  region: Eastern Europe
+  risk_tolerance: Risk-seeking
+  role_function: HR
+  skill_code_review: Advanced
+  skill_coding: Advanced
+  skill_critical_thinking: Beginner
+  skill_debugging: Beginner
+  skill_logical_reasoning: Beginner
+  skill_problem_solving: Beginner
+  skill_research: Advanced
+  skill_system_design: Intermediate
+  skill_writing: Beginner
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Rare use
+  tech_savviness: Digital native
+  tool_azure: Never used
+  tool_docker: Never used
+  tool_jira: Power user
+  tool_kubernetes: Tried it
+  tool_microsoft_teams: Occasional
+  tool_sql: Occasional
+  tool_vs_code: Occasional
+  trait_adaptability: Absent
+  trait_love_of_learning: Strong
+  val_achievement: Moderate
+  val_independence: Important
+  val_knowledge_truth: Irrelevant
+  values_priority: Achievement
+  years_experience: 11-20

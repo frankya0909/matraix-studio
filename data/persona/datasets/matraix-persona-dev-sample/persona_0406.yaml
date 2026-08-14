@@ -1,0 +1,102 @@
+persona_id: '0406'
+version: '1.0'
+source: synthetic
+display_name: Omar Khalil
+dimensions:
+  age_bracket: 13-17
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Does not plan AI use
+  ai_task_search_answers: Currently partially AI-assisted
+  ai_task_testing: Plans mostly AI use
+  att_ai: Positive
+  att_open_source: Positive
+  coding_agent_adoption_barrier: Security / privacy / compliance
+  coding_agent_failure_tolerance: Does not use agents
+  coding_agent_security_expectation: Requires strict security review
+  coding_agent_usage_frequency: Experimental only
+  coding_agent_workflow_impact: Small targeted improvement
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_job_threat_perception: Unsure / mixed
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_ai_capability_importance: High
+  coding_tool_alternative_sensitivity: Not a concern
+  coding_tool_api_completeness_importance: Moderate
+  coding_tool_ethics_blocker: Not a concern
+  coding_tool_obsolescence_blocker: Major concern
+  coding_tool_open_source_importance: High
+  coding_tool_reliability_latency_importance: Not a factor
+  coding_tool_security_privacy_blocker: Major concern
+  cog_learning_pace: Deliberate
+  decision_style: Consensus-driven
+  demo_employment_status: Homemaker
+  demo_generation: Boomer
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Professional developer
+  dev_role_archetype: Student / learner
+  dev_toolchain_complexity: Highly fragmented toolchain
+  domain: Engineering
+  dominant_trait: High agreeableness
+  dospert_ethical_risk_tolerance: Very low
+  emotional_state: Calm
+  fam_cloud_infrastructure: Aware
+  fam_devops: Expert
+  fam_machine_learning: Expert
+  fam_operating_systems: Expert
+  future_developer_skill_belief: Security and privacy judgment
+  gender_identity: Man
+  highest_education: Master's
+  human_help_boundary_for_ai_coding: When security / ethics matter
+  ind_technology: Experienced
+  life_stage: Early career
+  lifex_career_path_shape: Pivoted once
+  lifex_education_journey: Vocational / trade
+  lifex_formative_decade: 2020s
+  lstyle_device_ecosystem: Windows
+  mft_liberty_oppression: Average
+  pref_speed_vs_accuracy: Balanced
+  pref_stability_vs_change: Balanced
+  pref_team_vs_solo: Strongly solo
+  region: Southeast Asia
+  risk_tolerance: Risk-tolerant
+  role_function: Operations
+  schwartz_value_security: Low
+  sdt_need_competence: Average
+  skill_system_design: Intermediate
+  skill_technical_writing: Master
+  skill_writing: Master
+  socioeconomic_band: Middle
+  stackoverflow_participation_style: Does not participate
+  stackoverflow_usage_pattern: Weekly reference
+  tech_savviness: Digital native
+  tool_asana: Regular
+  tool_chatgpt: Regular
+  tool_jetbrains_ides: Never used
+  tool_jira: Tried it
+  tool_linux_cli: Occasional
+  tool_notion: Regular
+  tool_python: Power user
+  topic_productivity: Passionate
+  topic_self_improvement: Interested
+  trait_adaptability: Signature
+  trait_curiosity: Signature
+  trait_prudence: Slight
+  trait_self_regulation: Moderate
+  trust_level: Trusting
+  val_achievement: Moderate
+  val_community: Core value
+  val_independence: Irrelevant
+  val_personal_growth: Irrelevant
+  val_recognition: Moderate
+  val_security_stability: Irrelevant
+  values_priority: Autonomy
+  years_experience: 0-2

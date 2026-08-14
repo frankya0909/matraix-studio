@@ -1,0 +1,87 @@
+persona_id: '0562'
+version: '1.0'
+source: synthetic
+display_name: Priya Sharma
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Plans partial AI use
+  ai_task_data_generation_analytics: Does not plan AI use
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Skeptical
+  att_new_technology: Neutral
+  att_open_source: Enthusiast
+  codebase_onboarding_style: Asks teammates / AI for map
+  coding_agent_tool_integration_preference: IDE-integrated
+  coding_agent_usage_frequency: Experimental only
+  coding_agent_workflow_impact: Moderate productivity increase
+  coding_ai_complexity_comfort: Comfortable with bounded complex tasks
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_alternative_sensitivity: Major concern
+  coding_tool_obsolescence_blocker: Not a concern
+  coding_tool_open_source_importance: Not a factor
+  coding_tool_security_privacy_blocker: Hard blocker
+  company_size: Enterprise (5k+)
+  demo_employment_status: Student
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Data / ML developer
+  dev_toolchain_complexity: Large integrated toolchain
+  domain: Manufacturing
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: Familiar
+  fam_computer_networking: Aware
+  fam_databases: Proficient
+  fam_devops: Familiar
+  fam_machine_learning: Familiar
+  fam_operating_systems: Familiar
+  future_developer_skill_belief: Communication and collaboration
+  gender_identity: Man
+  highest_education: Doctorate
+  lang_english: Conversational
+  learning_style: Kinesthetic
+  life_stage: Empty nester
+  lifex_career_path_shape: Multiple pivots
+  lstyle_device_ecosystem: Android/Google
+  need_for_cognition: Low
+  pref_speed_vs_accuracy: Accuracy first
+  prog_typescript: None
+  region: MENA
+  risk_tolerance: Risk-seeking
+  role_function: Operations
+  sdt_need_autonomy: Average
+  sdt_need_competence: Very high
+  sdt_need_relatedness: Average
+  skill_time_management: Master
+  socioeconomic_band: High income
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tech_savviness: Comfortable
+  tool_chatgpt: Occasional
+  tool_github_copilot: Regular
+  tool_jetbrains_ides: Occasional
+  tool_jira: Tried it
+  tool_microsoft_teams: Tried it
+  tool_python: Power user
+  tool_trello: Occasional
+  tool_vs_code: Never used
+  tool_zoom: Occasional
+  topic_productivity: Neutral
+  topic_self_improvement: Passionate
+  topic_technology: Passionate
+  trait_adaptability: Strong
+  trait_curiosity: Signature
+  trait_love_of_learning: Slight
+  val_knowledge_truth: Important
+  val_personal_growth: Minor
+  values_priority: Novelty
+  years_experience: 6-10

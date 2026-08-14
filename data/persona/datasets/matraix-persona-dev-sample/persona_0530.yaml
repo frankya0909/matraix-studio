@@ -1,0 +1,92 @@
+persona_id: '0530'
+version: '1.0'
+source: synthetic
+display_name: Alex Rivera
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_search_answers: Plans mostly AI use
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Opposed
+  code_dependencies_approach: Lean on libraries (minimal custom code)
+  code_error_handling: Minimal error handling
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_adoption_barrier: Security / privacy / compliance
+  coding_agent_autonomy_preference: Autonomous execution
+  coding_agent_control_expectation: Requires explicit approval before edits
+  coding_agent_security_expectation: Not a priority
+  coding_agent_usage_frequency: No plans
+  coding_agent_workflow_impact: Major productivity increase
+  coding_ai_complexity_comfort: Comfortable with bounded complex tasks
+  coding_ai_job_threat_perception: No perceived threat
+  coding_ai_learning_source: Online courses / videos
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_ai_capability_importance: Critical
+  coding_tool_alternative_sensitivity: Minor concern
+  coding_tool_api_completeness_importance: Critical
+  coding_tool_ethics_blocker: Major concern
+  coding_tool_obsolescence_blocker: Minor concern
+  coding_tool_open_source_importance: Low
+  coding_tool_reliability_latency_importance: Moderate
+  coding_tool_security_privacy_blocker: Moderate concern
+  cog_curiosity: Very high
+  cog_skepticism: High
+  debugging_strategy: Search / ask externally
+  demo_employment_status: Student
+  demo_generation: Gen X
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Student developer
+  dev_role_archetype: Other developer
+  dev_toolchain_complexity: Moderate multi-tool workflow
+  domain: Public Sector
+  domain_characteristics: Practitioner
+  dominant_trait: High conscientiousness
+  emotional_state: Excited
+  fam_databases: Expert
+  fam_machine_learning: Familiar
+  fam_product_management: Expert
+  fam_supply_chain: Aware
+  gender_identity: Non-binary
+  highest_education: Master's
+  human_help_boundary_for_ai_coding: Rarely needs human help
+  ind_travel_tourism: Veteran
+  life_stage: Career change
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Largely self-taught
+  lstyle_commute_mode: Remote
+  lstyle_device_ecosystem: Linux
+  need_for_closure: Very high
+  pref_early_vs_late: Late adopter
+  pref_speed_vs_accuracy: Accuracy first
+  prog_sql: Familiar
+  prog_typescript: Expert
+  region: Western Europe
+  risk_tolerance: Risk-seeking
+  role_function: Product
+  seniority: C-suite
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Comments / discusses
+  tech_savviness: Reluctant
+  tool_chatgpt: Never used
+  tool_jira: Power user
+  trait_adaptability: Signature
+  trait_love_of_learning: Absent
+  trust_level: Hostile
+  val_independence: Important
+  val_knowledge_truth: Moderate
+  val_personal_growth: Important
+  val_privacy: Core value
+  val_security_stability: Moderate
+  values_priority: Achievement
+  years_experience: 20+

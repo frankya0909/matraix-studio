@@ -1,0 +1,67 @@
+persona_id: '0651'
+version: '1.0'
+source: synthetic
+display_name: Sienna Carter
+dimensions:
+  age_bracket: 18-24
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Does not plan AI use
+  ai_task_testing: Currently mostly AI-assisted
+  att_new_technology: Neutral
+  att_online_reviews: Positive
+  codebase_onboarding_style: Asks teammates / AI for map
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Tried but not active
+  debugging_strategy: Reproduce first
+  demo_employment_status: Student
+  dev_professional_status: Professional developer
+  dev_role_archetype: Engineering manager / lead
+  domain: Hospitality
+  domain_characteristics: Practitioner
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: Proficient
+  fam_compilers: Proficient
+  fam_computer_graphics: Expert
+  fam_databases: Expert
+  gender_identity: Non-binary
+  highest_education: Associate's
+  lang_english: Native
+  life_stage: Empty nester
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Dropped out
+  lstyle_commute_mode: Car
+  lstyle_device_ecosystem: Windows
+  pref_speed_vs_accuracy: Accuracy-leaning
+  prog_c: Proficient
+  prog_javascript: Expert
+  prog_python: Proficient
+  prog_rust: Proficient
+  region: Oceania
+  risk_tolerance: Risk-seeking
+  role_function: Clinical
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Asks questions
+  stackoverflow_usage_pattern: Weekly reference
+  tool_chatgpt: Occasional
+  tool_jetbrains_ides: Regular
+  tool_python: Occasional
+  tool_r: Regular
+  tool_sql: Never used
+  tool_vs_code: Power user
+  topic_productivity: Neutral
+  topic_self_improvement: Passionate
+  trait_adaptability: Slight
+  trait_love_of_learning: Moderate
+  val_achievement: Irrelevant
+  val_independence: Minor
+  val_knowledge_truth: Moderate
+  val_personal_growth: Minor
+  values_priority: Security
+  years_experience: 6-10

@@ -1,0 +1,71 @@
+persona_id: 0829
+version: '1.0'
+source: synthetic
+display_name: Elena Popescu
+dimensions:
+  age_bracket: Under 5
+  att_ai: Positive
+  att_new_technology: Skeptical
+  att_open_source: Positive
+  code_function_length: Medium functions (30-100 lines)
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_usage_frequency: Weekly
+  coding_ai_job_threat_perception: Serious threat concern
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Never used
+  cog_reading_vs_watching: No preference
+  company_size: SMB (50-500)
+  demo_employment_status: Part-time
+  demo_generation: Gen Z
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Mobile developer
+  domain: Public Sector
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High openness
+  dospert_ethical_risk_tolerance: Average
+  emotional_state: Curious
+  fam_cloud_infrastructure: Proficient
+  fam_databases: Expert
+  fam_devops: Proficient
+  fam_operating_systems: Expert
+  gender_identity: Non-binary
+  highest_education: Postdoc
+  human_help_boundary_for_ai_coding: Rarely needs human help
+  ind_retail: Some exposure
+  lang_english: Fluent
+  learning_style: Kinesthetic
+  life_stage: Early career
+  lifex_career_path_shape: Pivoted once
+  lifex_education_journey: Largely self-taught
+  lstyle_commute_mode: Car
+  mft_care_harm: Low
+  mft_fairness_cheating: Very high
+  mft_liberty_oppression: Average
+  open_source_activity_level: No coding activity
+  pref_speed_vs_accuracy: Speed-leaning
+  region: Latin America
+  risk_tolerance: Balanced
+  role_function: Engineering
+  schwartz_value_achievement: Average
+  schwartz_value_self_direction: Very low
+  sdt_need_autonomy: Average
+  sdt_need_competence: Average
+  sdt_need_relatedness: Very low
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Asks questions
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tool_chatgpt: Occasional
+  tool_jira: Never used
+  tool_microsoft_teams: Power user
+  tool_notion: Tried it
+  tool_python: Never used
+  tool_slack: Tried it
+  trait_adaptability: Absent
+  trait_teamwork: Absent
+  val_achievement: Moderate
+  val_community: Irrelevant
+  val_knowledge_truth: Important
+  values_priority: Novelty
+  years_experience: 3-5

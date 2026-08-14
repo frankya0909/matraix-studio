@@ -1,0 +1,27 @@
+# Render 部署配置（render.com）—— 使用仓库根 Dockerfile
+services:
+  - type: web
+    name: matraix-studio
+    runtime: docker
+    repo: https://github.com/<your-org>/matraix-studio.git
+    plan: standard
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    disk:
+      name: matraix-data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_BASE_URL
+        sync: false
+      - key: LLM_MODEL
+        value: gpt-4o-mini
+      - key: LANGSMITH_API_KEY
+        sync: false
+      - key: LANGSMITH_PROJECT
+        value: matraix-studio
+      - key: MATRAIX_PORT
+        value: "8765"

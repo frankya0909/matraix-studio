@@ -1,0 +1,73 @@
+persona_id: '0270'
+version: '1.0'
+source: synthetic
+display_name: Rohan Kapoor
+dimensions:
+  age_bracket: 5-12
+  bfi2_domain_conscientiousness: Very low
+  bfi2_facet_emotional_volatility: High
+  bfi2_facet_energy_level: High
+  bfi2_facet_organization: Low
+  bfi2_facet_productiveness: Average
+  bfi2_facet_responsibility: Average
+  bfi2_facet_trust: Very low
+  big5_activity_level: Very low
+  big5_adventurousness: High
+  big5_anxiety: Very low
+  big5_cautiousness: Average
+  big5_dutifulness: Very high
+  big5_excitement_seeking: Low
+  big5_immoderation: Very low
+  big5_orderliness: Average
+  big5_self_discipline: High
+  big5_self_efficacy: Very low
+  big5_trust: Very low
+  cult_united_states: Unfamiliar
+  decision_style: Consensus-driven
+  demo_disability_status: Multiple
+  demo_driver_status: Occasional driver
+  demo_employment_status: Full-time
+  domain: Social Sciences
+  dominant_trait: Balanced
+  gender_identity: Man
+  health_chronic_condition: Multiple
+  hob_kayaking: Curious
+  life_stage: Early career
+  lifex_adversity_level: Ongoing hardship
+  lifex_geographic_mobility: Serial relocator
+  lifex_health_journey: Major surgery / injury
+  lstyle_coffee_ritual: Tea instead
+  lstyle_commute_mode: Public transit
+  lstyle_exercise_freq: Daily
+  lstyle_pet_ownership: Other
+  lstyle_shopping_style: Impulse buyer
+  lstyle_travel_freq: A few trips/yr
+  major_life_events: Bereavement
+  need_for_closure: Very low
+  region: Southeast Asia
+  risk_tolerance: Cautious
+  schwartz_value_conformity: Very high
+  socioeconomic_band: Upper-middle
+  sport_cycling: Follow
+  time_pressure: No rush
+  topic_cars: Neutral
+  topic_coffee: Passionate
+  topic_cycling: Averse
+  topic_fitness: Passionate
+  topic_gaming: Averse
+  topic_home_improvement: Interested
+  topic_technology: Passionate
+  topic_travel: Passionate
+  topic_wine: Neutral
+  trait_empathy: Absent
+  trait_fairness: Slight
+  trait_gratitude: Absent
+  trait_humility: Strong
+  trait_loyalty: Moderate
+  trait_perseverance: Signature
+  trait_perspective: Slight
+  urbanicity: Small town
+  val_community: Important
+  val_creativity_self_expression: Core value
+  val_personal_growth: Moderate
+  values_priority: Novelty

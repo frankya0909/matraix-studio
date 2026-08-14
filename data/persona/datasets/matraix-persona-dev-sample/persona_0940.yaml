@@ -1,0 +1,196 @@
+persona_id: 0940
+version: '1.0'
+source: synthetic
+display_name: Sienna Carter
+dimensions:
+  acad_logic: Indifferent
+  acad_philosophy: Indifferent
+  acad_political_theory: Averse
+  age_bracket: 55-64
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_search_answers: Plans mostly AI use
+  att_ai: Positive
+  att_free_speech: Enthusiast
+  att_higher_education: Enthusiast
+  att_new_technology: Skeptical
+  bfi2_domain_agreeableness: Average
+  bfi2_domain_conscientiousness: Average
+  bfi2_domain_extraversion: Very low
+  bfi2_domain_negative_emotionality: Very high
+  bfi2_domain_open_mindedness: High
+  bfi2_facet_anxiety: Very low
+  bfi2_facet_compassion: Low
+  bfi2_facet_creative_imagination: Low
+  bfi2_facet_depression: Very low
+  bfi2_facet_emotional_volatility: High
+  bfi2_facet_intellectual_curiosity: Very high
+  bfi2_facet_respectfulness: Very low
+  bfi2_facet_responsibility: High
+  bfi2_facet_sociability: Very high
+  bfi2_facet_trust: Very low
+  big5_altruism: Very high
+  big5_anger: Very high
+  big5_anxiety: Very low
+  big5_cheerfulness: High
+  big5_cooperation: Low
+  big5_depression: Very high
+  big5_dutifulness: Low
+  big5_emotionality: Very low
+  big5_friendliness: High
+  big5_imagination: Low
+  big5_immoderation: Very low
+  big5_intellect: High
+  big5_liberalism: Average
+  big5_morality: Low
+  big5_self_efficacy: Very low
+  big5_sympathy: Very low
+  big5_trust: Low
+  big5_vulnerability: Low
+  coding_agent_usage_frequency: Daily
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Weekly
+  coding_tool_ai_capability_importance: Critical
+  coding_tool_alternative_sensitivity: Moderate concern
+  coding_tool_obsolescence_blocker: Not a concern
+  coding_tool_reliability_latency_importance: High
+  coding_tool_security_privacy_blocker: Moderate concern
+  cog_abstraction: Balanced
+  cog_ambiguity_tolerance: Moderate
+  cog_assertiveness: Very high
+  cog_attention_span: Long
+  cog_big_picture_vs_detail: Both
+  cog_confidence_calibration: Well-calibrated
+  cog_conflict_approach: Compromising
+  cog_curiosity: Moderate
+  cog_decision_speed: Balanced
+  cog_detail_orientation: Low
+  cog_directness: Direct
+  cog_emoji_use: Heavy
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: Very high
+  cog_feedback_receptiveness: Moderate
+  cog_formality: Very formal
+  cog_humor: Wholesome
+  cog_open_mindedness: Very high
+  cog_optimism: Very high
+  cog_patience: Moderate
+  cog_perfectionism: Moderate
+  cog_politeness: Polite
+  cog_precision_of_language: Vague
+  cog_question_asking: Sometimes
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Moderate
+  cog_use_of_jargon: Light
+  cog_verbosity: Concise
+  cult_new_zealand: Unfamiliar
+  cultural_background: South Asian
+  decision_style: Deliberative
+  demo_employment_status: Part-time
+  demo_ethnicity_broad: Indigenous
+  demo_generation: Gen Z
+  demo_home_language: Heritage language
+  demo_marital_status: Domestic partnership
+  demo_religion_affiliation: Buddhist
+  domain: Business & Management
+  dominant_trait: High conscientiousness
+  english_proficiency: Native
+  expertise_gap: Expert testing the system
+  fam_deep_learning: Proficient
+  fam_ethics: Aware
+  fam_linguistics: Aware
+  fam_machine_learning: Aware
+  fam_natural_language_processing: Aware
+  fam_philosophy: Proficient
+  fam_psychology: Proficient
+  future_developer_skill_belief: Product and user judgment
+  gender_identity: Man
+  highest_education: Doctorate
+  human_help_boundary_for_ai_coding: When comparing approaches
+  ind_technology: Some exposure
+  intent: Get task done
+  interpersonal_communion_warmth: High
+  lang_english: Basic
+  life_stage: Career change
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Traditional track
+  lifex_entrepreneurship_history: Exited a company
+  lifex_faith_journey: Always secular
+  lifex_formative_decade: 2020s
+  lifex_immigration_generation: Returnee / repatriate
+  lifex_languages_lifetime: Polyglot
+  lifex_relationship_history: Limited
+  mft_authority_subversion: Very high
+  mft_care_harm: Average
+  mft_fairness_cheating: Very low
+  mft_liberty_oppression: Very high
+  need_for_closure: High
+  need_for_cognition: Average
+  pref_detail_brief_vs_full: Every detail
+  pref_early_vs_late: Laggard
+  pref_logic_vs_intuition: Logic-leaning
+  pref_quality_vs_quantity: Balanced
+  pref_speed_vs_accuracy: Accuracy first
+  primary_language: Mandarin
+  prior_context: Returning user
+  query_complexity: Multi-step
+  region: MENA
+  register: Technical jargon
+  religiosity: Devout
+  risk_tolerance: Risk-averse
+  safety_sensitivity: Dual-use
+  schwartz_value_achievement: High
+  schwartz_value_benevolence: Very low
+  schwartz_value_conformity: Low
+  schwartz_value_security: Average
+  schwartz_value_self_direction: High
+  schwartz_value_stimulation: Average
+  schwartz_value_tradition: Very low
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: Low
+  sdt_need_competence: High
+  sdt_need_relatedness: Average
+  seniority: Director
+  skill_critical_thinking: Beginner
+  skill_empathy: Advanced
+  skill_fact_checking: Advanced
+  socioeconomic_band: Low income
+  tech_savviness: Comfortable
+  tone_expected: Playful
+  tool_chatgpt: Occasional
+  topic_mindfulness: Averse
+  topic_philosophy: Neutral
+  topic_productivity: Interested
+  topic_religion: Indifferent
+  topic_science: Averse
+  topic_self_improvement: Passionate
+  topic_technology: Passionate
+  topic_volunteering: Indifferent
+  trait_curiosity: Absent
+  trait_empathy: Absent
+  trait_fairness: Absent
+  trait_honesty: Moderate
+  trait_kindness: Absent
+  trait_love_of_learning: Signature
+  trait_open_mindedness: Absent
+  trait_social_intelligence: Slight
+  val_achievement: Minor
+  val_career_success: Moderate
+  val_community: Minor
+  val_creativity_self_expression: Moderate
+  val_equality: Irrelevant
+  val_family: Irrelevant
+  val_helping_others: Moderate
+  val_independence: Core value
+  val_integrity_honesty: Irrelevant
+  val_justice_fairness: Moderate
+  val_knowledge_truth: Important
+  val_order_structure: Moderate
+  val_personal_freedom: Moderate
+  val_personal_growth: Important
+  val_security_stability: Minor
+  val_spirituality_faith: Core value
+  val_tradition: Minor
+  values_priority: Achievement
+  years_experience: 20+

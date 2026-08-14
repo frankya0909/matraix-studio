@@ -1,0 +1,87 @@
+persona_id: '0546'
+version: '1.0'
+source: synthetic
+display_name: Mai Tran
+dimensions:
+  age_bracket: 13-17
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Plans mostly AI use
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Plans partial AI use
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Does not plan AI use
+  att_ai: Enthusiast
+  att_new_technology: Positive
+  att_open_source: Positive
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_agent_tool_integration_preference: GitHub / PR integrated
+  coding_agent_usage_frequency: Daily
+  coding_agent_workflow_impact: Moderate productivity increase
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_alternative_sensitivity: Major concern
+  coding_tool_obsolescence_blocker: Minor concern
+  coding_tool_open_source_importance: Critical
+  coding_tool_security_privacy_blocker: Not a concern
+  company_size: NGO
+  demo_employment_status: Gig / freelance
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Other developer
+  dev_toolchain_complexity: Highly fragmented toolchain
+  domain: Engineering
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: Aware
+  fam_computer_networking: Proficient
+  fam_databases: Aware
+  fam_devops: Expert
+  fam_machine_learning: Familiar
+  fam_operating_systems: Expert
+  future_developer_skill_belief: Systems understanding
+  gender_identity: Man
+  highest_education: Some college
+  lang_english: Conversational
+  learning_style: Kinesthetic
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Portfolio / patchwork
+  lstyle_device_ecosystem: Apple
+  need_for_cognition: Average
+  pref_speed_vs_accuracy: Accuracy-leaning
+  prog_typescript: None
+  region: Oceania
+  risk_tolerance: Balanced
+  role_function: Executive
+  sdt_need_autonomy: Low
+  sdt_need_competence: Low
+  sdt_need_relatedness: High
+  skill_time_management: Intermediate
+  socioeconomic_band: High income
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tech_savviness: Cautious adopter
+  tool_chatgpt: Never used
+  tool_github_copilot: Occasional
+  tool_jetbrains_ides: Tried it
+  tool_jira: Power user
+  tool_microsoft_teams: Occasional
+  tool_python: Tried it
+  tool_trello: Regular
+  tool_vs_code: Never used
+  tool_zoom: Power user
+  topic_productivity: Indifferent
+  topic_self_improvement: Passionate
+  topic_technology: Indifferent
+  trait_adaptability: Signature
+  trait_curiosity: Moderate
+  trait_love_of_learning: Slight
+  val_knowledge_truth: Minor
+  val_personal_growth: Moderate
+  values_priority: Achievement
+  years_experience: 20+

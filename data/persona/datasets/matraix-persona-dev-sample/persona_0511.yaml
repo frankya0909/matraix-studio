@@ -1,0 +1,89 @@
+persona_id: '0511'
+version: '1.0'
+source: synthetic
+display_name: Anika Das
+dimensions:
+  age_bracket: 5-12
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Plans partial AI use
+  ai_task_testing: Does not plan AI use
+  att_ai: Opposed
+  att_open_source: Enthusiast
+  code_comment_style: Extensive inline comments
+  codebase_onboarding_style: Reads architecture / docs first
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Actively avoids
+  debugging_strategy: Add logging / instrumentation
+  demo_employment_status: Part-time
+  demo_generation: Gen Z
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Learning to code
+  dev_role_archetype: Data / ML developer
+  domain: Skilled Trades
+  dominant_trait: Balanced
+  fam_cloud_infrastructure: Familiar
+  fam_data_science: Aware
+  fam_databases: Expert
+  fam_devops: Familiar
+  fam_machine_learning: Familiar
+  fam_operating_systems: Proficient
+  fam_statistics: Familiar
+  gender_identity: Man
+  highest_education: Vocational / cert
+  life_stage: Early career
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Traditional track
+  lstyle_commute_mode: Bike
+  lstyle_device_ecosystem: Mixed
+  need_for_cognition: Average
+  open_source_activity_level: Regular contributor
+  peeve_being_interrupted: Major peeve
+  prog_bash: Familiar
+  prog_lua: Proficient
+  prog_python: Familiar
+  prog_r: Familiar
+  prog_rust: Familiar
+  prog_sql: Familiar
+  region: Oceania
+  risk_tolerance: Balanced
+  role_function: Design
+  sdt_need_autonomy: Very low
+  sdt_need_competence: Very high
+  sdt_need_relatedness: High
+  skill_code_review: Advanced
+  skill_coding: Beginner
+  skill_data_analysis: Intermediate
+  skill_debugging: Beginner
+  skill_problem_solving: Intermediate
+  socioeconomic_band: Low income
+  stackoverflow_usage_pattern: Weekly reference
+  subject_specialty: Urban planning
+  tech_savviness: Reluctant
+  tool_aws: Tried it
+  tool_chatgpt: Tried it
+  tool_microsoft_teams: Tried it
+  tool_python: Regular
+  tool_r: Occasional
+  tool_slack: Occasional
+  tool_sql: Power user
+  tool_trello: Occasional
+  tool_vim: Regular
+  tool_zoom: Power user
+  topic_productivity: Interested
+  topic_self_improvement: Indifferent
+  trait_adaptability: Moderate
+  trait_curiosity: Moderate
+  trait_love_of_learning: Moderate
+  val_achievement: Core value
+  val_knowledge_truth: Minor
+  val_personal_growth: Irrelevant
+  values_priority: Novelty
+  years_experience: 6-10

@@ -1,0 +1,60 @@
+persona_id: 0832
+version: '1.0'
+source: synthetic
+display_name: Karim Nasser
+dimensions:
+  age_bracket: 75-84
+  att_consumerism: Skeptical
+  att_online_reviews: Neutral
+  att_social_media: Opposed
+  cog_abstraction: Very concrete
+  cog_ambiguity_tolerance: Very high
+  cog_assertiveness: Very high
+  cog_attention_span: Average
+  cog_big_picture_vs_detail: Detail
+  cog_confidence_calibration: Confident
+  cog_conflict_approach: Avoidant
+  cog_curiosity: Very high
+  cog_decision_speed: Snap decisions
+  cog_detail_orientation: High
+  cog_directness: Indirect
+  cog_emoji_use: Never
+  cog_emotional_expressiveness: Low
+  cog_empathy_expression: High
+  cog_feedback_receptiveness: Low
+  cog_formality: Formal
+  cog_humor: Wholesome
+  cog_numeracy_comfort: Very high
+  cog_open_mindedness: Moderate
+  cog_optimism: Low
+  cog_patience: Very high
+  cog_perfectionism: Very high
+  cog_politeness: Polite
+  cog_question_asking: Sometimes
+  cog_risk_framing: Balanced
+  cog_skepticism: High
+  cog_storytelling: High
+  cog_use_of_jargon: Avoids jargon
+  cog_verbosity: Rambling
+  cog_visual_vs_verbal: Verbal
+  decision_style: Directive
+  domain: Skilled Trades
+  dominant_trait: High conscientiousness
+  fam_aviation: Familiar
+  fam_photography: Proficient
+  gender_identity: Woman
+  life_stage: Career change
+  lstyle_primary_social: Facebook
+  need_for_closure: Low
+  region: Latin America
+  risk_tolerance: Risk-seeking
+  skill_diy_repair: Beginner
+  skill_logical_reasoning: Advanced
+  skill_problem_solving: Intermediate
+  skill_research: Intermediate
+  socioeconomic_band: Middle
+  sport_boxing: Play
+  topic_fitness: Indifferent
+  topic_sustainability: Interested
+  trust_level: Hostile
+  values_priority: Community

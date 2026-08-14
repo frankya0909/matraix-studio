@@ -1,0 +1,11 @@
+{
+  "$schema": "https://zeabur.com/schema.json",
+  "build": {
+    "type": "dockerfile",
+    "file": "Dockerfile"
+  },
+  "port": 8765,
+  "health_check": {
+    "path": "/api/health"
+  }
+}

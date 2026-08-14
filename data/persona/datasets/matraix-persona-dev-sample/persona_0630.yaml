@@ -1,0 +1,79 @@
+persona_id: '0630'
+version: '1.0'
+source: synthetic
+display_name: Tomas Horvat
+dimensions:
+  age_bracket: 25-34
+  att_ai: Opposed
+  att_new_technology: Positive
+  att_online_reviews: Neutral
+  code_comment_style: Sparse inline comments
+  code_observability_habit: Structured logging / metrics by default
+  code_refactoring_frequency: Never refactors
+  code_testing_approach: Comprehensive unit test coverage
+  coding_ai_job_threat_perception: Moderate threat concern
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Daily
+  coding_tool_api_completeness_importance: High
+  cog_reading_vs_watching: Strongly prefers video
+  company_size: Academia
+  debugging_strategy: Read code / traces first
+  demo_employment_status: Student
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Student developer
+  dev_role_archetype: Other developer
+  dev_toolchain_complexity: Highly fragmented toolchain
+  developer_help_seeking_preference: Search docs first
+  domain: Natural Sciences
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: High conscientiousness
+  emotional_state: Excited
+  fam_databases: Familiar
+  fam_devops: Aware
+  future_developer_skill_belief: Ethical judgment
+  gender_identity: Woman
+  highest_education: Master's
+  ind_technology: Experienced
+  learning_style: Auditory
+  life_stage: Mid-life
+  lifex_career_path_shape: Multiple pivots
+  lifex_formative_decade: 2000s
+  lstyle_commute_mode: Car
+  mft_care_harm: High
+  mft_fairness_cheating: High
+  need_for_closure: Average
+  need_for_cognition: High
+  pref_speed_vs_accuracy: Speed-leaning
+  pref_team_vs_solo: Solo-leaning
+  prog_bash: Expert
+  prog_sql: Expert
+  region: MENA
+  risk_tolerance: Risk-averse
+  role_function: Sales / GTM
+  schwartz_value_achievement: Very high
+  schwartz_value_self_direction: High
+  sdt_need_autonomy: Average
+  sdt_need_competence: Low
+  sdt_need_relatedness: Low
+  skill_coding: Intermediate
+  skill_debugging: Advanced
+  skill_problem_solving: Beginner
+  skill_research: Advanced
+  skill_time_management: Beginner
+  socioeconomic_band: Middle
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Rare use
+  tool_jira: Occasional
+  tool_microsoft_teams: Tried it
+  tool_slack: Never used
+  tool_trello: Tried it
+  tool_zoom: Tried it
+  trait_adaptability: Absent
+  trait_curiosity: Absent
+  trait_love_of_learning: Slight
+  val_achievement: Moderate
+  val_independence: Moderate
+  val_knowledge_truth: Core value
+  values_priority: Novelty
+  years_experience: 3-5

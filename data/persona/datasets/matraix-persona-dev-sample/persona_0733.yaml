@@ -1,0 +1,74 @@
+persona_id: '0733'
+version: '1.0'
+source: synthetic
+display_name: Maya Patel
+dimensions:
+  acad_visual_art: Neutral
+  age_bracket: Under 5
+  att_new_technology: Skeptical
+  att_online_reviews: Neutral
+  bfi2_domain_agreeableness: Very low
+  bfi2_domain_conscientiousness: High
+  bfi2_domain_extraversion: Low
+  bfi2_domain_negative_emotionality: Average
+  bfi2_domain_open_mindedness: Very low
+  bfi2_facet_aesthetic_sensitivity: Low
+  bfi2_facet_anxiety: High
+  bfi2_facet_assertiveness: High
+  bfi2_facet_creative_imagination: Low
+  bfi2_facet_depression: Average
+  bfi2_facet_emotional_volatility: Very high
+  bfi2_facet_energy_level: Very high
+  bfi2_facet_intellectual_curiosity: Very low
+  bfi2_facet_organization: Average
+  bfi2_facet_productiveness: Very low
+  bfi2_facet_respectfulness: Average
+  bfi2_facet_responsibility: High
+  bfi2_facet_sociability: Average
+  bfi2_facet_trust: Very high
+  big5_achievement_striving: Very low
+  big5_activity_level: Very low
+  big5_adventurousness: High
+  big5_anger: High
+  big5_anxiety: Low
+  big5_artistic_interest: Very low
+  big5_assertiveness: Average
+  big5_cautiousness: Average
+  big5_cheerfulness: Average
+  big5_depression: Very low
+  big5_dutifulness: Very low
+  big5_emotionality: Very high
+  big5_excitement_seeking: Average
+  big5_friendliness: High
+  big5_gregariousness: Average
+  big5_imagination: Low
+  big5_immoderation: Low
+  big5_intellect: Average
+  big5_orderliness: Very low
+  big5_self_consciousness: Low
+  big5_self_discipline: Average
+  big5_self_efficacy: High
+  big5_trust: Very low
+  big5_vulnerability: High
+  demo_children_count: 1 child
+  demo_parental_status: New parent
+  domain: Media & Journalism
+  dominant_trait: High conscientiousness
+  emotional_state: Calm
+  filmg_action: Like
+  filmg_biopic: Love
+  filmg_comedy_drama: Love
+  filmg_superhero: Like
+  gender_identity: Self-described
+  hob_cosplay: Curious
+  life_stage: Empty nester
+  lifex_parenting_journey: Young children
+  lstyle_frugality: Balanced
+  query_complexity: Open-ended creative
+  region: Western Europe
+  risk_tolerance: Risk-tolerant
+  socioeconomic_band: Low income
+  trait_leadership: Signature
+  trait_perspective: Signature
+  trait_social_intelligence: Absent
+  values_priority: Community

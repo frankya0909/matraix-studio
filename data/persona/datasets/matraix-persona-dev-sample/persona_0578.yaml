@@ -1,0 +1,87 @@
+persona_id: 0578
+version: '1.0'
+source: synthetic
+display_name: Emma Dubois
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_refactoring: Plans mostly AI use
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Does not plan AI use
+  att_ai: Skeptical
+  att_new_technology: Positive
+  att_open_source: Enthusiast
+  codebase_onboarding_style: Starts from tests
+  coding_agent_tool_integration_preference: IDE-integrated
+  coding_agent_usage_frequency: No plans
+  coding_agent_workflow_impact: No clear change
+  coding_ai_complexity_comfort: Only simple / boilerplate tasks
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_alternative_sensitivity: Hard blocker
+  coding_tool_obsolescence_blocker: Moderate concern
+  coding_tool_open_source_importance: Moderate
+  coding_tool_security_privacy_blocker: Moderate concern
+  company_size: Academia
+  demo_employment_status: Retired
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Student developer
+  dev_role_archetype: Game developer
+  dev_toolchain_complexity: Focused small stack
+  domain: Natural Sciences
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: Balanced
+  fam_cloud_infrastructure: Aware
+  fam_computer_networking: Proficient
+  fam_databases: Proficient
+  fam_devops: Proficient
+  fam_machine_learning: Proficient
+  fam_operating_systems: Expert
+  future_developer_skill_belief: Problem decomposition
+  gender_identity: Woman
+  highest_education: Vocational / cert
+  lang_english: Basic
+  learning_style: Reading / writing
+  life_stage: Career change
+  lifex_career_path_shape: Portfolio / patchwork
+  lstyle_device_ecosystem: Mixed
+  need_for_cognition: Very low
+  pref_speed_vs_accuracy: Speed first
+  prog_typescript: None
+  region: Oceania
+  risk_tolerance: Balanced
+  role_function: Research
+  sdt_need_autonomy: Average
+  sdt_need_competence: Low
+  sdt_need_relatedness: Very high
+  skill_time_management: Beginner
+  socioeconomic_band: Low income
+  stackoverflow_usage_pattern: Rare use
+  tech_savviness: Digital native
+  tool_chatgpt: Never used
+  tool_github_copilot: Never used
+  tool_jetbrains_ides: Regular
+  tool_jira: Regular
+  tool_microsoft_teams: Occasional
+  tool_python: Tried it
+  tool_trello: Power user
+  tool_vs_code: Regular
+  tool_zoom: Power user
+  topic_productivity: Averse
+  topic_self_improvement: Interested
+  topic_technology: Averse
+  trait_adaptability: Slight
+  trait_curiosity: Absent
+  trait_love_of_learning: Strong
+  val_knowledge_truth: Moderate
+  val_personal_growth: Irrelevant
+  values_priority: Achievement
+  years_experience: 3-5

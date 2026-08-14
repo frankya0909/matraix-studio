@@ -1,0 +1,87 @@
+persona_id: '0205'
+version: '1.0'
+source: synthetic
+display_name: Yuki Sato
+dimensions:
+  age_bracket: 25-34
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_refactoring: Plans mostly AI use
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Plans partial AI use
+  att_ai: Opposed
+  att_new_technology: Opposed
+  att_open_source: Opposed
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_agent_tool_integration_preference: No strong preference
+  coding_agent_usage_frequency: Daily
+  coding_agent_workflow_impact: Negative / slowdown
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_usage_frequency: Weekly
+  coding_tool_alternative_sensitivity: Moderate concern
+  coding_tool_obsolescence_blocker: Major concern
+  coding_tool_open_source_importance: Not a factor
+  coding_tool_security_privacy_blocker: Minor concern
+  company_size: Solo / freelance
+  demo_employment_status: Unemployed
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Data / ML developer
+  dev_toolchain_complexity: Focused small stack
+  domain: Public Sector
+  domain_characteristics: Hobbyist
+  dominant_trait: Balanced
+  fam_cloud_infrastructure: Familiar
+  fam_computer_networking: Proficient
+  fam_databases: Familiar
+  fam_devops: Aware
+  fam_machine_learning: Expert
+  fam_operating_systems: Familiar
+  future_developer_skill_belief: Debugging and diagnosis
+  gender_identity: Self-described
+  highest_education: No formal
+  lang_english: Conversational
+  learning_style: Mixed
+  life_stage: Empty nester
+  lifex_career_path_shape: Multiple pivots
+  lstyle_device_ecosystem: Windows
+  need_for_cognition: Very low
+  pref_speed_vs_accuracy: Balanced
+  prog_typescript: None
+  region: Latin America
+  risk_tolerance: Balanced
+  role_function: Finance
+  sdt_need_autonomy: Average
+  sdt_need_competence: High
+  sdt_need_relatedness: High
+  skill_time_management: Beginner
+  socioeconomic_band: Lower-middle
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tech_savviness: Comfortable
+  tool_chatgpt: Never used
+  tool_github_copilot: Tried it
+  tool_jetbrains_ides: Tried it
+  tool_jira: Tried it
+  tool_microsoft_teams: Occasional
+  tool_python: Occasional
+  tool_trello: Never used
+  tool_vs_code: Regular
+  tool_zoom: Occasional
+  topic_productivity: Passionate
+  topic_self_improvement: Passionate
+  topic_technology: Averse
+  trait_adaptability: Slight
+  trait_curiosity: Moderate
+  trait_love_of_learning: Signature
+  val_knowledge_truth: Core value
+  val_personal_growth: Moderate
+  values_priority: Tradition
+  years_experience: 3-5

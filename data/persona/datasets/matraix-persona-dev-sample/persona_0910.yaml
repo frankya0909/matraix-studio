@@ -1,0 +1,67 @@
+persona_id: 0910
+version: '1.0'
+source: synthetic
+display_name: Anh Nguyen
+dimensions:
+  age_bracket: Under 5
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Plans partial AI use
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_testing: Plans partial AI use
+  att_new_technology: Neutral
+  att_online_reviews: Opposed
+  codebase_onboarding_style: Starts from tests
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Never used
+  debugging_strategy: Reproduce first
+  demo_employment_status: Unemployed
+  dev_professional_status: Learning to code
+  dev_role_archetype: Product / UX technical role
+  domain: Media & Journalism
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: Expert
+  fam_compilers: Proficient
+  fam_computer_graphics: Aware
+  fam_databases: Expert
+  gender_identity: Man
+  highest_education: Vocational / cert
+  lang_english: Fluent
+  life_stage: Career change
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Vocational / trade
+  lstyle_commute_mode: Walk
+  lstyle_device_ecosystem: Linux
+  pref_speed_vs_accuracy: Speed first
+  prog_c: Expert
+  prog_javascript: Expert
+  prog_python: Familiar
+  prog_rust: Proficient
+  region: East Asia
+  risk_tolerance: Risk-seeking
+  role_function: Sales / GTM
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Rare use
+  tool_chatgpt: Tried it
+  tool_jetbrains_ides: Power user
+  tool_python: Occasional
+  tool_r: Occasional
+  tool_sql: Occasional
+  tool_vs_code: Occasional
+  topic_productivity: Indifferent
+  topic_self_improvement: Neutral
+  trait_adaptability: Strong
+  trait_love_of_learning: Strong
+  val_achievement: Irrelevant
+  val_independence: Moderate
+  val_knowledge_truth: Moderate
+  val_personal_growth: Irrelevant
+  values_priority: Achievement
+  years_experience: 6-10

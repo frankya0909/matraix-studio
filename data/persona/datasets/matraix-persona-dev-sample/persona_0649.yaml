@@ -1,0 +1,79 @@
+persona_id: 0649
+version: '1.0'
+source: synthetic
+display_name: Clara Müller
+dimensions:
+  age_bracket: 25-34
+  att_ai: Positive
+  att_new_technology: Neutral
+  att_online_reviews: Opposed
+  code_comment_style: Sparse inline comments
+  code_observability_habit: Adds observability when debugging
+  code_refactoring_frequency: Rarely refactors
+  code_testing_approach: Comprehensive unit test coverage
+  coding_ai_job_threat_perception: Unsure / mixed
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Daily
+  coding_tool_api_completeness_importance: Low
+  cog_reading_vs_watching: Prefers video
+  company_size: Startup (<50)
+  debugging_strategy: Trial-and-error
+  demo_employment_status: Part-time
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Professional developer
+  dev_role_archetype: Product / UX technical role
+  dev_toolchain_complexity: Minimal toolchain
+  developer_help_seeking_preference: Mixed strategy
+  domain: Education
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: High extraversion
+  emotional_state: Anxious
+  fam_databases: Proficient
+  fam_devops: Proficient
+  future_developer_skill_belief: Communication and collaboration
+  gender_identity: Self-described
+  highest_education: Vocational / cert
+  ind_technology: Some exposure
+  learning_style: Reading / writing
+  life_stage: Mid-life
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_formative_decade: 1990s
+  lstyle_commute_mode: Public transit
+  mft_care_harm: Average
+  mft_fairness_cheating: High
+  need_for_closure: Very low
+  need_for_cognition: Average
+  pref_speed_vs_accuracy: Balanced
+  pref_team_vs_solo: Team-leaning
+  prog_bash: Expert
+  prog_sql: Familiar
+  region: Western Europe
+  risk_tolerance: Risk-seeking
+  role_function: Design
+  schwartz_value_achievement: Low
+  schwartz_value_self_direction: Low
+  sdt_need_autonomy: Low
+  sdt_need_competence: Very low
+  sdt_need_relatedness: High
+  skill_coding: Intermediate
+  skill_debugging: Master
+  skill_problem_solving: Intermediate
+  skill_research: Beginner
+  skill_time_management: Advanced
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Asks questions
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tool_jira: Tried it
+  tool_microsoft_teams: Occasional
+  tool_slack: Occasional
+  tool_trello: Regular
+  tool_zoom: Regular
+  trait_adaptability: Slight
+  trait_curiosity: Signature
+  trait_love_of_learning: Moderate
+  val_achievement: Irrelevant
+  val_independence: Important
+  val_knowledge_truth: Minor
+  values_priority: Security
+  years_experience: 20+

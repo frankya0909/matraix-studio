@@ -1,0 +1,72 @@
+persona_id: 0833
+version: '1.0'
+source: synthetic
+display_name: Siti Rahman
+dimensions:
+  age_bracket: 35-44
+  att_brand_loyalty: Neutral
+  att_consumerism: Positive
+  att_homeownership: Positive
+  att_new_technology: Skeptical
+  att_online_reviews: Enthusiast
+  att_privacy_vs_security: Neutral
+  att_subscription_services: Opposed
+  att_surveillance: Positive
+  cog_abstraction: Abstract
+  cog_ambiguity_tolerance: Moderate
+  cog_assertiveness: Low
+  cog_attention_span: Long
+  cog_big_picture_vs_detail: Detail
+  cog_confidence_calibration: Well-calibrated
+  cog_curiosity: Very high
+  cog_decision_speed: Agonizes
+  cog_detail_orientation: High
+  cog_directness: Balanced
+  cog_empathy_expression: Very high
+  cog_formality: Casual
+  cog_humor: Dry
+  cog_open_mindedness: Very high
+  cog_optimism: Low
+  cog_patience: Moderate
+  cog_perfectionism: High
+  cog_politeness: Rude
+  cog_question_asking: Asks often
+  cog_skepticism: Low
+  cog_storytelling: Moderate
+  cog_use_of_jargon: Heavy
+  cog_verbosity: Balanced
+  cog_visual_vs_verbal: Verbal
+  decision_style: Deliberative
+  domain: Healthcare & Medicine
+  domain_characteristics: Practitioner
+  dominant_trait: High agreeableness
+  fam_computer_networking: Aware
+  fam_horticulture: Aware
+  gender_identity: Woman
+  health_caregiver_status: Not a caregiver
+  hob_vegetable_gardening: Occasional
+  life_stage: Empty nester
+  lstyle_coffee_ritual: Office coffee
+  lstyle_device_ecosystem: Linux
+  lstyle_fashion_sense: Practical
+  lstyle_frugality: Frugal saver
+  lstyle_giving: Regular donor
+  lstyle_hobby_intensity: Dedicated
+  lstyle_household_size: 2 people
+  lstyle_tidiness: Chaotic
+  need_for_closure: Very high
+  region: Southeast Asia
+  risk_tolerance: Risk-tolerant
+  socioeconomic_band: Lower-middle
+  tech_savviness: Comfortable
+  time_pressure: No rush
+  trait_creativity: Signature
+  trait_curiosity: Signature
+  trait_love_of_learning: Slight
+  trait_open_mindedness: Strong
+  trait_perseverance: Signature
+  trait_perspective: Absent
+  trait_resilience: Absent
+  trait_social_intelligence: Absent
+  trust_level: Hostile
+  values_priority: Achievement

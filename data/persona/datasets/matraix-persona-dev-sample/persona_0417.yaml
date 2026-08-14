@@ -1,0 +1,79 @@
+persona_id: '0417'
+version: '1.0'
+source: synthetic
+display_name: Ava Martinez
+dimensions:
+  age_bracket: 25-34
+  att_ai: Positive
+  att_new_technology: Positive
+  att_online_reviews: Neutral
+  code_comment_style: Self-documenting code preference
+  code_observability_habit: Logs important flows / errors
+  code_refactoring_frequency: Regular refactoring cycles
+  code_testing_approach: Mix of unit and integration tests
+  coding_ai_job_threat_perception: Unsure / mixed
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Actively avoids
+  coding_tool_api_completeness_importance: Low
+  cog_reading_vs_watching: Strongly prefers video
+  company_size: Enterprise (5k+)
+  debugging_strategy: Add logging / instrumentation
+  demo_employment_status: Full-time
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Student developer
+  dev_role_archetype: Mobile developer
+  dev_toolchain_complexity: Minimal toolchain
+  developer_help_seeking_preference: Experiment / debug first
+  domain: Hospitality
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: High neuroticism
+  emotional_state: Excited
+  fam_databases: Expert
+  fam_devops: Proficient
+  future_developer_skill_belief: Systems understanding
+  gender_identity: Man
+  highest_education: Master's
+  ind_technology: Some exposure
+  learning_style: Visual
+  life_stage: Mid-life
+  lifex_career_path_shape: Linear climb
+  lifex_formative_decade: 2020s
+  lstyle_commute_mode: Car
+  mft_care_harm: Low
+  mft_fairness_cheating: Average
+  need_for_closure: High
+  need_for_cognition: Very high
+  pref_speed_vs_accuracy: Balanced
+  pref_team_vs_solo: Mixed
+  prog_bash: Expert
+  prog_sql: Proficient
+  region: MENA
+  risk_tolerance: Balanced
+  role_function: Operations
+  schwartz_value_achievement: Very low
+  schwartz_value_self_direction: Low
+  sdt_need_autonomy: High
+  sdt_need_competence: Very low
+  sdt_need_relatedness: Very low
+  skill_coding: Master
+  skill_debugging: Advanced
+  skill_problem_solving: Intermediate
+  skill_research: Intermediate
+  skill_time_management: Intermediate
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Does not participate
+  stackoverflow_usage_pattern: Never used
+  tool_jira: Tried it
+  tool_microsoft_teams: Tried it
+  tool_slack: Occasional
+  tool_trello: Power user
+  tool_zoom: Occasional
+  trait_adaptability: Strong
+  trait_curiosity: Strong
+  trait_love_of_learning: Signature
+  val_achievement: Irrelevant
+  val_independence: Important
+  val_knowledge_truth: Minor
+  values_priority: Security
+  years_experience: 3-5

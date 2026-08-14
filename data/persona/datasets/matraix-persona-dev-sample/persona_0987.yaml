@@ -1,0 +1,64 @@
+persona_id: 0987
+version: '1.0'
+source: synthetic
+display_name: Arjun Mehta
+dimensions:
+  age_bracket: 13-17
+  att_ai: Neutral
+  att_new_technology: Skeptical
+  att_open_source: Enthusiast
+  code_dependencies_approach: Balance of libraries and custom
+  code_modularity_preference: Moderately modular
+  code_type_system_orientation: No strong preference
+  codebase_onboarding_style: Starts from tests
+  coding_agent_usage_frequency: Daily
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Never used
+  demo_employment_status: Gig / freelance
+  demo_generation: Gen Alpha
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Data / ML developer
+  domain: Software & AI
+  domain_characteristics: Hobbyist
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Aware
+  fam_computer_networking: Proficient
+  fam_databases: Familiar
+  fam_devops: Aware
+  fam_operating_systems: Proficient
+  gender_identity: Non-binary
+  highest_education: Bachelor's
+  ind_technology: Experienced
+  lang_english: Conversational
+  life_stage: Early career
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Vocational / trade
+  lifex_formative_decade: 2020s
+  prog_javascript: Proficient
+  region: MENA
+  risk_tolerance: Risk-seeking
+  role_function: Research
+  skill_coding: Master
+  skill_public_speaking: Master
+  skill_writing: Advanced
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Asks questions
+  stackoverflow_usage_pattern: Multiple times daily
+  tech_savviness: Cautious adopter
+  tool_aws: Power user
+  tool_azure: Regular
+  tool_chatgpt: Tried it
+  tool_jetbrains_ides: Occasional
+  tool_jira: Power user
+  tool_kubernetes: Tried it
+  tool_microsoft_teams: Power user
+  tool_notion: Tried it
+  tool_vs_code: Tried it
+  tool_zoom: Regular
+  trait_adaptability: Signature
+  trait_love_of_learning: Signature
+  values_priority: Novelty
+  years_experience: 0-2

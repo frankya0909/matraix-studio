@@ -1,0 +1,72 @@
+persona_id: 0293
+version: '1.0'
+source: synthetic
+display_name: Mai Tran
+dimensions:
+  age_bracket: Under 5
+  att_ai: Positive
+  att_new_technology: Neutral
+  code_dependencies_approach: Lean on libraries (minimal custom code)
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Daily
+  company_size: Academia
+  demo_employment_status: Homemaker
+  demo_generation: Gen Alpha
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Mobile developer
+  domain: Hospitality
+  domain_characteristics: Hobbyist
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Expert
+  fam_compilers: Expert
+  fam_databases: Expert
+  fam_devops: Aware
+  fam_game_development: Familiar
+  fam_operating_systems: Familiar
+  gender_identity: Non-binary
+  highest_education: No formal
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Dropped out
+  pref_speed_vs_accuracy: Accuracy-leaning
+  prog_assembly: None
+  prog_clojure: None
+  prog_cobol: None
+  prog_dart: Proficient
+  prog_elixir: None
+  prog_erlang: None
+  prog_f: Familiar
+  prog_fortran: Expert
+  prog_graphql: Expert
+  prog_haskell: None
+  prog_julia: None
+  prog_kotlin: None
+  prog_lua: None
+  prog_matlab: None
+  prog_objective_c: None
+  prog_ocaml: Proficient
+  prog_perl: None
+  prog_php: None
+  prog_r: None
+  prog_ruby: None
+  prog_scala: None
+  prog_solidity: None
+  prog_swift: None
+  region: Oceania
+  risk_tolerance: Risk-tolerant
+  role_function: Clinical
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Answers questions
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tool_azure: Regular
+  tool_chatgpt: Power user
+  tool_docker: Regular
+  tool_jupyter: Power user
+  tool_unity: Tried it
+  trait_adaptability: Strong
+  trait_love_of_learning: Strong
+  values_priority: Tradition
+  years_experience: 3-5

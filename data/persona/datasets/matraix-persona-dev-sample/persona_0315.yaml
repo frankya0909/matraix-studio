@@ -1,0 +1,185 @@
+persona_id: '0315'
+version: '1.0'
+source: synthetic
+display_name: Sam Okafor
+dimensions:
+  age_bracket: 5-12
+  ai_task_code_generation: Not applicable
+  ai_task_code_review: Not applicable
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_project_planning: Not applicable
+  ai_task_refactoring: Not applicable
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Currently partially AI-assisted
+  att_ai: Neutral
+  att_authority: Opposed
+  att_data_privacy: Neutral
+  att_free_speech: Neutral
+  att_higher_education: Opposed
+  att_new_technology: Positive
+  att_organized_religion: Enthusiast
+  att_privacy_vs_security: Opposed
+  att_rapid_change: Neutral
+  att_risk_taking: Neutral
+  att_surveillance: Enthusiast
+  bfi2_domain_agreeableness: High
+  bfi2_domain_conscientiousness: Average
+  bfi2_domain_open_mindedness: Average
+  bfi2_facet_intellectual_curiosity: High
+  bfi2_facet_respectfulness: High
+  bfi2_facet_responsibility: Low
+  bfi2_facet_trust: Low
+  big5_cautiousness: Low
+  big5_dutifulness: Very low
+  big5_intellect: Very low
+  big5_morality: Average
+  big5_self_discipline: Low
+  big5_self_efficacy: High
+  big5_trust: Low
+  coding_agent_explanation_preference: Detailed step-by-step reasoning
+  coding_agent_failure_tolerance: High tolerance for experimental work
+  coding_agent_security_expectation: Not a priority
+  coding_tool_ai_capability_importance: Moderate
+  coding_tool_ethics_blocker: Major concern
+  coding_tool_reliability_latency_importance: Low
+  coding_tool_security_privacy_blocker: Hard blocker
+  cog_abstraction: Concrete
+  cog_ambiguity_tolerance: Low
+  cog_assertiveness: Moderate
+  cog_attention_span: Long
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_confidence_calibration: Well-calibrated
+  cog_conflict_approach: Collaborative
+  cog_curiosity: Moderate
+  cog_decision_speed: Deliberate
+  cog_detail_orientation: Low
+  cog_directness: Direct
+  cog_emoji_use: Moderate
+  cog_emotional_expressiveness: Very high
+  cog_empathy_expression: Moderate
+  cog_feedback_receptiveness: High
+  cog_formality: Neutral
+  cog_humor: Serious
+  cog_open_mindedness: High
+  cog_optimism: Very high
+  cog_patience: Moderate
+  cog_perfectionism: High
+  cog_politeness: Very polite
+  cog_precision_of_language: Average
+  cog_question_asking: Asks often
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: High
+  cog_storytelling: Moderate
+  cog_use_of_jargon: Heavy
+  cog_verbosity: Wordy
+  cog_visual_vs_verbal: Strongly visual
+  cult_united_states: Visited
+  cultural_background: Collectivist (East Asian)
+  decision_style: Intuitive
+  demo_employment_status: Self-employed
+  demo_ethnicity_broad: Southeast Asian
+  demo_generation: Millennial
+  demo_home_language: Bilingual home
+  demo_marital_status: Divorced
+  demo_relationship_length: Not in one
+  demo_religion_affiliation: Folk / traditional
+  domain: Skilled Trades
+  dominant_trait: High neuroticism
+  dospert_ethical_risk_tolerance: Low
+  english_proficiency: Basic (A1-A2)
+  expertise_gap: Teaching the model
+  fam_deep_learning: Proficient
+  fam_ethics: Familiar
+  fam_machine_learning: Expert
+  fam_natural_language_processing: Familiar
+  fam_philosophy: Proficient
+  fam_religious_studies: Proficient
+  fam_theology: Expert
+  gender_identity: Non-binary
+  highest_education: Master's
+  ind_technology: Experienced
+  intent: Probe / red-team
+  interpersonal_agency_dominance: Very high
+  interpersonal_communion_warmth: High
+  lang_english: Fluent
+  life_stage: Early career
+  lifex_cultural_exposure: Some exposure
+  lifex_education_journey: Vocational / trade
+  lifex_faith_journey: Converted
+  lifex_formative_decade: 1990s
+  lifex_languages_lifetime: Four+
+  lifex_relationship_history: Widowed
+  lstyle_work_schedule: On-call
+  mft_care_harm: Average
+  mft_fairness_cheating: Average
+  mft_liberty_oppression: Average
+  need_for_closure: Low
+  need_for_cognition: Low
+  peeve_unexplained_jargon: Neutral
+  pref_detail_brief_vs_full: Every detail
+  pref_early_vs_late: Bleeding edge
+  pref_logic_vs_intuition: Pure logic
+  pref_quality_vs_quantity: Quality first
+  pref_speed_vs_accuracy: Accuracy-leaning
+  pref_stability_vs_change: Craves stability
+  primary_language: German
+  prior_context: Cold start
+  query_complexity: Multi-step
+  region: Latin America
+  register: Code-switching
+  religiosity: Secular
+  risk_tolerance: Risk-averse
+  safety_sensitivity: Benign
+  schwartz_value_conformity: Very high
+  schwartz_value_hedonism: High
+  schwartz_value_self_direction: Very low
+  sdt_need_autonomy: Low
+  sdt_need_competence: Low
+  seniority: Entry
+  skill_fact_checking: Beginner
+  socioeconomic_band: Low income
+  tech_savviness: Cautious adopter
+  tone_expected: Playful
+  tool_chatgpt: Never used
+  tool_zoom: Power user
+  topic_mindfulness: Neutral
+  topic_philosophy: Neutral
+  topic_productivity: Averse
+  topic_religion: Averse
+  topic_self_improvement: Indifferent
+  topic_spirituality: Averse
+  topic_technology: Interested
+  trait_adaptability: Signature
+  trait_bravery: Absent
+  trait_curiosity: Strong
+  trait_discipline: Absent
+  trait_empathy: Absent
+  trait_fairness: Moderate
+  trait_honesty: Signature
+  trait_humility: Slight
+  trait_kindness: Strong
+  trait_love_of_learning: Slight
+  trait_loyalty: Slight
+  trait_open_mindedness: Strong
+  trait_perseverance: Absent
+  trait_perspective: Moderate
+  trait_playfulness: Moderate
+  trait_prudence: Absent
+  trait_resilience: Strong
+  trait_self_regulation: Slight
+  trait_social_intelligence: Signature
+  trait_spirituality: Moderate
+  trait_zest: Absent
+  trust_level: Hostile
+  val_independence: Moderate
+  val_integrity_honesty: Irrelevant
+  val_knowledge_truth: Core value
+  val_personal_growth: Important
+  val_spirituality_faith: Important
+  values_priority: Tradition
+  years_experience: 11-20

@@ -1,0 +1,54 @@
+persona_id: '0620'
+version: '1.0'
+source: synthetic
+display_name: Jun Park
+dimensions:
+  age_bracket: 35-44
+  att_homeownership: Opposed
+  att_online_reviews: Neutral
+  cog_abstraction: Abstract
+  cog_ambiguity_tolerance: Low
+  cog_assertiveness: High
+  cog_big_picture_vs_detail: Big-picture only
+  cog_confidence_calibration: Underconfident
+  cog_conflict_approach: Confronting
+  cog_curiosity: High
+  cog_decision_speed: Deliberate
+  cog_detail_orientation: Moderate
+  cog_directness: Balanced
+  cog_emotional_expressiveness: Moderate
+  cog_empathy_expression: Very high
+  cog_formality: Very formal
+  cog_humor: Dry
+  cog_numeracy_comfort: Low
+  cog_open_mindedness: Moderate
+  cog_optimism: High
+  cog_patience: High
+  cog_perfectionism: Very high
+  cog_politeness: Rude
+  cog_question_asking: Asks constantly
+  cog_risk_framing: Threat-focused
+  cog_skepticism: Low
+  cog_storytelling: Low
+  cog_use_of_jargon: Avoids jargon
+  cog_visual_vs_verbal: Strongly visual
+  decision_style: Analytical
+  domain: Manufacturing
+  dominant_trait: High openness
+  dospert_ethical_risk_tolerance: Average
+  dospert_social_risk_tolerance: Low
+  gender_identity: Man
+  health_caregiver_status: Elder caregiver
+  life_stage: Empty nester
+  lifex_health_journey: Mental health journey
+  lifex_parenting_journey: Empty nester
+  lstyle_household_size: Lives alone
+  major_life_events: Military service
+  need_for_closure: Low
+  pref_quality_vs_quantity: Quantity-leaning
+  region: Eastern Europe
+  risk_tolerance: Balanced
+  socioeconomic_band: High income
+  tech_savviness: Reluctant
+  topic_tea: Averse
+  values_priority: Novelty

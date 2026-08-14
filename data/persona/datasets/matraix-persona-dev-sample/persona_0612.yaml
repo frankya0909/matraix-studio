@@ -1,0 +1,232 @@
+persona_id: '0612'
+version: '1.0'
+source: synthetic
+display_name: Petra Jansen
+dimensions:
+  age_bracket: Under 5
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Does not plan AI use
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Plans mostly AI use
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Does not plan AI use
+  att_ai: Enthusiast
+  att_higher_education: Skeptical
+  att_new_technology: Positive
+  att_organized_religion: Neutral
+  bfi2_domain_agreeableness: Very low
+  bfi2_domain_conscientiousness: Low
+  bfi2_domain_open_mindedness: Average
+  bfi2_facet_aesthetic_sensitivity: Low
+  bfi2_facet_compassion: Low
+  bfi2_facet_intellectual_curiosity: Average
+  bfi2_facet_organization: Average
+  bfi2_facet_respectfulness: Very low
+  bfi2_facet_responsibility: Very high
+  bfi2_facet_trust: Very low
+  big5_altruism: High
+  big5_cautiousness: Very low
+  big5_cooperation: Low
+  big5_dutifulness: High
+  big5_intellect: Very high
+  big5_morality: Very high
+  big5_orderliness: Very high
+  big5_sympathy: Very low
+  big5_trust: Low
+  coding_agent_failure_tolerance: Moderate tolerance for prototypes
+  coding_agent_security_expectation: Expects basic secret / privacy checks
+  coding_agent_usage_frequency: Monthly or infrequent
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_learning_source: AI-enabled coding tools
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_ai_capability_importance: High
+  coding_tool_ethics_blocker: Hard blocker
+  coding_tool_reliability_latency_importance: Moderate
+  coding_tool_security_privacy_blocker: Not a concern
+  cog_abstraction: Concrete
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_detail_orientation: Low
+  cog_directness: Direct
+  cog_emoji_use: Moderate
+  cog_empathy_expression: Low
+  cog_formality: Slangy
+  cog_humor: Serious
+  cog_perfectionism: Very high
+  cog_politeness: Rude
+  cog_precision_of_language: Vague
+  cog_risk_framing: Balanced
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Wordy
+  cult_argentina: Lived there
+  cult_australia: Studied
+  cult_bangladesh: Lived there
+  cult_brazil: Unfamiliar
+  cult_canada: Lived there
+  cult_china: Unfamiliar
+  cult_egypt: Lived there
+  cult_ethiopia: Unfamiliar
+  cult_france: Visited
+  cult_germany: Unfamiliar
+  cult_greece: Visited
+  cult_india: Native
+  cult_indonesia: Lived there
+  cult_iran: Studied
+  cult_israel: Lived there
+  cult_italy: Unfamiliar
+  cult_japan: Native
+  cult_kenya: Visited
+  cult_malaysia: Native
+  cult_mexico: Lived there
+  cult_netherlands: Studied
+  cult_new_zealand: Studied
+  cult_nigeria: Unfamiliar
+  cult_pakistan: Visited
+  cult_philippines: Visited
+  cult_poland: Visited
+  cult_portugal: Unfamiliar
+  cult_russia: Visited
+  cult_saudi_arabia: Lived there
+  cult_singapore: Studied
+  cult_south_africa: Visited
+  cult_south_korea: Unfamiliar
+  cult_spain: Native
+  cult_sweden: Studied
+  cult_thailand: Studied
+  cult_turkey: Visited
+  cult_uae: Native
+  cult_united_kingdom: Unfamiliar
+  cult_united_states: Studied
+  cult_vietnam: Lived there
+  cultural_background: Individualist (Western)
+  demo_employment_status: Student
+  demo_ethnicity_broad: East Asian
+  demo_generation: Gen Alpha
+  demo_home_language: Heritage language
+  demo_marital_status: Domestic partnership
+  demo_relationship_length: Under 1 year
+  demo_religion_affiliation: None
+  domain: Media & Journalism
+  dominant_trait: Balanced
+  dospert_ethical_risk_tolerance: Low
+  english_proficiency: Basic (A1-A2)
+  expertise_gap: Novice asking expert
+  fam_deep_learning: None
+  fam_ethics: Familiar
+  fam_machine_learning: None
+  fam_philosophy: Expert
+  fam_religious_studies: None
+  gender_identity: Woman
+  highest_education: Primary
+  human_help_boundary_for_ai_coding: When security / ethics matter
+  ind_technology: None
+  intent: Get task done
+  interpersonal_communion_warmth: Very low
+  lang_english: Native
+  life_stage: Early career
+  lifex_cultural_exposure: Multicultural upbringing
+  lifex_education_journey: Largely self-taught
+  lifex_faith_journey: Lifelong faith
+  lifex_formative_decade: 1980s
+  lifex_languages_lifetime: Four+
+  lifex_relationship_history: Long-term partnership
+  lstyle_work_schedule: On-call
+  mft_care_harm: High
+  mft_fairness_cheating: Average
+  need_for_cognition: High
+  peeve_typos: Annoys
+  peeve_unexplained_jargon: Fine
+  pref_detail_brief_vs_full: Every detail
+  pref_early_vs_late: Laggard
+  pref_logic_vs_intuition: Intuition-leaning
+  pref_quality_vs_quantity: Quantity first
+  pref_speed_vs_accuracy: Accuracy-leaning
+  pref_stability_vs_change: Change-leaning
+  primary_language: Swahili
+  prior_context: Returning user
+  query_complexity: Open-ended creative
+  region: East Asia
+  register: Code-switching
+  religiosity: Devout
+  risk_tolerance: Cautious
+  safety_sensitivity: Sensitive personal
+  schwartz_value_benevolence: Very high
+  schwartz_value_conformity: Very high
+  schwartz_value_security: Very high
+  schwartz_value_universalism: Low
+  sdt_need_competence: High
+  sdt_need_relatedness: Average
+  seniority: Lead / Principal
+  skill_critical_thinking: Beginner
+  skill_editing: Intermediate
+  skill_empathy: Master
+  skill_fact_checking: Advanced
+  skill_logical_reasoning: Intermediate
+  skill_presenting: Beginner
+  skill_proofreading: Beginner
+  skill_technical_writing: Master
+  skill_writing: Intermediate
+  socioeconomic_band: Lower-middle
+  tech_savviness: Reluctant
+  tone_expected: Formal
+  tool_airtable: Occasional
+  tool_asana: Regular
+  tool_chatgpt: Power user
+  tool_claude: Occasional
+  tool_github_copilot: Occasional
+  tool_linux_cli: Regular
+  tool_midjourney: Occasional
+  tool_postman: Never used
+  tool_quickbooks: Power user
+  tool_shopify: Occasional
+  tool_stripe: Power user
+  tool_trello: Regular
+  tool_unity: Regular
+  tool_unreal_engine: Occasional
+  tool_webflow: Regular
+  tool_wordpress: Occasional
+  tool_xero: Tried it
+  tool_zapier: Power user
+  tool_zoom: Tried it
+  topic_pets: Passionate
+  topic_philosophy: Averse
+  topic_religion: Passionate
+  topic_spirituality: Interested
+  topic_technology: Indifferent
+  topic_volunteering: Passionate
+  trait_appreciation_of_beauty: Moderate
+  trait_capacity_for_love: Signature
+  trait_creativity: Slight
+  trait_curiosity: Absent
+  trait_discipline: Absent
+  trait_empathy: Slight
+  trait_fairness: Signature
+  trait_generosity: Moderate
+  trait_honesty: Signature
+  trait_kindness: Moderate
+  trait_love_of_learning: Moderate
+  trait_open_mindedness: Signature
+  trait_perspective: Strong
+  trait_playfulness: Slight
+  trait_prudence: Slight
+  trait_self_regulation: Strong
+  trait_social_intelligence: Strong
+  trait_spirituality: Absent
+  trust_level: Trusting
+  val_equality: Core value
+  val_helping_others: Important
+  val_integrity_honesty: Important
+  val_justice_fairness: Core value
+  val_knowledge_truth: Minor
+  val_order_structure: Core value
+  val_security_stability: Moderate
+  val_spirituality_faith: Core value
+  values_priority: Autonomy
+  years_experience: 3-5

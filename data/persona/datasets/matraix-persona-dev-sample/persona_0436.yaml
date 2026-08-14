@@ -1,0 +1,87 @@
+persona_id: '0436'
+version: '1.0'
+source: synthetic
+display_name: Amara Okafor
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Plans mostly AI use
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Does not plan AI use
+  att_ai: Positive
+  att_new_technology: Opposed
+  att_open_source: Opposed
+  codebase_onboarding_style: Starts from tests
+  coding_agent_tool_integration_preference: CI/CD integrated
+  coding_agent_usage_frequency: Weekly
+  coding_agent_workflow_impact: Major productivity increase
+  coding_ai_complexity_comfort: Comfortable with bounded complex tasks
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_alternative_sensitivity: Not a concern
+  coding_tool_obsolescence_blocker: Major concern
+  coding_tool_open_source_importance: Not a factor
+  coding_tool_security_privacy_blocker: Minor concern
+  company_size: SMB (50-500)
+  demo_employment_status: Full-time
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Student developer
+  dev_role_archetype: Security engineer
+  dev_toolchain_complexity: Focused small stack
+  domain: Skilled Trades
+  domain_characteristics: Student
+  dominant_trait: High neuroticism
+  fam_cloud_infrastructure: Aware
+  fam_computer_networking: Expert
+  fam_databases: Aware
+  fam_devops: Expert
+  fam_machine_learning: Expert
+  fam_operating_systems: Familiar
+  future_developer_skill_belief: Problem decomposition
+  gender_identity: Woman
+  highest_education: Vocational / cert
+  lang_english: Conversational
+  learning_style: Auditory
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Just starting
+  lstyle_device_ecosystem: Mixed
+  need_for_cognition: High
+  pref_speed_vs_accuracy: Accuracy-leaning
+  prog_typescript: None
+  region: South Asia
+  risk_tolerance: Risk-tolerant
+  role_function: HR
+  sdt_need_autonomy: Average
+  sdt_need_competence: High
+  sdt_need_relatedness: High
+  skill_time_management: Master
+  socioeconomic_band: High income
+  stackoverflow_usage_pattern: Multiple times daily
+  tech_savviness: Comfortable
+  tool_chatgpt: Power user
+  tool_github_copilot: Tried it
+  tool_jetbrains_ides: Regular
+  tool_jira: Occasional
+  tool_microsoft_teams: Tried it
+  tool_python: Occasional
+  tool_trello: Occasional
+  tool_vs_code: Power user
+  tool_zoom: Power user
+  topic_productivity: Interested
+  topic_self_improvement: Neutral
+  topic_technology: Indifferent
+  trait_adaptability: Moderate
+  trait_curiosity: Absent
+  trait_love_of_learning: Moderate
+  val_knowledge_truth: Minor
+  val_personal_growth: Irrelevant
+  values_priority: Tradition
+  years_experience: 11-20

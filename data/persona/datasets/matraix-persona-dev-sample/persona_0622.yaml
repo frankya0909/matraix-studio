@@ -1,0 +1,181 @@
+persona_id: '0622'
+version: '1.0'
+source: synthetic
+display_name: Marco Rossi
+dimensions:
+  age_bracket: 75-84
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_search_answers: Plans partial AI use
+  att_ai: Opposed
+  att_climate_action: Positive
+  att_consumerism: Skeptical
+  att_fast_fashion: Skeptical
+  att_free_speech: Enthusiast
+  att_higher_education: Skeptical
+  att_minimalism: Skeptical
+  att_new_technology: Enthusiast
+  att_organized_religion: Positive
+  bfi2_domain_agreeableness: Low
+  bfi2_domain_conscientiousness: Average
+  bfi2_domain_open_mindedness: Low
+  bfi2_facet_compassion: Average
+  bfi2_facet_intellectual_curiosity: Average
+  bfi2_facet_respectfulness: Very high
+  bfi2_facet_responsibility: Average
+  bfi2_facet_trust: Low
+  big5_altruism: Low
+  big5_immoderation: Low
+  big5_intellect: Average
+  big5_morality: Very low
+  big5_sympathy: Very low
+  big5_trust: Low
+  coding_agent_explanation_preference: Detailed step-by-step reasoning
+  coding_agent_security_expectation: Not a priority
+  coding_agent_usage_frequency: No plans
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_ai_capability_importance: Moderate
+  coding_tool_ethics_blocker: Not a concern
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Minor concern
+  cog_abstraction: Highly abstract
+  cog_ambiguity_tolerance: High
+  cog_assertiveness: Very high
+  cog_attention_span: Short
+  cog_big_picture_vs_detail: Big-picture
+  cog_confidence_calibration: Well-calibrated
+  cog_conflict_approach: Compromising
+  cog_curiosity: High
+  cog_decision_speed: Deliberate
+  cog_detail_orientation: High
+  cog_directness: Indirect
+  cog_emoji_use: Moderate
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: High
+  cog_feedback_receptiveness: Very high
+  cog_formality: Very formal
+  cog_humor: Wholesome
+  cog_learning_pace: Fast
+  cog_open_mindedness: Low
+  cog_optimism: Moderate
+  cog_patience: Moderate
+  cog_perfectionism: High
+  cog_politeness: Polite
+  cog_precision_of_language: Average
+  cog_question_asking: Rarely asks
+  cog_reading_vs_watching: No preference
+  cog_risk_framing: Balanced
+  cog_skepticism: Low
+  cog_storytelling: High
+  cog_use_of_jargon: Heavy
+  cog_verbosity: Rambling
+  cog_visual_vs_verbal: Strongly verbal
+  cult_united_kingdom: Unfamiliar
+  cultural_background: South Asian
+  demo_employment_status: Retired
+  demo_ethnicity_broad: Indigenous
+  demo_generation: Millennial
+  demo_home_language: Mixed languages
+  demo_marital_status: In a relationship
+  demo_parental_status: Grandparent
+  demo_relationship_length: 15+ years
+  demo_religion_affiliation: None
+  domain: Healthcare & Medicine
+  dominant_trait: High extraversion
+  economic_motivation: Cost-sensitive
+  english_proficiency: Intermediate (B1-B2)
+  expertise_gap: Novice asking expert
+  fam_deep_learning: Expert
+  fam_ethics: Proficient
+  fam_machine_learning: Familiar
+  future_developer_skill_belief: Domain expertise
+  gender_identity: Self-described
+  highest_education: Doctorate
+  human_help_boundary_for_ai_coding: When learning deeply
+  ind_technology: Some exposure
+  intent: Brainstorm
+  lang_english: Conversational
+  life_stage: Empty nester
+  lifex_education_journey: Returned as adult
+  lifex_faith_journey: Still searching
+  lifex_formative_decade: 1990s
+  lifex_languages_lifetime: Polyglot
+  lifex_parenting_journey: Teenagers
+  lifex_relationship_history: Remarried
+  lstyle_frugality: Frugal saver
+  lstyle_shopping_style: Impulse buyer
+  lstyle_work_schedule: On-call
+  mft_care_harm: High
+  mft_fairness_cheating: Very high
+  need_for_cognition: High
+  peeve_unexplained_jargon: Neutral
+  pref_city_vs_nature: Either
+  pref_detail_brief_vs_full: Just the gist
+  pref_early_vs_late: Bleeding edge
+  pref_indoor_vs_outdoor: Strongly outdoor
+  pref_logic_vs_intuition: Logic-leaning
+  pref_quality_vs_quantity: Quantity first
+  pref_save_vs_spend: Free spender
+  pref_speed_vs_accuracy: Speed-leaning
+  pref_stability_vs_change: Stability-leaning
+  primary_language: French
+  prior_context: Returning user
+  query_complexity: Adversarial
+  region: Eastern Europe
+  religiosity: Spiritual
+  risk_tolerance: Risk-tolerant
+  safety_sensitivity: Potentially harmful
+  schwartz_value_achievement: High
+  schwartz_value_benevolence: Average
+  schwartz_value_conformity: Low
+  schwartz_value_hedonism: Very high
+  schwartz_value_self_direction: Very high
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: Very low
+  sdt_need_competence: Very low
+  seniority: C-suite
+  skill_empathy: Master
+  skill_fact_checking: Beginner
+  socioeconomic_band: Upper-middle
+  tech_savviness: Reluctant
+  tone_expected: Playful
+  tool_chatgpt: Regular
+  topic_activism: Passionate
+  topic_environment: Passionate
+  topic_history: Averse
+  topic_mindfulness: Averse
+  topic_pets: Interested
+  topic_philosophy: Averse
+  topic_productivity: Averse
+  topic_religion: Passionate
+  topic_science: Neutral
+  topic_self_improvement: Indifferent
+  topic_spirituality: Interested
+  topic_sustainability: Averse
+  topic_technology: Passionate
+  topic_travel: Neutral
+  topic_volunteering: Interested
+  trait_adaptability: Absent
+  trait_capacity_for_love: Slight
+  trait_discipline: Absent
+  trait_empathy: Slight
+  trait_fairness: Moderate
+  trait_honesty: Moderate
+  trait_kindness: Moderate
+  trait_open_mindedness: Strong
+  trait_perspective: Strong
+  trait_prudence: Moderate
+  trait_self_regulation: Absent
+  trait_social_intelligence: Absent
+  val_equality: Important
+  val_helping_others: Moderate
+  val_integrity_honesty: Important
+  val_justice_fairness: Minor
+  val_knowledge_truth: Moderate
+  val_personal_growth: Irrelevant
+  val_sustainability: Irrelevant
+  val_tradition: Core value
+  values_priority: Autonomy
+  years_experience: 6-10

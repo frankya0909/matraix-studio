@@ -1,0 +1,181 @@
+persona_id: '0666'
+version: '1.0'
+source: synthetic
+display_name: Mila Novak
+dimensions:
+  age_bracket: 55-64
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  company_size: SMB (50-500)
+  cult_argentina: Visited
+  cult_australia: Unfamiliar
+  cult_bangladesh: Studied
+  cult_brazil: Lived there
+  cult_canada: Unfamiliar
+  cult_china: Studied
+  cult_egypt: Unfamiliar
+  cult_ethiopia: Unfamiliar
+  cult_france: Unfamiliar
+  cult_germany: Visited
+  cult_greece: Studied
+  cult_india: Lived there
+  cult_indonesia: Lived there
+  cult_iran: Lived there
+  cult_israel: Unfamiliar
+  cult_italy: Visited
+  cult_japan: Lived there
+  cult_kenya: Unfamiliar
+  cult_malaysia: Visited
+  cult_mexico: Native
+  cult_netherlands: Visited
+  cult_new_zealand: Studied
+  cult_nigeria: Native
+  cult_pakistan: Visited
+  cult_philippines: Native
+  cult_poland: Lived there
+  cult_portugal: Lived there
+  cult_russia: Native
+  cult_saudi_arabia: Unfamiliar
+  cult_singapore: Unfamiliar
+  cult_south_africa: Studied
+  cult_south_korea: Native
+  cult_spain: Unfamiliar
+  cult_sweden: Visited
+  cult_thailand: Visited
+  cult_turkey: Visited
+  cult_uae: Studied
+  cult_united_kingdom: Unfamiliar
+  cult_united_states: Lived there
+  cult_vietnam: Unfamiliar
+  cultural_background: Mixed / diaspora
+  demo_children_count: None
+  demo_citizenship_status: Dual national
+  demo_disability_status: Physical
+  demo_employment_status: Student
+  demo_ethnicity_broad: White / European
+  demo_generation: Gen Alpha
+  demo_home_language: Heritage language
+  demo_parental_status: Grandparent
+  demo_veteran_status: Reserve / guard
+  dev_professional_status: Student developer
+  domain: Manufacturing
+  domain_characteristics: Hobbyist
+  dominant_trait: Balanced
+  gender_identity: Self-described
+  github_contribution_mode: Code pusher
+  health_assistive_tech: None
+  health_attention_condition: None
+  health_caregiver_status: Both
+  health_chronic_condition: None
+  health_cognitive_load_capacity: None
+  health_color_vision: Color-blind
+  health_contrast_need: Prefers
+  health_dexterity: Full
+  health_dietary_restriction: None
+  health_energy_level: High
+  health_fitness_level: Fit
+  health_general_health: Good
+  health_health_literacy: None
+  health_hearing: Deaf / hard of hearing
+  health_insurance_status: None
+  health_medication_use: Daily
+  health_mental_health: Thriving
+  health_mobility: Mild limitation
+  health_motion_sensitivity: None
+  health_neurodivergence: Other
+  health_pain_level: None
+  health_sleep_quality: None
+  health_stress_level: None
+  health_text_size_need: Requires
+  health_vision: Normal
+  ind_accounting: Experienced
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: Some exposure
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: Some exposure
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: Veteran
+  ind_technology: None
+  ind_telecommunications: None
+  ind_textiles: None
+  ind_transportation: Veteran
+  ind_travel_tourism: None
+  ind_utilities: None
+  issue_engagement_style: No coding activity
+  life_stage: Mid-life
+  lifex_career_path_shape: Pivoted once
+  lifex_cultural_exposure: Lived across cultures
+  lifex_entrepreneurship_history: Side hustle
+  lifex_formative_decade: 1960s-70s
+  lifex_geographic_mobility: Moved internationally
+  lifex_immigration_generation: Native multi-generational
+  lifex_languages_lifetime: Two
+  lifex_military_history: Never served
+  lifex_parenting_journey: Teenagers
+  lifex_public_recognition: Industry-recognized
+  lifex_travel_breadth: A few countries
+  linkedin_activity: 'null'
+  lstyle_exercise_freq: Weekly
+  lstyle_work_schedule: Shift work
+  major_life_events: None notable
+  open_source_activity_level: No coding activity
+  pr_collaboration_style: Draft / iterative PRs
+  pref_competition_vs_collab: Collaborative
+  pref_team_vs_solo: Solo-leaning
+  pref_work_location: Strongly remote
+  region: Western Europe
+  register: Regional dialect
+  release_maintenance_orientation: No coding activity
+  research_output: None
+  risk_tolerance: Risk-tolerant
+  role_function: Marketing
+  safety_sensitivity: Benign
+  schwartz_value_achievement: Very high
+  sdt_need_competence: Very low
+  seniority: Retired
+  socioeconomic_band: Middle
+  sport_soccer: Follow
+  topic_fitness: Neutral
+  topic_sports: Averse
+  urbanicity: Dense urban
+  val_achievement: Irrelevant
+  val_career_success: Irrelevant
+  val_health: Moderate
+  values_priority: Achievement
+  years_experience: 11-20

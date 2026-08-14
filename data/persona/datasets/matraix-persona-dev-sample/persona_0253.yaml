@@ -1,0 +1,76 @@
+persona_id: '0253'
+version: '1.0'
+source: synthetic
+display_name: Arjun Mehta
+dimensions:
+  age_bracket: 65-74
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Plans mostly AI use
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Enthusiast
+  att_online_reviews: Skeptical
+  att_open_source: Enthusiast
+  code_comment_style: Sparse inline comments
+  code_modularity_preference: Context-dependent
+  codebase_onboarding_style: Experiments by changing code
+  coding_agent_failure_tolerance: Low tolerance with easy rollback
+  coding_agent_usage_frequency: Daily
+  coding_ai_usage_frequency: Monthly or infrequent
+  cog_detail_orientation: Moderate
+  cog_reading_vs_watching: No preference
+  company_size: Academia
+  demo_employment_status: Unemployed
+  demo_generation: Gen Z
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Student developer
+  dev_role_archetype: Data / ML developer
+  domain: Agriculture
+  domain_characteristics: Student
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Familiar
+  fam_computer_networking: Familiar
+  fam_databases: Aware
+  fam_devops: Aware
+  fam_operating_systems: Familiar
+  gender_identity: Non-binary
+  highest_education: Associate's
+  life_stage: Student
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Largely self-taught
+  lstyle_commute_mode: Bike
+  lstyle_device_ecosystem: Linux
+  multilingualism: Monolingual
+  pref_speed_vs_accuracy: Speed-leaning
+  region: East Asia
+  risk_tolerance: Risk-averse
+  role_function: Clinical
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tool_aws: Occasional
+  tool_chatgpt: Regular
+  tool_docker: Never used
+  tool_jetbrains_ides: Occasional
+  tool_jira: Never used
+  tool_microsoft_teams: Never used
+  tool_slack: Occasional
+  tool_sql: Occasional
+  tool_terraform: Occasional
+  tool_trello: Tried it
+  tool_vim: Occasional
+  tool_vs_code: Power user
+  tool_zoom: Regular
+  topic_self_improvement: Averse
+  trait_adaptability: Absent
+  trait_love_of_learning: Signature
+  values_priority: Tradition
+  years_experience: 20+

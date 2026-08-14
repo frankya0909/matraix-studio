@@ -1,0 +1,67 @@
+persona_id: '0604'
+version: '1.0'
+source: synthetic
+display_name: Mila Novak
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Plans partial AI use
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Currently mostly AI-assisted
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_project_planning: Plans partial AI use
+  ai_task_testing: Currently partially AI-assisted
+  att_new_technology: Enthusiast
+  att_online_reviews: Enthusiast
+  codebase_onboarding_style: Experiments by changing code
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  debugging_strategy: Add logging / instrumentation
+  demo_employment_status: Gig / freelance
+  dev_professional_status: Learning to code
+  dev_role_archetype: Data / ML developer
+  domain: Social Sciences
+  domain_characteristics: Practitioner
+  dominant_trait: High neuroticism
+  fam_cloud_infrastructure: Aware
+  fam_compilers: Expert
+  fam_computer_graphics: Aware
+  fam_databases: Familiar
+  gender_identity: Self-described
+  highest_education: Secondary
+  lang_english: Conversational
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Largely self-taught
+  lstyle_commute_mode: Bike
+  lstyle_device_ecosystem: Windows
+  pref_speed_vs_accuracy: Speed first
+  prog_c: Familiar
+  prog_javascript: Familiar
+  prog_python: Proficient
+  prog_rust: Proficient
+  region: Western Europe
+  risk_tolerance: Risk-tolerant
+  role_function: Design
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Never used
+  tool_chatgpt: Never used
+  tool_jetbrains_ides: Tried it
+  tool_python: Power user
+  tool_r: Never used
+  tool_sql: Regular
+  tool_vs_code: Occasional
+  topic_productivity: Averse
+  topic_self_improvement: Neutral
+  trait_adaptability: Strong
+  trait_love_of_learning: Slight
+  val_achievement: Core value
+  val_independence: Important
+  val_knowledge_truth: Core value
+  val_personal_growth: Moderate
+  values_priority: Autonomy
+  years_experience: 0-2

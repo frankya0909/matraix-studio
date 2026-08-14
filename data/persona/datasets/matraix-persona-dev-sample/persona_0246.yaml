@@ -1,0 +1,258 @@
+persona_id: '0246'
+version: '1.0'
+source: synthetic
+display_name: Maya Patel
+dimensions:
+  age_bracket: 65-74
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_search_answers: Plans mostly AI use
+  att_ai: Skeptical
+  att_higher_education: Skeptical
+  att_new_technology: Positive
+  att_working_from_office: Skeptical
+  bfi2_domain_agreeableness: Very low
+  bfi2_domain_conscientiousness: Very low
+  bfi2_facet_compassion: Average
+  bfi2_facet_respectfulness: Very high
+  bfi2_facet_responsibility: Very low
+  bfi2_facet_trust: Very low
+  big5_altruism: Low
+  big5_cooperation: Low
+  big5_dutifulness: Average
+  big5_friendliness: High
+  big5_morality: Low
+  big5_sympathy: Average
+  big5_trust: Very high
+  coding_agent_explanation_preference: Concise summary only
+  coding_agent_security_expectation: Security review only for sensitive areas
+  coding_agent_usage_frequency: Daily
+  coding_ai_complexity_comfort: Comfortable with bounded complex tasks
+  coding_ai_learning_source: AI-enabled coding tools
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_ai_capability_importance: Critical
+  coding_tool_alternative_sensitivity: Moderate concern
+  coding_tool_ethics_blocker: Minor concern
+  coding_tool_obsolescence_blocker: Moderate concern
+  coding_tool_reliability_latency_importance: Low
+  coding_tool_security_privacy_blocker: Major concern
+  cog_abstraction: Highly abstract
+  cog_ambiguity_tolerance: Moderate
+  cog_assertiveness: Very high
+  cog_attention_span: Short
+  cog_big_picture_vs_detail: Big-picture
+  cog_confidence_calibration: Underconfident
+  cog_conflict_approach: Confronting
+  cog_curiosity: Low
+  cog_decision_speed: Balanced
+  cog_detail_orientation: Moderate
+  cog_directness: Balanced
+  cog_emoji_use: Rare
+  cog_emotional_expressiveness: Very high
+  cog_empathy_expression: Moderate
+  cog_feedback_receptiveness: Very high
+  cog_formality: Casual
+  cog_humor: Sarcastic
+  cog_learning_pace: Average
+  cog_open_mindedness: High
+  cog_optimism: Very high
+  cog_patience: Moderate
+  cog_perfectionism: Very high
+  cog_politeness: Brusque
+  cog_precision_of_language: Average
+  cog_question_asking: Rarely asks
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: High
+  cog_storytelling: Moderate
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Rambling
+  cult_argentina: Unfamiliar
+  cult_australia: Studied
+  cult_bangladesh: Lived there
+  cult_brazil: Studied
+  cult_canada: Lived there
+  cult_china: Studied
+  cult_egypt: Visited
+  cult_ethiopia: Lived there
+  cult_france: Native
+  cult_germany: Unfamiliar
+  cult_greece: Visited
+  cult_india: Unfamiliar
+  cult_indonesia: Studied
+  cult_iran: Lived there
+  cult_israel: Visited
+  cult_italy: Unfamiliar
+  cult_japan: Studied
+  cult_kenya: Unfamiliar
+  cult_malaysia: Studied
+  cult_mexico: Studied
+  cult_netherlands: Unfamiliar
+  cult_new_zealand: Studied
+  cult_nigeria: Visited
+  cult_pakistan: Visited
+  cult_philippines: Studied
+  cult_poland: Studied
+  cult_portugal: Native
+  cult_russia: Visited
+  cult_saudi_arabia: Unfamiliar
+  cult_singapore: Unfamiliar
+  cult_south_africa: Visited
+  cult_south_korea: Visited
+  cult_spain: Unfamiliar
+  cult_sweden: Studied
+  cult_thailand: Lived there
+  cult_turkey: Studied
+  cult_uae: Visited
+  cult_united_kingdom: Visited
+  cult_united_states: Studied
+  cult_vietnam: Native
+  cultural_background: Individualist (Western)
+  demo_children_count: None
+  demo_employment_status: Retired
+  demo_ethnicity_broad: Middle Eastern
+  demo_generation: Gen X
+  demo_home_language: Bilingual home
+  demo_marital_status: Widowed
+  demo_parental_status: Step / foster parent
+  demo_relationship_length: 15+ years
+  demo_religion_affiliation: None
+  developer_help_seeking_preference: Search docs first
+  device_context: Accessibility tool
+  domain: Agriculture
+  dominant_trait: High conscientiousness
+  dospert_ethical_risk_tolerance: Very low
+  dospert_health_safety_risk_tolerance: Low
+  economic_motivation: Indifferent
+  english_proficiency: Fluent (C1-C2)
+  expertise_gap: Expert testing the system
+  fam_deep_learning: Proficient
+  fam_ethics: Expert
+  fam_human_computer_interaction: Proficient
+  fam_linguistics: Proficient
+  fam_machine_learning: Proficient
+  fam_natural_language_processing: Proficient
+  fam_philosophy: Expert
+  future_developer_skill_belief: Problem decomposition
+  gender_identity: Self-described
+  highest_education: Bachelor's
+  human_help_boundary_for_ai_coding: When comparing approaches
+  ind_technology: Veteran
+  intent: Debug / troubleshoot
+  interpersonal_agency_dominance: High
+  interpersonal_communion_warmth: High
+  lang_english: Basic
+  life_stage: Early career
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Vocational / trade
+  lifex_entrepreneurship_history: Exited a company
+  lifex_faith_journey: Lapsed / left faith
+  lifex_formative_decade: 2000s
+  lifex_immigration_generation: Third+ generation
+  lifex_languages_lifetime: Three
+  lifex_relationship_history: A few relationships
+  lstyle_screen_time: 4-8 hrs
+  lstyle_work_schedule: 9-to-5
+  media_diet: Video-first
+  mft_authority_subversion: High
+  mft_care_harm: Average
+  mft_fairness_cheating: Average
+  mft_loyalty_betrayal: Low
+  modality_pref: Step-by-step
+  need_for_cognition: Very low
+  pref_competition_vs_collab: Balanced
+  pref_detail_brief_vs_full: Just the gist
+  pref_early_vs_late: Laggard
+  pref_quality_vs_quantity: Quantity-leaning
+  pref_speed_vs_accuracy: Accuracy first
+  pref_text_vs_call: Prefers calls
+  primary_language: English
+  prior_context: Long ongoing project
+  query_complexity: Ambiguous / underspecified
+  region: South Asia
+  religiosity: Devout
+  risk_tolerance: Balanced
+  safety_sensitivity: Sensitive personal
+  schwartz_value_achievement: High
+  schwartz_value_benevolence: High
+  schwartz_value_conformity: High
+  schwartz_value_hedonism: High
+  schwartz_value_power: High
+  schwartz_value_security: Very high
+  schwartz_value_self_direction: Very high
+  schwartz_value_stimulation: Average
+  schwartz_value_tradition: Very low
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: Low
+  sdt_need_competence: Average
+  sdt_need_relatedness: Very high
+  seniority: Manager
+  skill_active_listening: Intermediate
+  skill_empathy: Beginner
+  skill_networking: Beginner
+  socioeconomic_band: Upper-middle
+  tech_savviness: Comfortable
+  tone_expected: Blunt
+  tool_chatgpt: Power user
+  tool_claude: Tried it
+  topic_languages: Indifferent
+  topic_mindfulness: Neutral
+  topic_productivity: Neutral
+  topic_religion: Interested
+  topic_self_improvement: Neutral
+  topic_technology: Indifferent
+  topic_travel: Passionate
+  topic_volunteering: Passionate
+  trait_adaptability: Slight
+  trait_ambition: Signature
+  trait_capacity_for_love: Signature
+  trait_creativity: Strong
+  trait_curiosity: Moderate
+  trait_discipline: Moderate
+  trait_empathy: Signature
+  trait_fairness: Slight
+  trait_generosity: Absent
+  trait_honesty: Slight
+  trait_hope_optimism: Signature
+  trait_kindness: Signature
+  trait_love_of_learning: Moderate
+  trait_loyalty: Moderate
+  trait_open_mindedness: Strong
+  trait_perseverance: Strong
+  trait_perspective: Strong
+  trait_prudence: Signature
+  trait_resilience: Strong
+  trait_self_regulation: Absent
+  trait_social_intelligence: Signature
+  trait_teamwork: Moderate
+  trait_zest: Slight
+  trust_level: Skeptical
+  val_achievement: Core value
+  val_adventure: Irrelevant
+  val_career_success: Core value
+  val_community: Irrelevant
+  val_creativity_self_expression: Core value
+  val_equality: Core value
+  val_family: Core value
+  val_fun_enjoyment: Moderate
+  val_health: Irrelevant
+  val_helping_others: Core value
+  val_independence: Important
+  val_integrity_honesty: Minor
+  val_justice_fairness: Minor
+  val_knowledge_truth: Moderate
+  val_loyalty: Moderate
+  val_order_structure: Minor
+  val_patriotism: Minor
+  val_personal_freedom: Irrelevant
+  val_personal_growth: Moderate
+  val_power_influence: Moderate
+  val_recognition: Minor
+  val_security_stability: Irrelevant
+  val_social_status: Irrelevant
+  val_spirituality_faith: Core value
+  val_sustainability: Minor
+  val_tradition: Minor
+  val_wealth: Irrelevant
+  values_priority: Tradition
+  years_experience: 11-20

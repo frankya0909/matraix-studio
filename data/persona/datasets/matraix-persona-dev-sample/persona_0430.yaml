@@ -1,0 +1,44 @@
+persona_id: '0430'
+version: '1.0'
+source: synthetic
+display_name: Nadia Rahman
+dimensions:
+  age_bracket: 45-54
+  bfi2_facet_anxiety: High
+  bfi2_facet_assertiveness: Very high
+  bfi2_facet_trust: Very low
+  big5_anxiety: Very high
+  big5_imagination: Very low
+  big5_morality: Low
+  big5_self_discipline: Low
+  domain: Engineering
+  dominant_trait: High openness
+  gender_identity: Self-described
+  health_caregiver_status: Both
+  health_chronic_condition: Multiple
+  health_sleep_quality: Excellent
+  highest_education: Master's
+  life_stage: Career change
+  lifex_education_journey: Advanced degrees
+  lifex_entrepreneurship_history: Founded once
+  lifex_relationship_history: Widowed
+  lstyle_cooking_freq: Daily
+  lstyle_pet_ownership: Other
+  lstyle_shopping_style: Impulse buyer
+  mft_authority_subversion: Low
+  mft_care_harm: Very low
+  mft_fairness_cheating: Very high
+  mft_liberty_oppression: High
+  mft_sanctity_degradation: Very low
+  pref_logic_vs_intuition: Pure intuition
+  region: Sub-Saharan Africa
+  risk_tolerance: Risk-averse
+  socioeconomic_band: Low income
+  sport_cycling: Follow
+  topic_baking: Neutral
+  topic_cycling: Indifferent
+  topic_interior_design: Indifferent
+  topic_motorcycles: Interested
+  topic_pets: Interested
+  topic_tea: Passionate
+  values_priority: Community

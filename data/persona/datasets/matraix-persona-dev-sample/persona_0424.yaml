@@ -1,0 +1,238 @@
+persona_id: '0424'
+version: '1.0'
+source: synthetic
+display_name: Ava Martinez
+dimensions:
+  age_bracket: 5-12
+  att_risk_taking: Enthusiast
+  company_size: NGO
+  cultural_background: Indigenous
+  demo_citizenship_status: Citizen by birth
+  demo_employment_status: Self-employed
+  demo_generation: Millennial
+  demo_veteran_status: Reserve / guard
+  dev_professional_status: Former / inactive developer
+  domain: Software & AI
+  domain_characteristics: Educator
+  dominant_trait: High conscientiousness
+  english_proficiency: Native
+  fam_sports_science: Expert
+  gender_identity: Woman
+  hob_horseback_riding: Curious
+  ind_accounting: None
+  ind_advertising: Experienced
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: Experienced
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_energy: Experienced
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: Veteran
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: Some exposure
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: Veteran
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: Some exposure
+  ind_technology: None
+  ind_telecommunications: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  lang_afrikaans: None
+  lang_amharic: None
+  lang_arabic: Basic
+  lang_bengali: Fluent
+  lang_cantonese: None
+  lang_czech: None
+  lang_danish: None
+  lang_dutch: None
+  lang_english: Native
+  lang_finnish: None
+  lang_french: None
+  lang_german: Basic
+  lang_greek: None
+  lang_gujarati: None
+  lang_hausa: None
+  lang_hebrew: Basic
+  lang_hindi: Fluent
+  lang_hungarian: None
+  lang_igbo: None
+  lang_indonesian: None
+  lang_italian: None
+  lang_japanese: None
+  lang_korean: Native
+  lang_malay: None
+  lang_mandarin: None
+  lang_marathi: None
+  lang_norwegian: Fluent
+  lang_persian: None
+  lang_polish: None
+  lang_portuguese: None
+  lang_punjabi: None
+  lang_romanian: None
+  lang_russian: None
+  lang_serbian: None
+  lang_spanish: Conversational
+  lang_swahili: None
+  lang_swedish: None
+  lang_tagalog: None
+  lang_tamil: None
+  lang_telugu: Conversational
+  lang_thai: Conversational
+  lang_turkish: None
+  lang_ukrainian: None
+  lang_urdu: None
+  lang_vietnamese: None
+  lang_yoruba: None
+  lang_zulu: None
+  life_stage: Student
+  lifex_adversity_level: Sheltered
+  lifex_career_path_shape: Multiple pivots
+  lifex_cultural_exposure: Monocultural
+  lifex_entrepreneurship_history: Never considered
+  lifex_formative_decade: 1990s
+  lifex_geographic_mobility: Never left hometown
+  lifex_health_journey: No major events
+  lifex_immigration_generation: Third+ generation
+  lifex_languages_lifetime: Polyglot
+  lifex_military_history: Served briefly
+  lifex_public_recognition: Private life
+  lifex_travel_breadth: Never left country
+  lifex_turning_point: Reinvention
+  lstyle_exercise_freq: Rarely
+  lstyle_hobby_intensity: Obsessive
+  major_life_events: Caregiving
+  multilingualism: Trilingual+
+  need_for_cognition: Very low
+  primary_language: Portuguese
+  region: Oceania
+  risk_tolerance: Risk-tolerant
+  role_function: Clinical
+  safety_sensitivity: High-stakes (medical/legal/financial)
+  schwartz_value_achievement: Very high
+  schwartz_value_benevolence: Low
+  schwartz_value_conformity: High
+  schwartz_value_hedonism: High
+  schwartz_value_power: Very high
+  schwartz_value_security: High
+  schwartz_value_self_direction: High
+  schwartz_value_stimulation: Average
+  schwartz_value_tradition: Low
+  schwartz_value_universalism: Very low
+  sdt_need_autonomy: Average
+  sdt_need_competence: Average
+  sdt_need_relatedness: Very low
+  socioeconomic_band: Middle
+  sport_american_football: None
+  sport_archery: None
+  sport_badminton: None
+  sport_baseball: None
+  sport_basketball: None
+  sport_bowling: None
+  sport_boxing: None
+  sport_climbing: None
+  sport_cricket: None
+  sport_crossfit: None
+  sport_cycling: None
+  sport_darts: None
+  sport_equestrian: Play
+  sport_esports: None
+  sport_fencing: None
+  sport_golf: None
+  sport_gymnastics: None
+  sport_hockey: None
+  sport_martial_arts: None
+  sport_mma: None
+  sport_pilates: None
+  sport_rowing: None
+  sport_rugby: None
+  sport_running: None
+  sport_sailing: None
+  sport_skateboarding: None
+  sport_skiing: None
+  sport_snowboarding: None
+  sport_soccer: Follow
+  sport_squash: None
+  sport_surfing: None
+  sport_swimming: None
+  sport_table_tennis: Play
+  sport_tennis: None
+  sport_track_field: None
+  sport_triathlon: None
+  sport_volleyball: None
+  sport_weightlifting: Casual
+  sport_wrestling: None
+  sport_yoga: None
+  topic_fitness: Passionate
+  topic_sports: Neutral
+  trait_adaptability: Signature
+  trait_ambition: Absent
+  trait_appreciation_of_beauty: Moderate
+  trait_bravery: Slight
+  trait_capacity_for_love: Absent
+  trait_competitiveness: Absent
+  trait_creativity: Strong
+  trait_curiosity: Slight
+  trait_discipline: Slight
+  trait_empathy: Moderate
+  trait_fairness: Moderate
+  trait_forgiveness: Slight
+  trait_generosity: Absent
+  trait_gratitude: Strong
+  trait_honesty: Slight
+  trait_hope_optimism: Moderate
+  trait_humility: Strong
+  trait_kindness: Strong
+  trait_leadership: Moderate
+  trait_love_of_learning: Slight
+  trait_loyalty: Moderate
+  trait_open_mindedness: Strong
+  trait_perseverance: Strong
+  trait_perspective: Absent
+  trait_playfulness: Strong
+  trait_prudence: Signature
+  trait_resilience: Slight
+  trait_self_regulation: Slight
+  trait_social_intelligence: Strong
+  trait_spirituality: Strong
+  trait_teamwork: Slight
+  trait_zest: Moderate
+  val_achievement: Core value
+  val_adventure: Moderate
+  val_career_success: Important
+  val_health: Important
+  val_patriotism: Moderate
+  val_personal_growth: Irrelevant
+  val_recognition: Irrelevant
+  val_social_status: Important
+  values_priority: Novelty

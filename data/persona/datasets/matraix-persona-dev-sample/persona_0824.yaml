@@ -1,0 +1,134 @@
+persona_id: 0824
+version: '1.0'
+source: synthetic
+display_name: Tendai Moyo
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Plans partial AI use
+  ai_task_search_answers: Currently partially AI-assisted
+  ai_task_testing: Plans mostly AI use
+  att_ai: Enthusiast
+  att_rapid_change: Positive
+  code_comment_style: Mixed approach
+  codebase_onboarding_style: Reads architecture / docs first
+  coding_agent_adoption_barrier: Cost
+  coding_agent_control_expectation: Agent may edit within scoped files
+  coding_agent_security_expectation: Security review only for sensitive areas
+  coding_agent_usage_frequency: No plans
+  coding_agent_workflow_impact: Negative / slowdown
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_job_threat_perception: Minor long-term concern
+  coding_ai_learning_source: Documentation / tutorials
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Daily
+  coding_tool_ai_capability_importance: Low
+  coding_tool_alternative_sensitivity: Hard blocker
+  coding_tool_api_completeness_importance: High
+  coding_tool_ethics_blocker: Minor concern
+  coding_tool_obsolescence_blocker: Hard blocker
+  coding_tool_open_source_importance: High
+  coding_tool_reliability_latency_importance: Not a factor
+  coding_tool_security_privacy_blocker: Not a concern
+  cog_big_picture_vs_detail: Detail
+  cog_learning_pace: Fast
+  cog_skepticism: Very high
+  company_size: Enterprise (5k+)
+  decision_style: Directive
+  demo_employment_status: Full-time
+  demo_generation: Gen X
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Professional developer
+  dev_role_archetype: Game developer
+  dev_toolchain_complexity: Large integrated toolchain
+  domain: Law & Policy
+  dominant_trait: High conscientiousness
+  dospert_ethical_risk_tolerance: Very high
+  fam_cloud_infrastructure: Expert
+  fam_databases: Expert
+  fam_devops: Aware
+  fam_natural_language_processing: Aware
+  fam_operating_systems: Familiar
+  future_developer_skill_belief: Problem decomposition
+  gender_identity: Non-binary
+  highest_education: Vocational / cert
+  human_help_boundary_for_ai_coding: Rarely needs human help
+  ind_technology: Some exposure
+  learning_style: Kinesthetic
+  life_stage: Early career
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Largely self-taught
+  lstyle_work_schedule: 9-to-5
+  mft_authority_subversion: Very high
+  mft_care_harm: Very high
+  mft_fairness_cheating: Very low
+  mft_liberty_oppression: Very high
+  mft_loyalty_betrayal: Very high
+  mft_sanctity_degradation: Very low
+  need_for_cognition: Low
+  pref_early_vs_late: Late adopter
+  pref_novelty_vs_familiarity: Always familiar
+  pref_quality_vs_quantity: Quality first
+  pref_speed_vs_accuracy: Speed first
+  pref_team_vs_solo: Solo-leaning
+  region: Oceania
+  risk_tolerance: Balanced
+  role_function: Executive
+  schwartz_value_achievement: Very low
+  schwartz_value_benevolence: Average
+  schwartz_value_conformity: Very low
+  schwartz_value_hedonism: High
+  schwartz_value_power: High
+  schwartz_value_security: High
+  schwartz_value_self_direction: Average
+  schwartz_value_stimulation: Very low
+  schwartz_value_tradition: High
+  schwartz_value_universalism: Very low
+  sdt_need_autonomy: Very high
+  sdt_need_competence: Average
+  sdt_need_relatedness: High
+  seniority: Entry
+  skill_code_review: Beginner
+  skill_coding: Master
+  skill_debugging: Beginner
+  skill_leadership: Beginner
+  skill_mentoring: Master
+  skill_people_management: Master
+  skill_problem_solving: Intermediate
+  skill_system_design: Advanced
+  socioeconomic_band: Middle
+  stackoverflow_participation_style: Answers questions
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tech_savviness: Avoidant
+  tool_asana: Occasional
+  tool_aws: Tried it
+  tool_chatgpt: Regular
+  tool_claude: Occasional
+  tool_docker: Tried it
+  tool_git: Power user
+  tool_github: Tried it
+  tool_gitlab: Regular
+  tool_vim: Power user
+  tool_vs_code: Regular
+  trait_adaptability: Moderate
+  trait_curiosity: Strong
+  trait_hope_optimism: Signature
+  trait_leadership: Strong
+  trait_love_of_learning: Moderate
+  val_community: Minor
+  val_independence: Irrelevant
+  val_personal_freedom: Important
+  val_personal_growth: Core value
+  val_recognition: Minor
+  val_security_stability: Irrelevant
+  values_priority: Achievement
+  years_experience: 11-20

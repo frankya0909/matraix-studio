@@ -1,0 +1,193 @@
+persona_id: 0689
+version: '1.0'
+source: synthetic
+display_name: Liam Murphy
+dimensions:
+  age_bracket: 18-24
+  ai_task_code_generation: Not applicable
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Not applicable
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Not applicable
+  ai_task_refactoring: Currently mostly AI-assisted
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Not applicable
+  att_ai: Opposed
+  att_new_technology: Neutral
+  att_organized_religion: Skeptical
+  bfi2_domain_agreeableness: High
+  bfi2_facet_compassion: Low
+  bfi2_facet_respectfulness: Average
+  bfi2_facet_trust: Low
+  big5_altruism: Very high
+  big5_morality: Very high
+  big5_sympathy: High
+  big5_trust: Low
+  coding_agent_adoption_barrier: Security / privacy / compliance
+  coding_agent_context_sharing_comfort: Avoids sharing proprietary code
+  coding_agent_control_expectation: Read-only assistance preferred
+  coding_agent_explanation_preference: Detailed step-by-step reasoning
+  coding_agent_failure_tolerance: High tolerance for experimental work
+  coding_agent_memory_preference: Prefers stateless interactions
+  coding_agent_security_expectation: Relies on human review
+  coding_tool_ethics_blocker: Hard blocker
+  cog_abstraction: Very concrete
+  cog_ambiguity_tolerance: Very high
+  cog_assertiveness: High
+  cog_big_picture_vs_detail: Detail
+  cog_curiosity: Low
+  cog_detail_orientation: Low
+  cog_directness: Direct
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: Very high
+  cog_formality: Casual
+  cog_open_mindedness: Moderate
+  cog_optimism: Moderate
+  cog_patience: Very high
+  cog_perfectionism: Very high
+  cog_politeness: Brusque
+  cog_precision_of_language: Precise
+  cog_risk_framing: Balanced
+  cog_skepticism: Very high
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Concise
+  cult_united_states: Visited
+  cultural_background: Indigenous
+  demo_employment_status: Student
+  demo_ethnicity_broad: Hispanic / Latino
+  demo_generation: Gen Alpha
+  demo_home_language: Same as primary
+  demo_marital_status: Domestic partnership
+  demo_parental_status: Step / foster parent
+  demo_relationship_length: 15+ years
+  demo_religion_affiliation: Hindu
+  domain: Natural Sciences
+  dominant_trait: High openness
+  dospert_health_safety_risk_tolerance: Average
+  english_proficiency: Intermediate (B1-B2)
+  expertise_gap: Expert testing the system
+  fam_deep_learning: Proficient
+  fam_ethics: Expert
+  fam_machine_learning: Familiar
+  fam_natural_language_processing: Aware
+  fam_philosophy: Proficient
+  fam_religious_studies: Familiar
+  fam_theology: Expert
+  gender_identity: Self-described
+  highest_education: Secondary
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: Some exposure
+  ind_automotive: None
+  ind_banking: Veteran
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: Experienced
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: Some exposure
+  ind_e_commerce: None
+  ind_energy: Some exposure
+  ind_entertainment: None
+  ind_finance: Some exposure
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: Veteran
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: Veteran
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: None
+  ind_technology: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  intent: Decide
+  interpersonal_communion_warmth: Very high
+  lang_english: Native
+  life_stage: Empty nester
+  lifex_education_journey: Traditional track
+  lifex_faith_journey: Always secular
+  lifex_formative_decade: 2000s
+  lifex_languages_lifetime: Three
+  lifex_parenting_journey: Grown children
+  lifex_relationship_history: A few relationships
+  lstyle_work_schedule: Freelance
+  mft_authority_subversion: Low
+  mft_care_harm: Low
+  mft_fairness_cheating: Very high
+  mft_sanctity_degradation: Low
+  multilingualism: Bilingual
+  need_for_cognition: Very high
+  pref_competition_vs_collab: Competitive
+  pref_detail_brief_vs_full: Every detail
+  pref_early_vs_late: Mainstream
+  pref_quality_vs_quantity: Quantity first
+  pref_speed_vs_accuracy: Speed first
+  pref_stability_vs_change: Craves stability
+  primary_language: Swahili
+  prior_context: Frustrated re-ask
+  region: South Asia
+  religiosity: Secular
+  risk_tolerance: Risk-averse
+  safety_sensitivity: Sensitive personal
+  schwartz_value_benevolence: Average
+  schwartz_value_conformity: Low
+  schwartz_value_security: Low
+  schwartz_value_tradition: Very high
+  schwartz_value_universalism: Low
+  sdt_need_competence: Low
+  sdt_need_relatedness: High
+  skill_empathy: Intermediate
+  skill_fact_checking: Master
+  socioeconomic_band: Lower-middle
+  tech_savviness: Cautious adopter
+  tone_expected: Formal
+  tool_chatgpt: Occasional
+  topic_parenting: Interested
+  topic_religion: Neutral
+  topic_spirituality: Indifferent
+  topic_technology: Neutral
+  trait_capacity_for_love: Slight
+  trait_empathy: Signature
+  trait_honesty: Signature
+  trait_kindness: Slight
+  trait_spirituality: Moderate
+  trust_level: Hostile
+  val_community: Core value
+  val_equality: Core value
+  val_family: Minor
+  val_helping_others: Moderate
+  val_integrity_honesty: Minor
+  val_justice_fairness: Irrelevant
+  val_knowledge_truth: Important
+  val_loyalty: Important
+  val_security_stability: Minor
+  val_spirituality_faith: Irrelevant
+  val_tradition: Irrelevant
+  values_priority: Security

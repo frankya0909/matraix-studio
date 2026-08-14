@@ -1,0 +1,44 @@
+persona_id: 0979
+version: '1.0'
+source: synthetic
+display_name: Sienna Carter
+dimensions:
+  age_bracket: 18-24
+  bfi2_facet_anxiety: Average
+  bfi2_facet_assertiveness: Average
+  bfi2_facet_trust: Average
+  big5_anxiety: Very high
+  big5_imagination: Low
+  big5_morality: Very high
+  big5_self_discipline: High
+  domain: Natural Sciences
+  dominant_trait: High neuroticism
+  gender_identity: Woman
+  health_caregiver_status: Elder caregiver
+  health_chronic_condition: Managed
+  health_sleep_quality: Excellent
+  highest_education: No formal
+  life_stage: Mid-life
+  lifex_education_journey: Vocational / trade
+  lifex_entrepreneurship_history: Founded once
+  lifex_relationship_history: Married once
+  lstyle_cooking_freq: Daily
+  lstyle_pet_ownership: Other
+  lstyle_shopping_style: Impulse buyer
+  mft_authority_subversion: Average
+  mft_care_harm: Very low
+  mft_fairness_cheating: High
+  mft_liberty_oppression: High
+  mft_sanctity_degradation: Average
+  pref_logic_vs_intuition: Pure intuition
+  region: Western Europe
+  risk_tolerance: Risk-seeking
+  socioeconomic_band: Low income
+  sport_cycling: Casual
+  topic_baking: Indifferent
+  topic_cycling: Indifferent
+  topic_interior_design: Interested
+  topic_motorcycles: Averse
+  topic_pets: Passionate
+  topic_tea: Averse
+  values_priority: Achievement

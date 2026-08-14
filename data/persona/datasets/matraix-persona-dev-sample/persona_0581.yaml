@@ -1,0 +1,71 @@
+persona_id: 0581
+version: '1.0'
+source: synthetic
+display_name: Mila Novak
+dimensions:
+  age_bracket: 65-74
+  att_ai: Enthusiast
+  att_new_technology: Neutral
+  att_open_source: Positive
+  code_function_length: Very small functions (5-10 lines)
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_agent_usage_frequency: No plans
+  coding_ai_job_threat_perception: Minor long-term concern
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Monthly or infrequent
+  cog_reading_vs_watching: Prefers video
+  company_size: NGO
+  demo_employment_status: Self-employed
+  demo_generation: Boomer
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Student developer
+  dev_role_archetype: Full-stack developer
+  domain: Business & Management
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High extraversion
+  dospert_ethical_risk_tolerance: Low
+  emotional_state: Curious
+  fam_cloud_infrastructure: Aware
+  fam_databases: Proficient
+  fam_devops: Aware
+  fam_operating_systems: Expert
+  gender_identity: Non-binary
+  highest_education: No formal
+  human_help_boundary_for_ai_coding: When context is hard to explain
+  ind_retail: Experienced
+  lang_english: Basic
+  learning_style: Mixed
+  life_stage: Retirement
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Traditional track
+  lstyle_commute_mode: Bike
+  mft_care_harm: Very high
+  mft_fairness_cheating: Very low
+  mft_liberty_oppression: Very low
+  open_source_activity_level: No coding activity
+  pref_speed_vs_accuracy: Speed first
+  region: Eastern Europe
+  risk_tolerance: Balanced
+  role_function: Marketing
+  schwartz_value_achievement: Low
+  schwartz_value_self_direction: Low
+  sdt_need_autonomy: Average
+  sdt_need_competence: Very low
+  sdt_need_relatedness: Average
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Multiple times daily
+  tool_chatgpt: Never used
+  tool_jira: Never used
+  tool_microsoft_teams: Regular
+  tool_notion: Regular
+  tool_python: Tried it
+  tool_slack: Tried it
+  trait_adaptability: Signature
+  trait_teamwork: Slight
+  val_achievement: Irrelevant
+  val_community: Irrelevant
+  val_knowledge_truth: Important
+  values_priority: Achievement
+  years_experience: 0-2

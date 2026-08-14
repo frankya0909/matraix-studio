@@ -1,0 +1,86 @@
+persona_id: 0481
+version: '1.0'
+source: synthetic
+display_name: Karim Nasser
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Opposed
+  att_new_technology: Enthusiast
+  att_open_source: Neutral
+  att_rapid_change: Enthusiast
+  bfi2_facet_organization: Very high
+  code_comment_style: Extensive inline comments
+  code_modularity_preference: Context-dependent
+  code_type_system_orientation: No strong preference
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Tried but not active
+  cog_reading_vs_watching: Strongly prefers video
+  company_size: Academia
+  debugging_strategy: Reproduce first
+  demo_generation: Boomer
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Front-end developer
+  dev_toolchain_complexity: Large integrated toolchain
+  domain: Law & Policy
+  domain_characteristics: Practitioner
+  dominant_trait: High neuroticism
+  fam_cloud_infrastructure: Familiar
+  fam_databases: Expert
+  fam_devops: Aware
+  fam_operating_systems: Expert
+  gender_identity: Self-described
+  highest_education: Master's
+  ind_technology: Experienced
+  interpersonal_communion_warmth: Very high
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Returned as adult
+  lstyle_device_ecosystem: Mixed
+  lstyle_reading_freq: Never
+  need_for_closure: Average
+  need_for_cognition: Very high
+  pref_early_vs_late: Late adopter
+  pref_team_vs_solo: Solo-leaning
+  prog_javascript: Proficient
+  prog_typescript: Familiar
+  region: Southeast Asia
+  risk_tolerance: Risk-averse
+  role_function: Teaching
+  sdt_need_competence: High
+  sdt_need_relatedness: Low
+  skill_coding: Advanced
+  skill_problem_solving: Advanced
+  skill_research: Advanced
+  skill_system_design: Advanced
+  skill_time_management: Advanced
+  socioeconomic_band: Low income
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tech_savviness: Cautious adopter
+  tool_aws: Occasional
+  tool_chatgpt: Occasional
+  tool_docker: Regular
+  tool_github_copilot: Never used
+  tool_jira: Tried it
+  tool_notion: Tried it
+  tool_slack: Power user
+  tool_vim: Power user
+  tool_vs_code: Occasional
+  tool_zoom: Never used
+  topic_entrepreneurship: Indifferent
+  topic_productivity: Passionate
+  trait_adaptability: Strong
+  trait_love_of_learning: Absent
+  trait_teamwork: Signature
+  val_career_success: Irrelevant
+  val_independence: Core value
+  val_knowledge_truth: Core value
+  values_priority: Autonomy
+  years_experience: 6-10

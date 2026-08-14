@@ -1,0 +1,47 @@
+persona_id: 0825
+version: '1.0'
+source: synthetic
+display_name: Ava Martinez
+dimensions:
+  age_bracket: 85+
+  att_ai: Skeptical
+  att_new_technology: Positive
+  coding_ai_learning_source: Documentation / tutorials
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Somewhat favorable
+  cog_reading_vs_watching: Prefers reading
+  company_size: Enterprise (5k+)
+  debugging_strategy: Trial-and-error
+  demo_employment_status: Full-time
+  demo_generation: Boomer
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Student developer
+  dev_role_archetype: Product / UX technical role
+  dev_toolchain_complexity: Highly fragmented toolchain
+  domain: Arts & Humanities
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High extraversion
+  gender_identity: Self-described
+  highest_education: Master's
+  human_help_boundary_for_ai_coding: When comparing approaches
+  ind_healthcare: Some exposure
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Advanced degrees
+  peeve_being_interrupted: Major peeve
+  region: East Asia
+  risk_tolerance: Risk-tolerant
+  role_function: Engineering
+  skill_coding: Advanced
+  socioeconomic_band: Middle
+  stackoverflow_participation_style: Reads / searches only
+  stackoverflow_usage_pattern: Multiple times daily
+  tool_chatgpt: Power user
+  tool_microsoft_teams: Occasional
+  tool_sql: Regular
+  topic_productivity: Averse
+  trait_adaptability: Slight
+  trait_love_of_learning: Slight
+  values_priority: Novelty
+  years_experience: 6-10

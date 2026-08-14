@@ -1,0 +1,255 @@
+persona_id: 0874
+version: '1.0'
+source: synthetic
+display_name: Nadia Rahman
+dimensions:
+  acad_algebra: None
+  acad_anthropology: None
+  acad_astronomy: None
+  acad_biology: None
+  acad_business_studies: None
+  acad_calculus: None
+  acad_chemistry: None
+  acad_civics: None
+  acad_computer_science: None
+  acad_creative_writing: None
+  acad_drama: Indifferent
+  acad_earth_science: None
+  acad_economics: None
+  acad_environmental_science: None
+  acad_foreign_languages: None
+  acad_geography: None
+  acad_geometry: None
+  acad_health_science: None
+  acad_literature: None
+  acad_logic: None
+  acad_music: None
+  acad_philosophy: None
+  acad_physical_education: Neutral
+  acad_physics: None
+  acad_psychology: None
+  acad_sociology: Indifferent
+  acad_statistics: None
+  acad_visual_art: None
+  acad_world_history: None
+  academic_field: Social science
+  age_bracket: 85+
+  att_advertising: None
+  att_ai: Positive
+  att_alternative_medicine: None
+  att_authority: None
+  att_automation: None
+  att_brand_loyalty: None
+  att_capital_punishment: Skeptical
+  att_climate_action: None
+  att_consumerism: None
+  att_cryptocurrency: Opposed
+  att_data_privacy: None
+  att_fast_fashion: None
+  att_free_markets: None
+  att_free_speech: None
+  att_genetic_engineering: Positive
+  att_globalization: None
+  att_globalized_supply_chains: None
+  att_government_regulation: None
+  att_gun_ownership: None
+  att_higher_education: None
+  att_homeownership: None
+  att_influencers: None
+  att_labor_unions: None
+  att_minimalism: None
+  att_new_technology: Skeptical
+  att_nuclear_energy: Positive
+  att_online_reviews: Positive
+  att_open_source: Positive
+  att_organized_religion: None
+  att_privacy_vs_security: None
+  att_rapid_change: Neutral
+  att_remote_work: None
+  att_renewable_energy: Enthusiast
+  att_risk_taking: None
+  att_self_driving_cars: Positive
+  att_social_media: None
+  att_space_exploration: Opposed
+  att_subscription_services: Skeptical
+  att_surveillance: None
+  att_taking_on_debt: None
+  att_the_gig_economy: None
+  att_universal_basic_income: Enthusiast
+  att_vaccines: None
+  att_veganism: Positive
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  cult_united_states: Native
+  cultural_background: Middle Eastern
+  dev_professional_status: Former / inactive developer
+  domain: Skilled Trades
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: Balanced
+  economic_motivation: Cost-sensitive
+  english_proficiency: Intermediate (B1-B2)
+  fam_history: Proficient
+  fam_political_science: Expert
+  fam_religious_studies: None
+  fam_special_education: None
+  gender_identity: Woman
+  github_contribution_mode: No coding activity
+  highest_education: Bachelor's
+  ind_accounting: None
+  ind_advertising: Some exposure
+  ind_aerospace: None
+  ind_agriculture: Veteran
+  ind_apparel: Experienced
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: Some exposure
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_education: Veteran
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: Some exposure
+  ind_fine_art: None
+  ind_fitness_wellness: Veteran
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: Some exposure
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: Veteran
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: Experienced
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: None
+  ind_technology: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  institution_tier: Top-tier research
+  issue_engagement_style: No coding activity
+  lang_english: Fluent
+  life_stage: Mid-life
+  lifex_adversity_level: Sheltered
+  lifex_career_path_shape: Just starting
+  lifex_childhood_environment: Privileged
+  lifex_cultural_exposure: Lived across cultures
+  lifex_education_journey: Traditional track
+  lifex_entrepreneurship_history: Side hustle
+  lifex_faith_journey: Lapsed / left faith
+  lifex_financial_trajectory: Downward
+  lifex_formative_decade: 2020s
+  lifex_geographic_mobility: Serial relocator
+  lifex_health_journey: Mental health journey
+  lifex_hometown_tie: Occasional return
+  lifex_immigration_generation: Second-generation
+  lifex_languages_lifetime: One
+  lifex_loss_experience: Lost a partner / child
+  lifex_military_history: Served briefly
+  lifex_parenting_journey: Teenagers
+  lifex_public_recognition: Private life
+  lifex_relationship_history: A few relationships
+  lifex_service_history: Public office
+  lifex_travel_breadth: Never left country
+  lifex_turning_point: Mentor encounter
+  major_life_events: Military service
+  multilingualism: Bilingual
+  need_for_cognition: High
+  open_source_activity_level: No coding activity
+  political_lean: Right
+  pr_collaboration_style: No coding activity
+  primary_language: German
+  region: South Asia
+  release_maintenance_orientation: No coding activity
+  risk_tolerance: Cautious
+  role_function: Operations
+  safety_sensitivity: High-stakes (medical/legal/financial)
+  schwartz_value_achievement: Average
+  schwartz_value_benevolence: Very low
+  schwartz_value_conformity: Very low
+  schwartz_value_hedonism: Average
+  schwartz_value_power: Very high
+  schwartz_value_security: Average
+  schwartz_value_self_direction: Average
+  schwartz_value_stimulation: Very low
+  schwartz_value_tradition: Very low
+  schwartz_value_universalism: Very low
+  sdt_need_autonomy: Very high
+  sdt_need_competence: High
+  sdt_need_relatedness: Very low
+  seniority: Student / intern
+  socioeconomic_band: High income
+  subject_specialty: Machine learning
+  topic_history: Interested
+  topic_politics: Averse
+  topic_spirituality: Neutral
+  trait_adaptability: Slight
+  trait_ambition: Absent
+  trait_appreciation_of_beauty: Slight
+  trait_bravery: Signature
+  trait_capacity_for_love: Signature
+  trait_competitiveness: Absent
+  trait_creativity: Strong
+  trait_curiosity: Absent
+  trait_discipline: Absent
+  trait_empathy: Slight
+  trait_fairness: Absent
+  trait_forgiveness: Strong
+  trait_generosity: Slight
+  trait_gratitude: Strong
+  trait_honesty: Absent
+  trait_hope_optimism: Moderate
+  trait_humility: Strong
+  trait_kindness: Strong
+  trait_leadership: Signature
+  trait_love_of_learning: Strong
+  trait_loyalty: Moderate
+  trait_open_mindedness: Strong
+  trait_perseverance: Absent
+  trait_perspective: Moderate
+  trait_playfulness: Signature
+  trait_prudence: Absent
+  trait_resilience: Slight
+  trait_self_regulation: Slight
+  trait_social_intelligence: Absent
+  trait_spirituality: Signature
+  trait_teamwork: Slight
+  trait_zest: Strong
+  trust_level: Skeptical
+  val_achievement: Irrelevant
+  val_career_success: Irrelevant
+  val_community: Irrelevant
+  val_family: Core value
+  val_helping_others: Minor
+  val_independence: Irrelevant
+  val_integrity_honesty: Irrelevant
+  val_justice_fairness: Minor
+  val_knowledge_truth: Important
+  val_order_structure: Minor
+  val_personal_freedom: Irrelevant
+  val_personal_growth: Irrelevant
+  val_power_influence: Minor
+  val_recognition: Minor
+  val_security_stability: Minor
+  val_social_status: Irrelevant
+  val_wealth: Irrelevant
+  values_priority: Security
+  years_experience: 0-2

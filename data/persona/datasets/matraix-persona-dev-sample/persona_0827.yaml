@@ -1,0 +1,60 @@
+persona_id: 0827
+version: '1.0'
+source: synthetic
+display_name: Arjun Mehta
+dimensions:
+  age_bracket: 65-74
+  att_consumerism: Opposed
+  att_online_reviews: Opposed
+  att_social_media: Enthusiast
+  cog_abstraction: Abstract
+  cog_ambiguity_tolerance: Moderate
+  cog_assertiveness: Low
+  cog_attention_span: Average
+  cog_big_picture_vs_detail: Big-picture
+  cog_confidence_calibration: Underconfident
+  cog_conflict_approach: Accommodating
+  cog_curiosity: Very high
+  cog_decision_speed: Balanced
+  cog_detail_orientation: Very high
+  cog_directness: Evasive
+  cog_emoji_use: Heavy
+  cog_emotional_expressiveness: Moderate
+  cog_empathy_expression: Very high
+  cog_feedback_receptiveness: Very high
+  cog_formality: Casual
+  cog_humor: Dry
+  cog_numeracy_comfort: Low
+  cog_open_mindedness: Very high
+  cog_optimism: Moderate
+  cog_patience: High
+  cog_perfectionism: Very high
+  cog_politeness: Very polite
+  cog_question_asking: Asks often
+  cog_risk_framing: Threat-focused
+  cog_skepticism: Low
+  cog_storytelling: Low
+  cog_use_of_jargon: Heavy
+  cog_verbosity: Rambling
+  cog_visual_vs_verbal: Mixed
+  decision_style: Consensus-driven
+  domain: Finance & Economics
+  dominant_trait: High extraversion
+  fam_aviation: Familiar
+  fam_photography: Proficient
+  gender_identity: Non-binary
+  life_stage: Mid-life
+  lstyle_primary_social: TikTok
+  need_for_closure: Low
+  region: East Asia
+  risk_tolerance: Cautious
+  skill_diy_repair: Beginner
+  skill_logical_reasoning: Master
+  skill_problem_solving: Beginner
+  skill_research: Intermediate
+  socioeconomic_band: Lower-middle
+  sport_boxing: Follow
+  topic_fitness: Indifferent
+  topic_sustainability: Indifferent
+  trust_level: Hostile
+  values_priority: Achievement

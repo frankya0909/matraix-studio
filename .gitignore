@@ -1,0 +1,27 @@
+# ---- Python ----
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ---- Node / 前端构建 ----
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/tsconfig.tsbuildinfo
+
+# ---- 运行时产物（首次启动自动重建）----
+data/runs/
+data/*.db
+data/*.db-journal
+data/*.duckdb
+
+# ---- 环境变量与密钥 ----
+.env
+.env.*
+
+# ---- IDE / 系统 ----
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

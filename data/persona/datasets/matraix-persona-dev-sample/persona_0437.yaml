@@ -1,0 +1,181 @@
+persona_id: '0437'
+version: '1.0'
+source: synthetic
+display_name: Tendai Moyo
+dimensions:
+  age_bracket: 55-64
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_search_answers: Plans partial AI use
+  att_ai: Positive
+  att_climate_action: Opposed
+  att_consumerism: Positive
+  att_fast_fashion: Opposed
+  att_free_speech: Enthusiast
+  att_higher_education: Opposed
+  att_minimalism: Opposed
+  att_new_technology: Positive
+  att_organized_religion: Positive
+  bfi2_domain_agreeableness: Very low
+  bfi2_domain_conscientiousness: Average
+  bfi2_domain_open_mindedness: Very high
+  bfi2_facet_compassion: High
+  bfi2_facet_intellectual_curiosity: Average
+  bfi2_facet_respectfulness: High
+  bfi2_facet_responsibility: Very high
+  bfi2_facet_trust: Low
+  big5_altruism: Average
+  big5_immoderation: Low
+  big5_intellect: High
+  big5_morality: Low
+  big5_sympathy: Low
+  big5_trust: Average
+  coding_agent_explanation_preference: Detailed step-by-step reasoning
+  coding_agent_security_expectation: Expects basic secret / privacy checks
+  coding_agent_usage_frequency: Monthly or infrequent
+  coding_ai_complexity_comfort: Comfortable with bounded complex tasks
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Weekly
+  coding_tool_ai_capability_importance: High
+  coding_tool_ethics_blocker: Not a concern
+  coding_tool_reliability_latency_importance: Not a factor
+  coding_tool_security_privacy_blocker: Hard blocker
+  cog_abstraction: Highly abstract
+  cog_ambiguity_tolerance: High
+  cog_assertiveness: Moderate
+  cog_attention_span: Very short
+  cog_big_picture_vs_detail: Detail
+  cog_confidence_calibration: Overconfident
+  cog_conflict_approach: Collaborative
+  cog_curiosity: Moderate
+  cog_decision_speed: Quick
+  cog_detail_orientation: High
+  cog_directness: Evasive
+  cog_emoji_use: Rare
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: High
+  cog_feedback_receptiveness: Low
+  cog_formality: Formal
+  cog_humor: Sarcastic
+  cog_learning_pace: Fast
+  cog_open_mindedness: Low
+  cog_optimism: High
+  cog_patience: High
+  cog_perfectionism: High
+  cog_politeness: Very polite
+  cog_precision_of_language: Loose
+  cog_question_asking: Asks constantly
+  cog_reading_vs_watching: Strongly prefers video
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Low
+  cog_storytelling: Low
+  cog_use_of_jargon: Heavy
+  cog_verbosity: Balanced
+  cog_visual_vs_verbal: Strongly verbal
+  cult_united_kingdom: Unfamiliar
+  cultural_background: Individualist (Western)
+  demo_employment_status: Unemployed
+  demo_ethnicity_broad: Middle Eastern
+  demo_generation: Silent
+  demo_home_language: Mixed languages
+  demo_marital_status: In a relationship
+  demo_parental_status: Parent of adults
+  demo_relationship_length: 5-15 years
+  demo_religion_affiliation: None
+  domain: Education
+  dominant_trait: High conscientiousness
+  economic_motivation: Value-driven
+  english_proficiency: Intermediate (B1-B2)
+  expertise_gap: Novice asking expert
+  fam_deep_learning: Expert
+  fam_ethics: Aware
+  fam_machine_learning: Familiar
+  future_developer_skill_belief: Communication and collaboration
+  gender_identity: Man
+  highest_education: Master's
+  human_help_boundary_for_ai_coding: When security / ethics matter
+  ind_technology: Experienced
+  intent: Learn / explain
+  lang_english: Native
+  life_stage: Empty nester
+  lifex_education_journey: Vocational / trade
+  lifex_faith_journey: Converted
+  lifex_formative_decade: 1990s
+  lifex_languages_lifetime: Polyglot
+  lifex_parenting_journey: Raising grandchildren
+  lifex_relationship_history: Remarried
+  lstyle_frugality: Balanced
+  lstyle_shopping_style: Researcher
+  lstyle_work_schedule: Unemployed
+  mft_care_harm: Average
+  mft_fairness_cheating: High
+  need_for_cognition: Very low
+  peeve_unexplained_jargon: Fine
+  pref_city_vs_nature: Prefers nature
+  pref_detail_brief_vs_full: Balanced
+  pref_early_vs_late: Early adopter
+  pref_indoor_vs_outdoor: Strongly indoor
+  pref_logic_vs_intuition: Pure logic
+  pref_quality_vs_quantity: Quantity first
+  pref_save_vs_spend: Spender-leaning
+  pref_speed_vs_accuracy: Speed-leaning
+  pref_stability_vs_change: Stability-leaning
+  primary_language: Japanese
+  prior_context: Long ongoing project
+  query_complexity: Ambiguous / underspecified
+  region: Latin America
+  religiosity: Secular
+  risk_tolerance: Risk-tolerant
+  safety_sensitivity: Potentially harmful
+  schwartz_value_achievement: Very high
+  schwartz_value_benevolence: Very high
+  schwartz_value_conformity: High
+  schwartz_value_hedonism: Low
+  schwartz_value_self_direction: Average
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: Very low
+  sdt_need_competence: Low
+  seniority: Lead / Principal
+  skill_empathy: Master
+  skill_fact_checking: Master
+  socioeconomic_band: Lower-middle
+  tech_savviness: Avoidant
+  tone_expected: Warm / empathetic
+  tool_chatgpt: Occasional
+  topic_activism: Passionate
+  topic_environment: Neutral
+  topic_history: Passionate
+  topic_mindfulness: Passionate
+  topic_pets: Passionate
+  topic_philosophy: Passionate
+  topic_productivity: Interested
+  topic_religion: Passionate
+  topic_science: Passionate
+  topic_self_improvement: Neutral
+  topic_spirituality: Neutral
+  topic_sustainability: Averse
+  topic_technology: Passionate
+  topic_travel: Averse
+  topic_volunteering: Interested
+  trait_adaptability: Signature
+  trait_capacity_for_love: Signature
+  trait_discipline: Signature
+  trait_empathy: Slight
+  trait_fairness: Absent
+  trait_honesty: Slight
+  trait_kindness: Moderate
+  trait_open_mindedness: Strong
+  trait_perspective: Moderate
+  trait_prudence: Moderate
+  trait_self_regulation: Slight
+  trait_social_intelligence: Signature
+  val_equality: Irrelevant
+  val_helping_others: Irrelevant
+  val_integrity_honesty: Moderate
+  val_justice_fairness: Important
+  val_knowledge_truth: Irrelevant
+  val_personal_growth: Moderate
+  val_sustainability: Important
+  val_tradition: Important
+  values_priority: Security
+  years_experience: 11-20

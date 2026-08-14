@@ -1,0 +1,85 @@
+persona_id: 0269
+version: '1.0'
+source: synthetic
+display_name: Jordan Lee
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Plans mostly AI use
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Currently mostly AI-assisted
+  ai_task_refactoring: Does not plan AI use
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Plans mostly AI use
+  att_ai: Neutral
+  att_new_technology: Opposed
+  att_online_reviews: Enthusiast
+  att_open_source: Neutral
+  code_abstraction_level: No premature abstraction
+  code_dependencies_approach: Lean on libraries (minimal custom code)
+  code_performance_priority: Performance-first optimization
+  code_refactoring_frequency: Rarely refactors
+  code_structure_preference: Functional programming style
+  code_type_system_orientation: Strong static typing preference
+  coding_agent_usage_frequency: Weekly
+  coding_ai_usage_frequency: Daily
+  cog_detail_orientation: Low
+  cog_reading_vs_watching: Strongly prefers reading
+  company_size: Academia
+  demo_employment_status: Full-time
+  demo_generation: Gen Alpha
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Engineering manager / lead
+  developer_help_seeking_preference: Ask teammates first
+  domain: Manufacturing
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Proficient
+  fam_databases: Expert
+  fam_devops: Familiar
+  gender_identity: Man
+  highest_education: Doctorate
+  ind_healthcare: Veteran
+  interpersonal_communion_warmth: High
+  life_stage: Student
+  lifex_education_journey: Traditional track
+  lstyle_commute_mode: Car
+  lstyle_device_ecosystem: Windows
+  need_for_closure: Low
+  pref_speed_vs_accuracy: Accuracy-leaning
+  pref_team_vs_solo: Strongly solo
+  prog_javascript: Expert
+  prog_sql: Familiar
+  region: North America
+  risk_tolerance: Risk-averse
+  role_function: HR
+  schwartz_value_achievement: Very low
+  schwartz_value_security: Average
+  sdt_need_autonomy: Average
+  sdt_need_relatedness: Low
+  skill_coding: Advanced
+  skill_critical_thinking: Advanced
+  skill_debugging: Master
+  skill_logical_reasoning: Intermediate
+  skill_prioritization: Beginner
+  skill_problem_solving: Intermediate
+  skill_research: Beginner
+  skill_system_design: Advanced
+  skill_time_management: Advanced
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Asks questions
+  stackoverflow_usage_pattern: Multiple times daily
+  tool_azure: Power user
+  tool_microsoft_teams: Power user
+  tool_slack: Never used
+  tool_sql: Tried it
+  tool_vs_code: Never used
+  trait_love_of_learning: Moderate
+  values_priority: Autonomy
+  years_experience: 0-2

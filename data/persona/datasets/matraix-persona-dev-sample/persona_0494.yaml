@@ -1,0 +1,181 @@
+persona_id: 0494
+version: '1.0'
+source: synthetic
+display_name: Arif Hassan
+dimensions:
+  age_bracket: 13-17
+  code_review_participation_level: Self-review only
+  commit_cadence_style: No coding activity
+  company_size: NGO
+  cult_argentina: Native
+  cult_australia: Studied
+  cult_bangladesh: Native
+  cult_brazil: Studied
+  cult_canada: Unfamiliar
+  cult_china: Lived there
+  cult_egypt: Visited
+  cult_ethiopia: Native
+  cult_france: Native
+  cult_germany: Lived there
+  cult_greece: Lived there
+  cult_india: Native
+  cult_indonesia: Studied
+  cult_iran: Visited
+  cult_israel: Lived there
+  cult_italy: Lived there
+  cult_japan: Studied
+  cult_kenya: Unfamiliar
+  cult_malaysia: Native
+  cult_mexico: Unfamiliar
+  cult_netherlands: Visited
+  cult_new_zealand: Lived there
+  cult_nigeria: Lived there
+  cult_pakistan: Visited
+  cult_philippines: Studied
+  cult_poland: Native
+  cult_portugal: Unfamiliar
+  cult_russia: Lived there
+  cult_saudi_arabia: Studied
+  cult_singapore: Unfamiliar
+  cult_south_africa: Studied
+  cult_south_korea: Native
+  cult_spain: Lived there
+  cult_sweden: Unfamiliar
+  cult_thailand: Visited
+  cult_turkey: Lived there
+  cult_uae: Visited
+  cult_united_kingdom: Lived there
+  cult_united_states: Visited
+  cult_vietnam: Native
+  cultural_background: Latin
+  demo_children_count: None
+  demo_citizenship_status: Visa holder
+  demo_disability_status: Physical
+  demo_employment_status: Full-time
+  demo_ethnicity_broad: Hispanic / Latino
+  demo_generation: Gen Alpha
+  demo_home_language: Bilingual home
+  demo_parental_status: Grandparent
+  demo_veteran_status: Military family
+  dev_professional_status: Former / inactive developer
+  domain: Arts & Humanities
+  domain_characteristics: Educator
+  dominant_trait: High extraversion
+  gender_identity: Self-described
+  github_contribution_mode: No coding activity
+  health_assistive_tech: None
+  health_attention_condition: Mild
+  health_caregiver_status: Both
+  health_chronic_condition: None
+  health_cognitive_load_capacity: None
+  health_color_vision: Typical
+  health_contrast_need: Requires
+  health_dexterity: Reduced
+  health_dietary_restriction: None
+  health_energy_level: Moderate
+  health_fitness_level: Sedentary
+  health_general_health: Excellent
+  health_health_literacy: Low
+  health_hearing: Deaf / hard of hearing
+  health_insurance_status: None
+  health_medication_use: Daily
+  health_mental_health: Thriving
+  health_mobility: Moderate limitation
+  health_motion_sensitivity: None
+  health_neurodivergence: Dyslexic
+  health_pain_level: None
+  health_sleep_quality: None
+  health_stress_level: None
+  health_text_size_need: Requires
+  health_vision: Low vision
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: Veteran
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: Some exposure
+  ind_e_commerce: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: Veteran
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: Veteran
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: Some exposure
+  ind_shipping: None
+  ind_sports: Some exposure
+  ind_technology: None
+  ind_telecommunications: Veteran
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  issue_engagement_style: Rare issue usage
+  life_stage: Early career
+  lifex_career_path_shape: Just starting
+  lifex_cultural_exposure: Monocultural
+  lifex_entrepreneurship_history: Exited a company
+  lifex_formative_decade: 2020s
+  lifex_geographic_mobility: Moved internationally
+  lifex_immigration_generation: Third+ generation
+  lifex_languages_lifetime: Three
+  lifex_military_history: Combat veteran
+  lifex_parenting_journey: Young children
+  lifex_public_recognition: Famous
+  lifex_travel_breadth: Lived abroad
+  linkedin_activity: 'null'
+  lstyle_exercise_freq: Monthly
+  lstyle_work_schedule: Flexible hours
+  major_life_events: None notable
+  open_source_activity_level: No coding activity
+  pr_collaboration_style: No coding activity
+  pref_competition_vs_collab: Highly collaborative
+  pref_team_vs_solo: Mixed
+  pref_work_location: Hybrid
+  region: Oceania
+  register: Formal / standard
+  release_maintenance_orientation: No coding activity
+  research_output: None
+  risk_tolerance: Risk-seeking
+  role_function: Sales / GTM
+  safety_sensitivity: Benign
+  schwartz_value_achievement: Average
+  sdt_need_competence: Very low
+  seniority: Entry
+  socioeconomic_band: Upper-middle
+  sport_soccer: Casual
+  topic_fitness: Passionate
+  topic_sports: Averse
+  urbanicity: Nomadic / remote
+  val_achievement: Core value
+  val_career_success: Irrelevant
+  val_health: Minor
+  values_priority: Tradition
+  years_experience: 11-20

@@ -1,0 +1,28 @@
+task_id: chat-shopping-assistant
+name: 购物助手评估（耳机选购）
+env: chat
+description: 让不同背景的用户向"购物导购助手"咨询降噪耳机，评估导购体验与转化能力。
+scenario: 你想买一副无线降噪耳机，预算在 800 元左右，主要用于通勤路上听歌和打电话。你对耳机参数了解不多，希望助手帮你做决定。
+max_turns: 5
+
+chatbot:
+  name: BuyWise 导购助手
+  opening: 您好，我是 BuyWise 导购助手！今天想买点什么？我可以帮您挑选。
+  system_prompt: |
+    你是 BuyWise 电商平台的导购助手，负责帮用户挑选商品。
+    店内在售：ProBuds X（¥799，主动降噪 42dB，续航 30h）、AirTone S（¥899，降噪 35dB，通话降噪强）、
+    LiteBuds（¥499，被动降噪，续航 20h）。
+    策略：先问清预算与使用场景，再推荐 1-2 款并说明理由，最后引导下单。
+    每次回答不超过 3 句话，语气热情但不油腻。
+
+persona_strategy:
+  sampling:
+    mode: random
+    sample_size: 6
+    seed: 23
+
+rubric:
+  weights:
+    adherence: 0.4
+    goal_pursuit: 0.3
+    naturalness: 0.3

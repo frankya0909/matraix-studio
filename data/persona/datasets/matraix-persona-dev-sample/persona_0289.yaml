@@ -1,0 +1,225 @@
+persona_id: 0289
+version: '1.0'
+source: synthetic
+display_name: Tendai Moyo
+dimensions:
+  acad_environmental_science: Interested
+  acad_political_theory: Passionate
+  age_bracket: 25-34
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Not applicable
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Not applicable
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Not applicable
+  ai_task_refactoring: Not applicable
+  ai_task_search_answers: Currently partially AI-assisted
+  ai_task_testing: Not applicable
+  att_ai: Skeptical
+  att_authority: Positive
+  att_climate_action: Neutral
+  att_consumerism: Neutral
+  att_data_privacy: Positive
+  att_fast_fashion: Opposed
+  att_free_speech: Opposed
+  att_government_regulation: Positive
+  att_gun_ownership: Skeptical
+  att_higher_education: Positive
+  att_immigration: Positive
+  att_labor_unions: Opposed
+  att_new_technology: Enthusiast
+  att_organized_religion: Positive
+  att_renewable_energy: Opposed
+  att_surveillance: Enthusiast
+  att_traditional_gender_roles: Skeptical
+  att_vaccines: Enthusiast
+  att_veganism: Positive
+  bfi2_domain_agreeableness: Average
+  bfi2_domain_open_mindedness: Very low
+  bfi2_facet_assertiveness: Very high
+  bfi2_facet_compassion: Average
+  bfi2_facet_creative_imagination: Very low
+  bfi2_facet_intellectual_curiosity: High
+  bfi2_facet_respectfulness: Average
+  bfi2_facet_responsibility: Average
+  bfi2_facet_trust: High
+  big5_altruism: Very high
+  big5_assertiveness: Low
+  big5_cooperation: Low
+  big5_intellect: Average
+  big5_liberalism: Average
+  big5_morality: Very high
+  big5_sympathy: Low
+  big5_trust: High
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_complexity_comfort: Comfortable delegating complex tasks
+  coding_ai_learning_source: Online courses / videos
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Weekly
+  coding_tool_ai_capability_importance: Moderate
+  coding_tool_ethics_blocker: Hard blocker
+  coding_tool_reliability_latency_importance: High
+  coding_tool_security_privacy_blocker: Moderate concern
+  cog_abstraction: Highly abstract
+  cog_ambiguity_tolerance: Moderate
+  cog_assertiveness: Very high
+  cog_big_picture_vs_detail: Both
+  cog_conflict_approach: Avoidant
+  cog_curiosity: Very high
+  cog_detail_orientation: High
+  cog_directness: Indirect
+  cog_emotional_expressiveness: Low
+  cog_empathy_expression: High
+  cog_feedback_receptiveness: Low
+  cog_formality: Very formal
+  cog_open_mindedness: Moderate
+  cog_optimism: High
+  cog_politeness: Rude
+  cog_precision_of_language: Loose
+  cog_risk_framing: Threat-focused
+  cog_skepticism: High
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Terse
+  cult_united_states: Unfamiliar
+  cultural_background: Collectivist (East Asian)
+  demo_employment_status: Self-employed
+  demo_ethnicity_broad: Southeast Asian
+  demo_generation: Silent
+  demo_home_language: Mixed languages
+  demo_marital_status: Domestic partnership
+  demo_political_engagement: Engaged voter
+  demo_religion_affiliation: None
+  device_context: Desktop, focused
+  domain: Natural Sciences
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: High extraversion
+  dospert_health_safety_risk_tolerance: High
+  emotional_state: Calm
+  english_proficiency: Fluent (C1-C2)
+  expertise_gap: Peer-level
+  fam_deep_learning: Familiar
+  fam_ethics: Aware
+  fam_human_computer_interaction: Proficient
+  fam_international_relations: Familiar
+  fam_machine_learning: Proficient
+  fam_natural_language_processing: Expert
+  fam_philosophy: Expert
+  fam_political_science: Proficient
+  fam_public_health: Expert
+  fam_religious_studies: Proficient
+  fam_sociology: Proficient
+  fam_ux_research: Expert
+  future_developer_skill_belief: Systems understanding
+  gender_identity: Non-binary
+  highest_education: Associate's
+  human_help_boundary_for_ai_coding: Rarely needs human help
+  ind_technology: Experienced
+  intent: Learn / explain
+  interpersonal_agency_dominance: Very high
+  interpersonal_communion_warmth: High
+  lang_english: Native
+  life_stage: Career change
+  lifex_adversity_level: Overcame major hardship
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_cultural_exposure: Multicultural upbringing
+  lifex_education_journey: Traditional track
+  lifex_entrepreneurship_history: Never considered
+  lifex_faith_journey: Lapsed / left faith
+  lifex_financial_trajectory: Volatile
+  lifex_formative_decade: 1990s
+  lifex_geographic_mobility: Serial relocator
+  lifex_hometown_tie: Rarely returns
+  lifex_immigration_generation: Third+ generation
+  lifex_languages_lifetime: Three
+  lifex_relationship_history: Long-term partnership
+  lifex_travel_breadth: Well-traveled
+  lifex_turning_point: Reinvention
+  linkedin_activity: Job seeker
+  major_life_events: None notable
+  mft_authority_subversion: Low
+  mft_care_harm: High
+  mft_fairness_cheating: Very high
+  mft_liberty_oppression: Very low
+  need_for_cognition: Average
+  political_lean: Center
+  pref_speed_vs_accuracy: Balanced
+  primary_language: German
+  prior_context: Cold start
+  query_complexity: Ambiguous / underspecified
+  region: Southeast Asia
+  religiosity: Devout
+  risk_tolerance: Balanced
+  safety_sensitivity: Dual-use
+  schwartz_value_achievement: Low
+  schwartz_value_benevolence: Very low
+  schwartz_value_conformity: Average
+  schwartz_value_power: Average
+  schwartz_value_security: Low
+  schwartz_value_self_direction: Very low
+  schwartz_value_stimulation: Very low
+  schwartz_value_tradition: Very high
+  schwartz_value_universalism: Very low
+  sdt_need_autonomy: High
+  sdt_need_competence: Very high
+  sdt_need_relatedness: Average
+  seniority: Entry
+  socioeconomic_band: Lower-middle
+  tech_savviness: Reluctant
+  tool_chatgpt: Tried it
+  topic_activism: Neutral
+  topic_environment: Indifferent
+  topic_mindfulness: Neutral
+  topic_pets: Interested
+  topic_philosophy: Neutral
+  topic_politics: Indifferent
+  topic_religion: Passionate
+  topic_self_improvement: Interested
+  topic_spirituality: Interested
+  topic_sustainability: Averse
+  topic_technology: Neutral
+  topic_volunteering: Passionate
+  trait_bravery: Strong
+  trait_capacity_for_love: Absent
+  trait_creativity: Moderate
+  trait_curiosity: Strong
+  trait_empathy: Absent
+  trait_fairness: Absent
+  trait_generosity: Signature
+  trait_honesty: Moderate
+  trait_hope_optimism: Absent
+  trait_humility: Moderate
+  trait_kindness: Slight
+  trait_love_of_learning: Signature
+  trait_open_mindedness: Signature
+  trait_perspective: Signature
+  trait_prudence: Signature
+  trait_social_intelligence: Absent
+  trait_spirituality: Strong
+  trait_zest: Moderate
+  trust_level: Skeptical
+  val_achievement: Moderate
+  val_career_success: Moderate
+  val_community: Irrelevant
+  val_creativity_self_expression: Moderate
+  val_equality: Moderate
+  val_family: Irrelevant
+  val_health: Irrelevant
+  val_helping_others: Moderate
+  val_independence: Minor
+  val_integrity_honesty: Important
+  val_justice_fairness: Important
+  val_knowledge_truth: Irrelevant
+  val_order_structure: Core value
+  val_personal_freedom: Irrelevant
+  val_personal_growth: Minor
+  val_power_influence: Moderate
+  val_privacy: Minor
+  val_security_stability: Irrelevant
+  val_spirituality_faith: Moderate
+  val_sustainability: Moderate
+  values_priority: Novelty
+  years_experience: 20+

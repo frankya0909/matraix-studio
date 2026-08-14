@@ -1,0 +1,87 @@
+persona_id: '0271'
+version: '1.0'
+source: synthetic
+display_name: Hana Kim
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_data_generation_analytics: Does not plan AI use
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Currently partially AI-assisted
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Currently partially AI-assisted
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Currently mostly AI-assisted
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Plans partial AI use
+  att_ai: Skeptical
+  att_new_technology: Skeptical
+  att_open_source: Enthusiast
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_agent_tool_integration_preference: CI/CD integrated
+  coding_agent_usage_frequency: Experimental only
+  coding_agent_workflow_impact: Major productivity increase
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_usage_frequency: Actively avoids
+  coding_tool_alternative_sensitivity: Major concern
+  coding_tool_obsolescence_blocker: Moderate concern
+  coding_tool_open_source_importance: Not a factor
+  coding_tool_security_privacy_blocker: Minor concern
+  company_size: SMB (50-500)
+  demo_employment_status: Gig / freelance
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Student developer
+  dev_role_archetype: DevOps / SRE / infrastructure
+  dev_toolchain_complexity: Moderate multi-tool workflow
+  domain: Hospitality
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High neuroticism
+  fam_cloud_infrastructure: Familiar
+  fam_computer_networking: Aware
+  fam_databases: Expert
+  fam_devops: Expert
+  fam_machine_learning: Expert
+  fam_operating_systems: Familiar
+  future_developer_skill_belief: Ethical judgment
+  gender_identity: Self-described
+  highest_education: No formal
+  lang_english: Basic
+  learning_style: Auditory
+  life_stage: Early career
+  lifex_career_path_shape: Linear climb
+  lstyle_device_ecosystem: Linux
+  need_for_cognition: Average
+  pref_speed_vs_accuracy: Speed first
+  prog_typescript: Familiar
+  region: Eastern Europe
+  risk_tolerance: Risk-tolerant
+  role_function: Operations
+  sdt_need_autonomy: Low
+  sdt_need_competence: Average
+  sdt_need_relatedness: Low
+  skill_time_management: Intermediate
+  socioeconomic_band: Middle
+  stackoverflow_usage_pattern: Multiple times daily
+  tech_savviness: Avoidant
+  tool_chatgpt: Tried it
+  tool_github_copilot: Power user
+  tool_jetbrains_ides: Power user
+  tool_jira: Regular
+  tool_microsoft_teams: Regular
+  tool_python: Power user
+  tool_trello: Never used
+  tool_vs_code: Power user
+  tool_zoom: Tried it
+  topic_productivity: Indifferent
+  topic_self_improvement: Indifferent
+  topic_technology: Neutral
+  trait_adaptability: Absent
+  trait_curiosity: Strong
+  trait_love_of_learning: Absent
+  val_knowledge_truth: Irrelevant
+  val_personal_growth: Important
+  values_priority: Community
+  years_experience: 11-20

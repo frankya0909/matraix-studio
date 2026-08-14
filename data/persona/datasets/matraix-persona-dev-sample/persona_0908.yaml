@@ -1,0 +1,182 @@
+persona_id: 0908
+version: '1.0'
+source: synthetic
+display_name: Wei Zhang
+dimensions:
+  age_bracket: 55-64
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  cult_canada: Studied
+  cult_united_kingdom: Lived there
+  cultural_background: Middle Eastern
+  demo_citizenship_status: Naturalized citizen
+  demo_ethnicity_broad: Pacific Islander
+  demo_generation: Millennial
+  dev_professional_status: Former / inactive developer
+  domain: Media & Journalism
+  domain_characteristics: Educator
+  dominant_trait: Balanced
+  english_proficiency: Basic (A1-A2)
+  gender_identity: Man
+  github_contribution_mode: No coding activity
+  health_fitness_level: Average
+  ind_accounting: Experienced
+  ind_advertising: Some exposure
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: Experienced
+  ind_banking: None
+  ind_beauty_cosmetics: Some exposure
+  ind_biotech: Some exposure
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: None
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: None
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: Some exposure
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: Veteran
+  ind_media: None
+  ind_mining: Some exposure
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: Experienced
+  ind_semiconductors: None
+  ind_shipping: None
+  ind_sports: Some exposure
+  ind_technology: None
+  ind_telecommunications: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: Experienced
+  ind_utilities: None
+  issue_engagement_style: No coding activity
+  lang_english: Basic
+  life_stage: Empty nester
+  lifex_career_path_shape: Pivoted once
+  lifex_cultural_exposure: Some exposure
+  lifex_education_journey: Vocational / trade
+  lifex_entrepreneurship_history: Side hustle
+  lifex_formative_decade: 1960s-70s
+  lifex_geographic_mobility: Serial relocator
+  lifex_immigration_generation: Returnee / repatriate
+  lifex_languages_lifetime: Three
+  lifex_military_history: Served briefly
+  lifex_public_recognition: Famous
+  lifex_service_history: None
+  lifex_travel_breadth: Well-traveled
+  lstyle_exercise_freq: Rarely
+  lstyle_hobby_intensity: Obsessive
+  major_life_events: None notable
+  multilingualism: Trilingual+
+  open_source_activity_level: No coding activity
+  pr_collaboration_style: No coding activity
+  pref_big_group_vs_one_on_one: Either
+  pref_competition_vs_collab: Balanced
+  pref_indoor_vs_outdoor: Either
+  pref_lead_vs_follow: Situational
+  pref_team_vs_solo: Strongly team
+  primary_language: Bengali
+  region: Sub-Saharan Africa
+  release_maintenance_orientation: Dependency / update maintainer
+  risk_tolerance: Risk-seeking
+  schwartz_value_achievement: Very low
+  sdt_need_competence: High
+  socioeconomic_band: Upper-middle
+  sport_american_football: None
+  sport_archery: None
+  sport_badminton: None
+  sport_baseball: Casual
+  sport_basketball: None
+  sport_bowling: None
+  sport_boxing: None
+  sport_climbing: None
+  sport_cricket: None
+  sport_crossfit: None
+  sport_cycling: None
+  sport_darts: None
+  sport_equestrian: Casual
+  sport_esports: None
+  sport_fencing: None
+  sport_golf: None
+  sport_gymnastics: Follow
+  sport_hockey: None
+  sport_martial_arts: None
+  sport_mma: Play
+  sport_pilates: None
+  sport_rowing: Play
+  sport_rugby: None
+  sport_running: None
+  sport_sailing: None
+  sport_skateboarding: Casual
+  sport_skiing: None
+  sport_snowboarding: None
+  sport_soccer: None
+  sport_squash: None
+  sport_surfing: None
+  sport_swimming: None
+  sport_table_tennis: None
+  sport_tennis: None
+  sport_track_field: None
+  sport_triathlon: None
+  sport_volleyball: Play
+  sport_weightlifting: None
+  sport_wrestling: Follow
+  sport_yoga: None
+  topic_fitness: Averse
+  topic_sports: Indifferent
+  trait_adaptability: Absent
+  trait_ambition: Absent
+  trait_appreciation_of_beauty: Moderate
+  trait_bravery: Absent
+  trait_capacity_for_love: Absent
+  trait_competitiveness: Moderate
+  trait_creativity: Strong
+  trait_curiosity: Absent
+  trait_discipline: Strong
+  trait_empathy: Signature
+  trait_fairness: Absent
+  trait_forgiveness: Strong
+  trait_generosity: Signature
+  trait_gratitude: Signature
+  trait_honesty: Strong
+  trait_hope_optimism: Slight
+  trait_humility: Strong
+  trait_kindness: Absent
+  trait_leadership: Slight
+  trait_love_of_learning: Signature
+  trait_loyalty: Slight
+  trait_open_mindedness: Slight
+  trait_perseverance: Slight
+  trait_perspective: Moderate
+  trait_playfulness: Absent
+  trait_prudence: Moderate
+  trait_resilience: Signature
+  trait_self_regulation: Strong
+  trait_social_intelligence: Slight
+  trait_spirituality: Absent
+  trait_teamwork: Strong
+  trait_zest: Absent
+  val_achievement: Moderate
+  val_patriotism: Irrelevant
+  val_recognition: Important
+  values_priority: Tradition

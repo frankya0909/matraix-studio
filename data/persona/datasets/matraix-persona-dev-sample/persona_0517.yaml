@@ -1,0 +1,92 @@
+persona_id: '0517'
+version: '1.0'
+source: synthetic
+display_name: Anh Nguyen
+dimensions:
+  age_bracket: Under 5
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Plans partial AI use
+  ai_task_codebase_learning: Currently partially AI-assisted
+  ai_task_data_generation_analytics: Plans partial AI use
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Positive
+  code_dependencies_approach: Dependency minimalist
+  code_error_handling: Silent failure tolerance
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_adoption_barrier: Company policy
+  coding_agent_autonomy_preference: Step-by-step pair programming
+  coding_agent_control_expectation: Read-only assistance preferred
+  coding_agent_security_expectation: Not a priority
+  coding_agent_usage_frequency: No plans
+  coding_agent_workflow_impact: Negative / slowdown
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_job_threat_perception: Unsure / mixed
+  coding_ai_learning_source: Not learning AI tooling
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Actively avoids
+  coding_tool_ai_capability_importance: Low
+  coding_tool_alternative_sensitivity: Not a concern
+  coding_tool_api_completeness_importance: Low
+  coding_tool_ethics_blocker: Moderate concern
+  coding_tool_obsolescence_blocker: Major concern
+  coding_tool_open_source_importance: High
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Moderate concern
+  cog_curiosity: High
+  cog_skepticism: Very high
+  debugging_strategy: Interactive debugger
+  demo_employment_status: Gig / freelance
+  demo_generation: Millennial
+  dev_contribution_context: Mixed contexts
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Professional developer
+  dev_role_archetype: Product / UX technical role
+  dev_toolchain_complexity: Minimal toolchain
+  domain: Skilled Trades
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High conscientiousness
+  emotional_state: Curious
+  fam_databases: Familiar
+  fam_machine_learning: Familiar
+  fam_product_management: Familiar
+  fam_supply_chain: Familiar
+  gender_identity: Woman
+  highest_education: Master's
+  human_help_boundary_for_ai_coding: Rarely needs human help
+  ind_travel_tourism: Experienced
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Dropped out
+  lstyle_commute_mode: Remote
+  lstyle_device_ecosystem: Apple
+  need_for_closure: Very low
+  pref_early_vs_late: Bleeding edge
+  pref_speed_vs_accuracy: Speed first
+  prog_sql: Familiar
+  prog_typescript: Proficient
+  region: Eastern Europe
+  risk_tolerance: Risk-averse
+  role_function: Research
+  seniority: Manager
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Reads / searches only
+  tech_savviness: Comfortable
+  tool_chatgpt: Never used
+  tool_jira: Tried it
+  trait_adaptability: Absent
+  trait_love_of_learning: Signature
+  trust_level: Verifying
+  val_independence: Minor
+  val_knowledge_truth: Irrelevant
+  val_personal_growth: Moderate
+  val_privacy: Moderate
+  val_security_stability: Irrelevant
+  values_priority: Security
+  years_experience: 6-10

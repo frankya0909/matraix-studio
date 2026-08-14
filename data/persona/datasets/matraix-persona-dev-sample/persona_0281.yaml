@@ -1,0 +1,89 @@
+persona_id: 0281
+version: '1.0'
+source: synthetic
+display_name: Li Wei Chen
+dimensions:
+  age_bracket: 5-12
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Currently mostly AI-assisted
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_refactoring: Plans mostly AI use
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Currently partially AI-assisted
+  att_ai: Opposed
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_agent_usage_frequency: No plans
+  coding_ai_learning_source: Documentation / tutorials
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Weekly
+  cog_detail_orientation: High
+  cog_reading_vs_watching: Strongly prefers reading
+  company_size: NGO
+  demo_employment_status: Self-employed
+  demo_generation: Gen X
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Professional developer
+  dev_role_archetype: Mobile developer
+  dev_toolchain_complexity: Large integrated toolchain
+  developer_help_seeking_preference: Ask AI first
+  domain: Engineering
+  domain_characteristics: Student
+  dominant_trait: High openness
+  emotional_state: Curious
+  fam_cloud_infrastructure: Expert
+  fam_compilers: Proficient
+  fam_cybersecurity: Proficient
+  fam_databases: Proficient
+  fam_devops: Aware
+  fam_machine_learning: Expert
+  fam_operating_systems: Expert
+  gender_identity: Woman
+  highest_education: Associate's
+  ind_technology: Veteran
+  life_stage: Parent of young kids
+  lifex_education_journey: Traditional track
+  lstyle_commute_mode: Car
+  lstyle_device_ecosystem: Mixed
+  pref_speed_vs_accuracy: Accuracy-leaning
+  prog_bash: Expert
+  prog_javascript: Familiar
+  prog_powershell: Familiar
+  prog_sql: Expert
+  prog_typescript: Familiar
+  region: Latin America
+  risk_tolerance: Risk-averse
+  role_function: Sales / GTM
+  skill_code_review: Intermediate
+  skill_coding: Beginner
+  skill_critical_thinking: Advanced
+  skill_debugging: Master
+  skill_logical_reasoning: Intermediate
+  skill_problem_solving: Beginner
+  skill_research: Advanced
+  skill_system_design: Advanced
+  skill_writing: Master
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Votes / bookmarks
+  stackoverflow_usage_pattern: Multiple times daily
+  tech_savviness: Digital native
+  tool_azure: Never used
+  tool_docker: Power user
+  tool_jira: Never used
+  tool_kubernetes: Power user
+  tool_microsoft_teams: Never used
+  tool_sql: Never used
+  tool_vs_code: Occasional
+  trait_adaptability: Signature
+  trait_love_of_learning: Moderate
+  val_achievement: Minor
+  val_independence: Important
+  val_knowledge_truth: Moderate
+  values_priority: Autonomy
+  years_experience: 11-20

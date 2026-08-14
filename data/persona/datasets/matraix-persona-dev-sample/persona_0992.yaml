@@ -1,0 +1,64 @@
+persona_id: 0992
+version: '1.0'
+source: synthetic
+display_name: Marco Rossi
+dimensions:
+  age_bracket: 13-17
+  att_ai: Neutral
+  att_new_technology: Opposed
+  att_open_source: Opposed
+  code_dependencies_approach: Prefer custom implementations
+  code_modularity_preference: Monolithic / simple structure
+  code_type_system_orientation: Gradual typing preference
+  codebase_onboarding_style: Asks teammates / AI for map
+  coding_agent_usage_frequency: No plans
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  demo_employment_status: Gig / freelance
+  demo_generation: Millennial
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Learning to code
+  dev_role_archetype: Data / ML developer
+  domain: Finance & Economics
+  domain_characteristics: Practitioner
+  dominant_trait: High openness
+  fam_cloud_infrastructure: Proficient
+  fam_computer_networking: Aware
+  fam_databases: Familiar
+  fam_devops: Proficient
+  fam_operating_systems: Aware
+  gender_identity: Non-binary
+  highest_education: Some college
+  ind_technology: Some exposure
+  lang_english: Fluent
+  life_stage: Student
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Largely self-taught
+  lifex_formative_decade: 2020s
+  prog_javascript: Proficient
+  region: Oceania
+  risk_tolerance: Cautious
+  role_function: Marketing
+  skill_coding: Beginner
+  skill_public_speaking: Advanced
+  skill_writing: Beginner
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Asks questions
+  stackoverflow_usage_pattern: Rare use
+  tech_savviness: Cautious adopter
+  tool_aws: Power user
+  tool_azure: Never used
+  tool_chatgpt: Power user
+  tool_jetbrains_ides: Occasional
+  tool_jira: Regular
+  tool_kubernetes: Tried it
+  tool_microsoft_teams: Never used
+  tool_notion: Occasional
+  tool_vs_code: Regular
+  tool_zoom: Regular
+  trait_adaptability: Signature
+  trait_love_of_learning: Moderate
+  values_priority: Community
+  years_experience: 0-2

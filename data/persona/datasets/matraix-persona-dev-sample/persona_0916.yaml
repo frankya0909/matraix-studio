@@ -1,0 +1,89 @@
+persona_id: 0916
+version: '1.0'
+source: synthetic
+display_name: Quinn Santos
+dimensions:
+  age_bracket: 65-74
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Does not plan AI use
+  ai_task_codebase_learning: Plans mostly AI use
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Currently mostly AI-assisted
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Plans partial AI use
+  ai_task_refactoring: Plans partial AI use
+  ai_task_search_answers: Plans mostly AI use
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Positive
+  codebase_onboarding_style: Reads architecture / docs first
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_learning_source: AI-enabled coding tools
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Daily
+  cog_detail_orientation: Very high
+  cog_reading_vs_watching: Strongly prefers video
+  company_size: Public sector
+  demo_employment_status: Self-employed
+  demo_generation: Gen X
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Engineering manager / lead
+  dev_toolchain_complexity: Large integrated toolchain
+  developer_help_seeking_preference: Experiment / debug first
+  domain: Business & Management
+  domain_characteristics: Hobbyist
+  dominant_trait: High neuroticism
+  emotional_state: Skeptical
+  fam_cloud_infrastructure: Familiar
+  fam_compilers: Expert
+  fam_cybersecurity: Proficient
+  fam_databases: Familiar
+  fam_devops: Aware
+  fam_machine_learning: Familiar
+  fam_operating_systems: Aware
+  gender_identity: Woman
+  highest_education: Associate's
+  ind_technology: Some exposure
+  life_stage: Mid-life
+  lifex_education_journey: Vocational / trade
+  lstyle_commute_mode: Bike
+  lstyle_device_ecosystem: Linux
+  pref_speed_vs_accuracy: Accuracy first
+  prog_bash: Familiar
+  prog_javascript: Familiar
+  prog_powershell: Expert
+  prog_sql: Expert
+  prog_typescript: Expert
+  region: East Asia
+  risk_tolerance: Risk-tolerant
+  role_function: Research
+  skill_code_review: Master
+  skill_coding: Beginner
+  skill_critical_thinking: Beginner
+  skill_debugging: Beginner
+  skill_logical_reasoning: Advanced
+  skill_problem_solving: Master
+  skill_research: Intermediate
+  skill_system_design: Beginner
+  skill_writing: Beginner
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Answers questions
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tech_savviness: Digital native
+  tool_azure: Power user
+  tool_docker: Tried it
+  tool_jira: Tried it
+  tool_kubernetes: Occasional
+  tool_microsoft_teams: Tried it
+  tool_sql: Tried it
+  tool_vs_code: Power user
+  trait_adaptability: Absent
+  trait_love_of_learning: Moderate
+  val_achievement: Minor
+  val_independence: Important
+  val_knowledge_truth: Minor
+  values_priority: Tradition
+  years_experience: 3-5

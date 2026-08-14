@@ -1,0 +1,87 @@
+persona_id: 0495
+version: '1.0'
+source: synthetic
+display_name: Anh Nguyen
+dimensions:
+  age_bracket: Under 5
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Currently mostly AI-assisted
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_refactoring: Currently partially AI-assisted
+  ai_task_search_answers: Plans mostly AI use
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Enthusiast
+  att_new_technology: Neutral
+  att_open_source: Skeptical
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_tool_integration_preference: IDE-integrated
+  coding_agent_usage_frequency: Weekly
+  coding_agent_workflow_impact: Moderate productivity increase
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_alternative_sensitivity: Hard blocker
+  coding_tool_obsolescence_blocker: Major concern
+  coding_tool_open_source_importance: Low
+  coding_tool_security_privacy_blocker: Minor concern
+  company_size: Public sector
+  demo_employment_status: Self-employed
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Security engineer
+  dev_toolchain_complexity: Large integrated toolchain
+  domain: Law & Policy
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: High agreeableness
+  fam_cloud_infrastructure: Expert
+  fam_computer_networking: Familiar
+  fam_databases: Expert
+  fam_devops: Aware
+  fam_machine_learning: Familiar
+  fam_operating_systems: Proficient
+  future_developer_skill_belief: Security and privacy judgment
+  gender_identity: Non-binary
+  highest_education: Bachelor's
+  lang_english: Fluent
+  learning_style: Kinesthetic
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Entrepreneurial
+  lstyle_device_ecosystem: Android/Google
+  need_for_cognition: Very low
+  pref_speed_vs_accuracy: Balanced
+  prog_typescript: Proficient
+  region: MENA
+  risk_tolerance: Risk-averse
+  role_function: Sales / GTM
+  sdt_need_autonomy: Very high
+  sdt_need_competence: High
+  sdt_need_relatedness: Very high
+  skill_time_management: Intermediate
+  socioeconomic_band: Upper-middle
+  stackoverflow_usage_pattern: Rare use
+  tech_savviness: Cautious adopter
+  tool_chatgpt: Occasional
+  tool_github_copilot: Regular
+  tool_jetbrains_ides: Never used
+  tool_jira: Power user
+  tool_microsoft_teams: Power user
+  tool_python: Regular
+  tool_trello: Regular
+  tool_vs_code: Never used
+  tool_zoom: Regular
+  topic_productivity: Neutral
+  topic_self_improvement: Neutral
+  topic_technology: Indifferent
+  trait_adaptability: Strong
+  trait_curiosity: Signature
+  trait_love_of_learning: Strong
+  val_knowledge_truth: Minor
+  val_personal_growth: Moderate
+  values_priority: Security
+  years_experience: 20+

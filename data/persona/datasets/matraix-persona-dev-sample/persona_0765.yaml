@@ -1,0 +1,113 @@
+persona_id: '0765'
+version: '1.0'
+source: synthetic
+display_name: Ethan Brooks
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Currently partially AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_search_answers: Currently partially AI-assisted
+  ai_task_testing: Currently mostly AI-assisted
+  att_ai: Positive
+  att_automation: Neutral
+  att_new_technology: Neutral
+  att_rapid_change: Opposed
+  att_the_gig_economy: Skeptical
+  code_dependencies_approach: Prefer custom implementations
+  codebase_onboarding_style: Starts from tests
+  coding_agent_usage_frequency: Experimental only
+  coding_ai_complexity_comfort: Only simple / boilerplate tasks
+  coding_ai_job_threat_perception: Unsure / mixed
+  coding_ai_learning_source: Documentation / tutorials
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Neutral / indifferent
+  coding_ai_usage_frequency: Daily
+  coding_tool_ai_capability_importance: Not a factor
+  coding_tool_alternative_sensitivity: Moderate concern
+  coding_tool_api_completeness_importance: Not a factor
+  coding_tool_ethics_blocker: Not a concern
+  coding_tool_obsolescence_blocker: Hard blocker
+  coding_tool_open_source_importance: Not a factor
+  coding_tool_reliability_latency_importance: Low
+  coding_tool_security_privacy_blocker: Not a concern
+  debugging_strategy: Read code / traces first
+  demo_employment_status: Unemployed
+  demo_generation: Gen Alpha
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: DevOps / SRE / infrastructure
+  dev_toolchain_complexity: Minimal toolchain
+  domain: Media & Journalism
+  dominant_trait: High extraversion
+  fam_cloud_infrastructure: None
+  fam_databases: None
+  gender_identity: Non-binary
+  highest_education: Secondary
+  ind_technology: Some exposure
+  life_stage: Empty nester
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Advanced degrees
+  lifex_entrepreneurship_history: Serial founder
+  lstyle_work_schedule: Shift work
+  mft_authority_subversion: High
+  mft_care_harm: Low
+  mft_fairness_cheating: Very low
+  mft_liberty_oppression: Very low
+  mft_loyalty_betrayal: Very high
+  mft_sanctity_degradation: Average
+  need_for_cognition: Very high
+  open_source_activity_level: Regular contributor
+  pref_early_vs_late: Early adopter
+  pref_novelty_vs_familiarity: Always novel
+  pref_quality_vs_quantity: Quantity first
+  pref_speed_vs_accuracy: Accuracy-leaning
+  prog_typescript: Proficient
+  region: Oceania
+  risk_tolerance: Balanced
+  role_function: Engineering
+  schwartz_value_achievement: Average
+  schwartz_value_benevolence: Low
+  schwartz_value_conformity: Low
+  schwartz_value_hedonism: High
+  schwartz_value_security: Very high
+  schwartz_value_self_direction: High
+  schwartz_value_stimulation: Very low
+  schwartz_value_tradition: Average
+  schwartz_value_universalism: Very high
+  sdt_need_autonomy: Very low
+  sdt_need_competence: High
+  sdt_need_relatedness: Very low
+  seniority: C-suite
+  skill_code_review: Advanced
+  skill_coding: Beginner
+  skill_debugging: Master
+  skill_mentoring: Advanced
+  skill_problem_solving: Advanced
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tech_savviness: Cautious adopter
+  tool_chatgpt: Tried it
+  tool_github: Occasional
+  tool_gitlab: Never used
+  tool_vs_code: Power user
+  trait_adaptability: Signature
+  trait_curiosity: Strong
+  trait_love_of_learning: Strong
+  val_achievement: Minor
+  val_community: Moderate
+  val_independence: Core value
+  val_knowledge_truth: Minor
+  val_personal_growth: Important
+  val_recognition: Core value
+  val_security_stability: Important
+  values_priority: Autonomy
+  years_experience: 20+

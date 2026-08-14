@@ -1,0 +1,140 @@
+persona_id: '0312'
+version: '1.0'
+source: synthetic
+display_name: Noah Williams
+dimensions:
+  age_bracket: 65-74
+  cult_united_states: Visited
+  cult_vietnam: Lived there
+  cultural_background: Indigenous
+  demo_citizenship_status: Undocumented
+  demo_employment_status: Gig / freelance
+  demo_generation: Silent
+  dev_professional_status: Professional developer
+  domain: Media & Journalism
+  domain_characteristics: Skeptic / critic
+  dominant_trait: High neuroticism
+  english_proficiency: Intermediate (B1-B2)
+  gender_identity: Non-binary
+  highest_education: Primary
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: Experienced
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: None
+  ind_beauty_cosmetics: None
+  ind_biotech: Experienced
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: Experienced
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_education: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: Some exposure
+  ind_fitness_wellness: None
+  ind_food_beverage: Veteran
+  ind_gaming: None
+  ind_government: Experienced
+  ind_healthcare: None
+  ind_hospitality: Some exposure
+  ind_insurance: None
+  ind_legal_services: Some exposure
+  ind_logistics: Experienced
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: None
+  ind_pharmaceuticals: None
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: Veteran
+  ind_shipping: None
+  ind_sports: Experienced
+  ind_technology: None
+  ind_telecommunications: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: None
+  ind_utilities: None
+  institution_tier: Mid-tier university
+  lang_english: Conversational
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Entrepreneurial
+  lifex_cultural_exposure: Monocultural
+  lifex_education_journey: Advanced degrees
+  lifex_entrepreneurship_history: Considered it
+  lifex_financial_trajectory: Rebuilt after setback
+  lifex_formative_decade: 2010s
+  lifex_geographic_mobility: Never left hometown
+  lifex_immigration_generation: Second-generation
+  lifex_languages_lifetime: Two
+  lifex_military_history: Served briefly
+  lifex_public_recognition: Private life
+  lifex_travel_breadth: Global nomad
+  lstyle_exercise_freq: Never
+  lstyle_work_schedule: Shift work
+  major_life_events: None notable
+  multilingualism: Trilingual+
+  pref_competition_vs_collab: Highly collaborative
+  pref_team_vs_solo: Strongly team
+  pref_work_location: Strongly remote
+  primary_language: Bengali
+  region: East Asia
+  register: Colloquial
+  risk_tolerance: Risk-seeking
+  schwartz_value_achievement: Very low
+  sdt_need_competence: Very low
+  seniority: Manager
+  socioeconomic_band: Lower-middle
+  sport_basketball: Play
+  topic_fitness: Interested
+  topic_sports: Passionate
+  trait_adaptability: 'null'
+  trait_ambition: 'null'
+  trait_appreciation_of_beauty: 'null'
+  trait_bravery: Absent
+  trait_capacity_for_love: 'null'
+  trait_competitiveness: 'null'
+  trait_creativity: 'null'
+  trait_curiosity: Signature
+  trait_discipline: 'null'
+  trait_empathy: Strong
+  trait_fairness: 'null'
+  trait_forgiveness: 'null'
+  trait_generosity: 'null'
+  trait_gratitude: Slight
+  trait_honesty: Strong
+  trait_hope_optimism: 'null'
+  trait_humility: 'null'
+  trait_kindness: 'null'
+  trait_leadership: 'null'
+  trait_love_of_learning: Slight
+  trait_loyalty: 'null'
+  trait_open_mindedness: 'null'
+  trait_perseverance: 'null'
+  trait_perspective: 'null'
+  trait_playfulness: 'null'
+  trait_prudence: 'null'
+  trait_resilience: 'null'
+  trait_self_regulation: 'null'
+  trait_social_intelligence: 'null'
+  trait_spirituality: 'null'
+  trait_teamwork: 'null'
+  trait_zest: 'null'
+  urbanicity: Dense urban
+  val_achievement: Irrelevant
+  val_career_success: Core value
+  val_health: Core value
+  values_priority: Novelty
+  years_experience: 0-2

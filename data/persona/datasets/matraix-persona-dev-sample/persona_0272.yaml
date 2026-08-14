@@ -1,0 +1,171 @@
+persona_id: '0272'
+version: '1.0'
+source: synthetic
+display_name: Avery Kim
+dimensions:
+  age_bracket: 5-12
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Not applicable
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Not applicable
+  ai_task_deployment_monitoring: Not applicable
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_refactoring: Not applicable
+  ai_task_search_answers: Currently mostly AI-assisted
+  ai_task_testing: Not applicable
+  att_ai: Enthusiast
+  att_free_speech: Opposed
+  att_higher_education: Enthusiast
+  att_new_technology: Skeptical
+  att_organized_religion: Neutral
+  bfi2_domain_agreeableness: High
+  bfi2_domain_conscientiousness: High
+  bfi2_facet_compassion: Very low
+  bfi2_facet_responsibility: Very high
+  bfi2_facet_trust: Average
+  big5_altruism: Very high
+  big5_cheerfulness: High
+  big5_dutifulness: Very low
+  big5_morality: High
+  big5_sympathy: Very low
+  big5_trust: Very low
+  coding_tool_ethics_blocker: Major concern
+  coding_tool_security_privacy_blocker: Moderate concern
+  cog_abstraction: Abstract
+  cog_ambiguity_tolerance: High
+  cog_assertiveness: Moderate
+  cog_attention_span: Very short
+  cog_confidence_calibration: Well-calibrated
+  cog_conflict_approach: Avoidant
+  cog_curiosity: Low
+  cog_decision_speed: Quick
+  cog_detail_orientation: Very high
+  cog_directness: Indirect
+  cog_emoji_use: Rare
+  cog_emotional_expressiveness: Moderate
+  cog_empathy_expression: Moderate
+  cog_feedback_receptiveness: High
+  cog_formality: Neutral
+  cog_humor: Playful
+  cog_learning_pace: Slow
+  cog_open_mindedness: High
+  cog_optimism: Low
+  cog_patience: Moderate
+  cog_perfectionism: High
+  cog_politeness: Very polite
+  cog_precision_of_language: Loose
+  cog_question_asking: Asks often
+  cog_reading_vs_watching: Strongly prefers video
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Very high
+  cog_storytelling: Moderate
+  cog_use_of_jargon: Heavy
+  cog_verbosity: Concise
+  cog_visual_vs_verbal: Mixed
+  cult_united_states: Unfamiliar
+  cultural_background: African
+  demo_children_count: 1 child
+  demo_employment_status: Unemployed
+  demo_ethnicity_broad: Indigenous
+  demo_generation: Silent
+  demo_home_language: Mixed languages
+  demo_marital_status: Single
+  demo_parental_status: Step / foster parent
+  demo_relationship_length: Under 1 year
+  demo_religion_affiliation: Jewish
+  domain: Social Sciences
+  dominant_trait: High openness
+  dospert_ethical_risk_tolerance: High
+  dospert_social_risk_tolerance: Very low
+  emotional_state: Urgent
+  english_proficiency: Basic (A1-A2)
+  expertise_gap: Teaching the model
+  fam_deep_learning: Expert
+  fam_ethics: Expert
+  fam_machine_learning: Familiar
+  fam_natural_language_processing: Familiar
+  fam_philosophy: Expert
+  fam_religious_studies: Aware
+  fam_theology: Aware
+  gender_identity: Non-binary
+  highest_education: Secondary
+  ind_technology: Veteran
+  intent: Vent / support
+  interpersonal_agency_dominance: Average
+  interpersonal_communion_warmth: Very high
+  lang_english: Basic
+  life_stage: Empty nester
+  lifex_education_journey: Dropped out
+  lifex_faith_journey: Still searching
+  lifex_formative_decade: 1980s
+  lifex_languages_lifetime: Polyglot
+  lifex_parenting_journey: No children
+  lifex_relationship_history: Remarried
+  lifex_turning_point: Career break
+  major_life_events: Health journey
+  mft_fairness_cheating: High
+  need_for_cognition: Average
+  primary_language: Hindi
+  query_complexity: Multi-step
+  region: Sub-Saharan Africa
+  register: Regional dialect
+  religiosity: Spiritual
+  risk_tolerance: Cautious
+  safety_sensitivity: Benign
+  schwartz_value_benevolence: High
+  schwartz_value_conformity: High
+  schwartz_value_tradition: High
+  schwartz_value_universalism: Very low
+  sdt_need_competence: Very high
+  sdt_need_relatedness: Low
+  seniority: Manager
+  skill_empathy: Advanced
+  skill_mentoring: Advanced
+  socioeconomic_band: Upper-middle
+  tech_savviness: Avoidant
+  tone_expected: Blunt
+  tool_chatgpt: Occasional
+  tool_claude: Power user
+  tool_zoom: Never used
+  topic_parenting: Indifferent
+  topic_philosophy: Indifferent
+  topic_religion: Neutral
+  topic_spirituality: Indifferent
+  topic_technology: Neutral
+  trait_capacity_for_love: Absent
+  trait_creativity: Moderate
+  trait_curiosity: Moderate
+  trait_empathy: Absent
+  trait_fairness: Strong
+  trait_forgiveness: Strong
+  trait_generosity: Slight
+  trait_gratitude: Signature
+  trait_honesty: Slight
+  trait_hope_optimism: Slight
+  trait_humility: Moderate
+  trait_kindness: Absent
+  trait_love_of_learning: Slight
+  trait_loyalty: Strong
+  trait_open_mindedness: Absent
+  trait_perspective: Strong
+  trait_prudence: Strong
+  trait_self_regulation: Slight
+  trait_social_intelligence: Signature
+  trait_spirituality: Signature
+  trait_zest: Strong
+  trust_level: Trusting
+  val_community: Irrelevant
+  val_equality: Minor
+  val_family: Irrelevant
+  val_helping_others: Important
+  val_integrity_honesty: Important
+  val_justice_fairness: Minor
+  val_knowledge_truth: Moderate
+  val_loyalty: Minor
+  val_spirituality_faith: Minor
+  val_tradition: Minor
+  values_priority: Novelty
+  years_experience: 11-20

@@ -1,0 +1,47 @@
+persona_id: '0334'
+version: '1.0'
+source: synthetic
+display_name: Emma Dubois
+dimensions:
+  age_bracket: 65-74
+  att_ai: Opposed
+  att_new_technology: Skeptical
+  coding_ai_learning_source: AI-enabled coding tools
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Very favorable
+  cog_reading_vs_watching: Strongly prefers reading
+  company_size: Mid (500-5k)
+  debugging_strategy: Trial-and-error
+  demo_employment_status: Homemaker
+  demo_generation: Gen Z
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: DevOps / SRE / infrastructure
+  dev_toolchain_complexity: Highly fragmented toolchain
+  domain: Agriculture
+  domain_characteristics: Educator
+  dominant_trait: High conscientiousness
+  gender_identity: Woman
+  highest_education: No formal
+  human_help_boundary_for_ai_coding: When security / ethics matter
+  ind_healthcare: Veteran
+  life_stage: Empty nester
+  lifex_career_path_shape: Pivoted once
+  lifex_education_journey: Vocational / trade
+  peeve_being_interrupted: Fine
+  region: Eastern Europe
+  risk_tolerance: Risk-averse
+  role_function: HR
+  skill_coding: Beginner
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Multiple times daily
+  tool_chatgpt: Tried it
+  tool_microsoft_teams: Power user
+  tool_sql: Power user
+  topic_productivity: Averse
+  trait_adaptability: Slight
+  trait_love_of_learning: Strong
+  values_priority: Community
+  years_experience: 6-10

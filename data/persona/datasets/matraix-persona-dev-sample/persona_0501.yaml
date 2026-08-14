@@ -1,0 +1,73 @@
+persona_id: '0501'
+version: '1.0'
+source: synthetic
+display_name: Nisha Iyer
+dimensions:
+  age_bracket: 5-12
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Currently mostly AI-assisted
+  ai_task_documentation: Plans mostly AI use
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_testing: Plans mostly AI use
+  att_ai: Enthusiast
+  att_new_technology: Neutral
+  att_open_source: Skeptical
+  code_comment_style: Sparse inline comments
+  code_dependencies_approach: Balance of libraries and custom
+  codebase_onboarding_style: Asks teammates / AI for map
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very unfavorable
+  cog_big_picture_vs_detail: Detail
+  cog_reading_vs_watching: Strongly prefers video
+  company_size: Public sector
+  debugging_strategy: Search / ask externally
+  demo_employment_status: Self-employed
+  demo_generation: Gen Z
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Front-end developer
+  domain: Media & Journalism
+  dominant_trait: High openness
+  fam_cloud_infrastructure: Aware
+  fam_databases: Proficient
+  fam_devops: Familiar
+  fam_operating_systems: Proficient
+  gender_identity: Non-binary
+  highest_education: Postdoc
+  ind_technology: Some exposure
+  life_stage: Student
+  lifex_career_path_shape: Just starting
+  lifex_education_journey: Dropped out
+  lstyle_device_ecosystem: Apple
+  lstyle_primary_messenger: WeChat
+  need_for_closure: Very low
+  open_source_activity_level: Maintainer / core contributor
+  peeve_being_interrupted: Major peeve
+  pref_team_vs_solo: Solo-leaning
+  region: North America
+  risk_tolerance: Risk-seeking
+  role_function: Sales / GTM
+  skill_code_review: Advanced
+  skill_coding: Advanced
+  skill_debugging: Advanced
+  skill_problem_solving: Advanced
+  skill_research: Intermediate
+  socioeconomic_band: Lower-middle
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Rare use
+  tech_savviness: Digital native
+  tool_chatgpt: Never used
+  tool_github_copilot: Regular
+  tool_zoom: Occasional
+  topic_productivity: Interested
+  topic_self_improvement: Interested
+  trait_adaptability: Slight
+  trait_curiosity: Strong
+  trait_love_of_learning: Signature
+  values_priority: Novelty
+  years_experience: 20+

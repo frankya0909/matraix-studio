@@ -1,0 +1,102 @@
+persona_id: '0553'
+version: '1.0'
+source: synthetic
+display_name: Hana Kim
+dimensions:
+  age_bracket: Under 5
+  ai_task_code_generation: Does not plan AI use
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_data_generation_analytics: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Currently mostly AI-assisted
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Plans partial AI use
+  ai_task_search_answers: Currently partially AI-assisted
+  ai_task_testing: Currently partially AI-assisted
+  att_ai: Skeptical
+  att_open_source: Positive
+  coding_agent_adoption_barrier: No barrier
+  coding_agent_failure_tolerance: Moderate tolerance for prototypes
+  coding_agent_security_expectation: Requires strict security review
+  coding_agent_usage_frequency: No plans
+  coding_agent_workflow_impact: Moderate productivity increase
+  coding_ai_complexity_comfort: Only simple / boilerplate tasks
+  coding_ai_job_threat_perception: Serious threat concern
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Never used
+  coding_tool_ai_capability_importance: Critical
+  coding_tool_alternative_sensitivity: Moderate concern
+  coding_tool_api_completeness_importance: Not a factor
+  coding_tool_ethics_blocker: Moderate concern
+  coding_tool_obsolescence_blocker: Not a concern
+  coding_tool_open_source_importance: Critical
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Major concern
+  cog_learning_pace: Average
+  decision_style: Directive
+  demo_employment_status: Student
+  demo_generation: Gen X
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Student / learner
+  dev_professional_status: Hobbyist / side-project coder
+  dev_role_archetype: Embedded / systems developer
+  dev_toolchain_complexity: Focused small stack
+  domain: Software & AI
+  dominant_trait: High extraversion
+  dospert_ethical_risk_tolerance: Very high
+  emotional_state: Urgent
+  fam_cloud_infrastructure: Familiar
+  fam_devops: Expert
+  fam_machine_learning: Expert
+  fam_operating_systems: Expert
+  future_developer_skill_belief: Security and privacy judgment
+  gender_identity: Man
+  highest_education: No formal
+  human_help_boundary_for_ai_coding: When context is hard to explain
+  ind_technology: Veteran
+  life_stage: Parent of young kids
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Largely self-taught
+  lifex_formative_decade: 1990s
+  lstyle_device_ecosystem: Apple
+  mft_liberty_oppression: Low
+  pref_speed_vs_accuracy: Balanced
+  pref_stability_vs_change: Change-leaning
+  pref_team_vs_solo: Mixed
+  region: South Asia
+  risk_tolerance: Risk-seeking
+  role_function: Legal
+  schwartz_value_security: Average
+  sdt_need_competence: High
+  skill_system_design: Beginner
+  skill_technical_writing: Beginner
+  skill_writing: Advanced
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Rare use
+  tech_savviness: Cautious adopter
+  tool_asana: Tried it
+  tool_chatgpt: Power user
+  tool_jetbrains_ides: Power user
+  tool_jira: Never used
+  tool_linux_cli: Tried it
+  tool_notion: Occasional
+  tool_python: Regular
+  topic_productivity: Neutral
+  topic_self_improvement: Indifferent
+  trait_adaptability: Strong
+  trait_curiosity: Slight
+  trait_prudence: Slight
+  trait_self_regulation: Signature
+  trust_level: Hostile
+  val_achievement: Core value
+  val_community: Irrelevant
+  val_independence: Important
+  val_personal_growth: Irrelevant
+  val_recognition: Important
+  val_security_stability: Important
+  values_priority: Novelty
+  years_experience: 11-20

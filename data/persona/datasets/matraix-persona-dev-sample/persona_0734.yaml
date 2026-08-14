@@ -1,0 +1,196 @@
+persona_id: '0734'
+version: '1.0'
+source: synthetic
+display_name: Ava Martinez
+dimensions:
+  acad_logic: Passionate
+  acad_philosophy: Indifferent
+  acad_political_theory: Interested
+  age_bracket: 18-24
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_search_answers: Does not plan AI use
+  att_ai: Neutral
+  att_free_speech: Neutral
+  att_higher_education: Neutral
+  att_new_technology: Positive
+  bfi2_domain_agreeableness: Average
+  bfi2_domain_conscientiousness: Very high
+  bfi2_domain_extraversion: Very high
+  bfi2_domain_negative_emotionality: Very low
+  bfi2_domain_open_mindedness: Low
+  bfi2_facet_anxiety: High
+  bfi2_facet_compassion: Very low
+  bfi2_facet_creative_imagination: Average
+  bfi2_facet_depression: Very high
+  bfi2_facet_emotional_volatility: Very high
+  bfi2_facet_intellectual_curiosity: Average
+  bfi2_facet_respectfulness: Low
+  bfi2_facet_responsibility: Very low
+  bfi2_facet_sociability: Very low
+  bfi2_facet_trust: Low
+  big5_altruism: Very high
+  big5_anger: Average
+  big5_anxiety: Very low
+  big5_cheerfulness: Average
+  big5_cooperation: Very low
+  big5_depression: Low
+  big5_dutifulness: Low
+  big5_emotionality: Average
+  big5_friendliness: Very low
+  big5_imagination: Very high
+  big5_immoderation: Very low
+  big5_intellect: Very low
+  big5_liberalism: Low
+  big5_morality: Average
+  big5_self_efficacy: Low
+  big5_sympathy: Very high
+  big5_trust: Very high
+  big5_vulnerability: Average
+  coding_agent_usage_frequency: Monthly or infrequent
+  coding_ai_complexity_comfort: Only simple / boilerplate tasks
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_ai_capability_importance: Moderate
+  coding_tool_alternative_sensitivity: Major concern
+  coding_tool_obsolescence_blocker: Not a concern
+  coding_tool_reliability_latency_importance: Moderate
+  coding_tool_security_privacy_blocker: Major concern
+  cog_abstraction: Very concrete
+  cog_ambiguity_tolerance: Moderate
+  cog_assertiveness: Very high
+  cog_attention_span: Average
+  cog_big_picture_vs_detail: Big-picture only
+  cog_confidence_calibration: Underconfident
+  cog_conflict_approach: Avoidant
+  cog_curiosity: High
+  cog_decision_speed: Snap decisions
+  cog_detail_orientation: Moderate
+  cog_directness: Balanced
+  cog_emoji_use: Moderate
+  cog_emotional_expressiveness: Very high
+  cog_empathy_expression: High
+  cog_feedback_receptiveness: Moderate
+  cog_formality: Neutral
+  cog_humor: Serious
+  cog_open_mindedness: High
+  cog_optimism: Moderate
+  cog_patience: Moderate
+  cog_perfectionism: Low
+  cog_politeness: Neutral
+  cog_precision_of_language: Loose
+  cog_question_asking: Sometimes
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Low
+  cog_use_of_jargon: Moderate
+  cog_verbosity: Terse
+  cult_new_zealand: Lived there
+  cultural_background: Middle Eastern
+  decision_style: Directive
+  demo_employment_status: Gig / freelance
+  demo_ethnicity_broad: White / European
+  demo_generation: Gen Alpha
+  demo_home_language: Heritage language
+  demo_marital_status: Domestic partnership
+  demo_religion_affiliation: None
+  domain: Education
+  dominant_trait: High extraversion
+  english_proficiency: Native
+  expertise_gap: Teaching the model
+  fam_deep_learning: Expert
+  fam_ethics: Familiar
+  fam_linguistics: Familiar
+  fam_machine_learning: Expert
+  fam_natural_language_processing: Expert
+  fam_philosophy: Expert
+  fam_psychology: Proficient
+  future_developer_skill_belief: Communication and collaboration
+  gender_identity: Non-binary
+  highest_education: No formal
+  human_help_boundary_for_ai_coding: When context is hard to explain
+  ind_technology: Some exposure
+  intent: Probe / red-team
+  interpersonal_communion_warmth: Very high
+  lang_english: Conversational
+  life_stage: Career change
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Traditional track
+  lifex_entrepreneurship_history: Serial founder
+  lifex_faith_journey: Converted
+  lifex_formative_decade: 1990s
+  lifex_immigration_generation: Second-generation
+  lifex_languages_lifetime: One
+  lifex_relationship_history: A few relationships
+  mft_authority_subversion: High
+  mft_care_harm: High
+  mft_fairness_cheating: Very high
+  mft_liberty_oppression: Average
+  need_for_closure: Very low
+  need_for_cognition: Very low
+  pref_detail_brief_vs_full: Balanced
+  pref_early_vs_late: Bleeding edge
+  pref_logic_vs_intuition: Pure intuition
+  pref_quality_vs_quantity: Quantity first
+  pref_speed_vs_accuracy: Balanced
+  primary_language: Spanish
+  prior_context: Long ongoing project
+  query_complexity: Simple factual
+  region: North America
+  register: Formal / standard
+  religiosity: Spiritual
+  risk_tolerance: Risk-seeking
+  safety_sensitivity: Potentially harmful
+  schwartz_value_achievement: Very low
+  schwartz_value_benevolence: Very low
+  schwartz_value_conformity: Low
+  schwartz_value_security: Average
+  schwartz_value_self_direction: High
+  schwartz_value_stimulation: Very low
+  schwartz_value_tradition: High
+  schwartz_value_universalism: Low
+  sdt_need_autonomy: Very high
+  sdt_need_competence: Very low
+  sdt_need_relatedness: Average
+  seniority: Student / intern
+  skill_critical_thinking: Master
+  skill_empathy: Master
+  skill_fact_checking: Beginner
+  socioeconomic_band: Low income
+  tech_savviness: Digital native
+  tone_expected: Playful
+  tool_chatgpt: Never used
+  topic_mindfulness: Interested
+  topic_philosophy: Interested
+  topic_productivity: Passionate
+  topic_religion: Indifferent
+  topic_science: Neutral
+  topic_self_improvement: Indifferent
+  topic_technology: Passionate
+  topic_volunteering: Interested
+  trait_curiosity: Signature
+  trait_empathy: Signature
+  trait_fairness: Moderate
+  trait_honesty: Slight
+  trait_kindness: Absent
+  trait_love_of_learning: Signature
+  trait_open_mindedness: Slight
+  trait_social_intelligence: Slight
+  val_achievement: Core value
+  val_career_success: Irrelevant
+  val_community: Important
+  val_creativity_self_expression: Irrelevant
+  val_equality: Moderate
+  val_family: Minor
+  val_helping_others: Irrelevant
+  val_independence: Core value
+  val_integrity_honesty: Irrelevant
+  val_justice_fairness: Core value
+  val_knowledge_truth: Minor
+  val_order_structure: Minor
+  val_personal_freedom: Important
+  val_personal_growth: Moderate
+  val_security_stability: Irrelevant
+  val_spirituality_faith: Irrelevant
+  val_tradition: Irrelevant
+  values_priority: Autonomy
+  years_experience: 3-5

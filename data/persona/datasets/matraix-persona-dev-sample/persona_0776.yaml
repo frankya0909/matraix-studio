@@ -1,0 +1,82 @@
+persona_id: '0776'
+version: '1.0'
+source: synthetic
+display_name: Mai Tran
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Plans mostly AI use
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Currently mostly AI-assisted
+  ai_task_testing: Plans partial AI use
+  att_ai: Positive
+  att_new_technology: Enthusiast
+  att_online_reviews: Skeptical
+  att_open_source: Neutral
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very unfavorable
+  coding_ai_usage_frequency: Daily
+  cog_reading_vs_watching: Strongly prefers reading
+  company_size: NGO
+  debugging_strategy: Search / ask externally
+  demo_employment_status: Student
+  demo_generation: Gen Z
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Professional developer
+  dev_role_archetype: Game developer
+  device_context: Mobile, on-the-go
+  domain: Hospitality
+  domain_characteristics: Educator
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Proficient
+  fam_databases: Aware
+  fam_devops: Aware
+  fam_machine_learning: Familiar
+  fam_operating_systems: Familiar
+  gender_identity: Non-binary
+  highest_education: No formal
+  institution_tier: Mid-tier university
+  learning_style: Reading / writing
+  life_stage: Student
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Advanced degrees
+  lstyle_commute_mode: Bike
+  lstyle_device_ecosystem: Android/Google
+  lstyle_work_schedule: 9-to-5
+  open_source_activity_level: Occasional contributor
+  pref_detail_brief_vs_full: Balanced
+  pref_early_vs_late: Mainstream
+  pref_team_vs_solo: Mixed
+  region: Western Europe
+  risk_tolerance: Balanced
+  role_function: Operations
+  socioeconomic_band: Low income
+  stackoverflow_usage_pattern: Never used
+  tool_aws: Occasional
+  tool_chatgpt: Regular
+  tool_docker: Tried it
+  tool_github_copilot: Occasional
+  tool_google_cloud: Power user
+  tool_slack: Regular
+  tool_sql: Never used
+  tool_vim: Occasional
+  tool_vs_code: Regular
+  tool_wordpress: Occasional
+  tool_zoom: Never used
+  topic_productivity: Averse
+  topic_self_improvement: Passionate
+  trait_adaptability: Moderate
+  trait_love_of_learning: Signature
+  trait_open_mindedness: Slight
+  val_achievement: Important
+  val_community: Minor
+  val_independence: Important
+  val_knowledge_truth: Core value
+  val_personal_growth: Important
+  values_priority: Community
+  years_experience: 6-10

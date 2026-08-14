@@ -1,0 +1,48 @@
+persona_id: '0341'
+version: '1.0'
+source: synthetic
+display_name: Jordan Lee
+dimensions:
+  age_bracket: 25-34
+  att_minimalism: Skeptical
+  att_online_reviews: Opposed
+  cog_abstraction: Concrete
+  cog_attention_span: Long
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_conflict_approach: Collaborative
+  cog_detail_orientation: High
+  cog_humor: Sarcastic
+  cog_patience: High
+  dev_contribution_context: Independent / freelance work
+  dev_primary_work_surface: IDE / editor
+  dev_professional_status: Student developer
+  dev_role_archetype: Student / learner
+  dev_toolchain_complexity: Minimal toolchain
+  domain: Public Sector
+  dominant_trait: High extraversion
+  expertise_gap: Teaching the model
+  gender_identity: Self-described
+  learning_style: Reading / writing
+  life_stage: Retirement
+  lstyle_morning_routine: Rushed
+  lstyle_sleep_schedule: Irregular
+  lstyle_tidiness: Cluttered
+  media_diet: Long-form
+  modality_pref: Code
+  need_for_cognition: Very high
+  pref_competition_vs_collab: Highly competitive
+  pref_detail_brief_vs_full: Detail-leaning
+  pref_lead_vs_follow: Always leads
+  pref_logic_vs_intuition: Logic-leaning
+  pref_routine_vs_variety: Balanced
+  pref_speed_vs_accuracy: Speed-leaning
+  pref_team_vs_solo: Strongly team
+  region: Eastern Europe
+  risk_tolerance: Risk-averse
+  socioeconomic_band: High income
+  tech_savviness: Cautious adopter
+  tone_expected: Warm / empathetic
+  val_beauty_aesthetics: Irrelevant
+  val_fun_enjoyment: Irrelevant
+  val_order_structure: Minor
+  values_priority: Novelty

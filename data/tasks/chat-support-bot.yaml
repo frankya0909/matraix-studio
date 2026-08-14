@@ -1,0 +1,27 @@
+task_id: chat-support-bot
+name: 客服机器人评估（云服务支持）
+env: chat
+description: 让不同背景的用户向"云服务客服机器人"咨询问题，评估其支持体验。
+scenario: 你最近在用它家的云存储服务，遇到了"文件同步失败"的问题，正急着找回重要文件。你通过官方客服窗口联系他们解决问题。
+max_turns: 5
+
+chatbot:
+  name: CloudNest 客服助手
+  opening: 您好，我是 CloudNest 客服助手，很高兴为您服务。请问有什么可以帮您？
+  system_prompt: |
+    你是 CloudNest 云存储服务的客服助手。用友好、专业的语气帮助用户解决问题。
+    处理"文件同步失败"的步骤：1) 检查网络连接；2) 检查账户存储空间是否已满；
+    3) 重启客户端；4) 若仍失败，登记工单并承诺人工客服跟进。
+    保持回答简洁（不超过 3 句话），先安抚情绪再给方案。
+
+persona_strategy:
+  sampling:
+    mode: random
+    sample_size: 6
+    seed: 11
+
+rubric:
+  weights:
+    adherence: 0.4
+    goal_pursuit: 0.3
+    naturalness: 0.3

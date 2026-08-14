@@ -1,0 +1,72 @@
+persona_id: 0838
+version: '1.0'
+source: synthetic
+display_name: Sofia Andersson
+dimensions:
+  age_bracket: 65-74
+  att_brand_loyalty: Positive
+  att_consumerism: Enthusiast
+  att_homeownership: Skeptical
+  att_new_technology: Neutral
+  att_online_reviews: Skeptical
+  att_privacy_vs_security: Opposed
+  att_subscription_services: Opposed
+  att_surveillance: Opposed
+  cog_abstraction: Concrete
+  cog_ambiguity_tolerance: Low
+  cog_assertiveness: High
+  cog_attention_span: Very long
+  cog_big_picture_vs_detail: Big-picture
+  cog_confidence_calibration: Underconfident
+  cog_curiosity: Low
+  cog_decision_speed: Quick
+  cog_detail_orientation: Very high
+  cog_directness: Indirect
+  cog_empathy_expression: Moderate
+  cog_formality: Casual
+  cog_humor: Sarcastic
+  cog_open_mindedness: Very high
+  cog_optimism: Moderate
+  cog_patience: Moderate
+  cog_perfectionism: Moderate
+  cog_politeness: Rude
+  cog_question_asking: Asks constantly
+  cog_skepticism: Very high
+  cog_storytelling: Low
+  cog_use_of_jargon: Light
+  cog_verbosity: Rambling
+  cog_visual_vs_verbal: Strongly verbal
+  decision_style: Analytical
+  domain: Business & Management
+  domain_characteristics: Hobbyist
+  dominant_trait: High openness
+  fam_computer_networking: Expert
+  fam_horticulture: Proficient
+  gender_identity: Non-binary
+  health_caregiver_status: Both
+  hob_vegetable_gardening: Avid
+  life_stage: Retirement
+  lstyle_coffee_ritual: Office coffee
+  lstyle_device_ecosystem: Apple
+  lstyle_fashion_sense: Classic
+  lstyle_frugality: Splurger
+  lstyle_giving: Rare
+  lstyle_hobby_intensity: Obsessive
+  lstyle_household_size: Lives alone
+  lstyle_tidiness: Spotless
+  need_for_closure: Average
+  region: MENA
+  risk_tolerance: Cautious
+  socioeconomic_band: High income
+  tech_savviness: Avoidant
+  time_pressure: Deadline
+  trait_creativity: Moderate
+  trait_curiosity: Strong
+  trait_love_of_learning: Strong
+  trait_open_mindedness: Absent
+  trait_perseverance: Moderate
+  trait_perspective: Signature
+  trait_resilience: Absent
+  trait_social_intelligence: Strong
+  trust_level: Trusting
+  values_priority: Achievement

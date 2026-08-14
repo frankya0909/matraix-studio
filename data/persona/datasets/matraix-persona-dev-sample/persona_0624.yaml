@@ -1,0 +1,79 @@
+persona_id: '0624'
+version: '1.0'
+source: synthetic
+display_name: Priya Sharma
+dimensions:
+  age_bracket: 35-44
+  att_ai: Neutral
+  att_new_technology: Opposed
+  att_online_reviews: Positive
+  code_comment_style: Mixed approach
+  code_observability_habit: Logs important flows / errors
+  code_refactoring_frequency: Rarely refactors
+  code_testing_approach: Comprehensive unit test coverage
+  coding_ai_job_threat_perception: Serious threat concern
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_api_completeness_importance: Critical
+  cog_reading_vs_watching: Prefers reading
+  company_size: NGO
+  debugging_strategy: Add logging / instrumentation
+  demo_employment_status: Full-time
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Non-developer technologist
+  dev_role_archetype: Student / learner
+  dev_toolchain_complexity: Highly fragmented toolchain
+  developer_help_seeking_preference: Experiment / debug first
+  domain: Natural Sciences
+  domain_characteristics: Student
+  dominant_trait: Balanced
+  emotional_state: Curious
+  fam_databases: Proficient
+  fam_devops: Familiar
+  future_developer_skill_belief: Product and user judgment
+  gender_identity: Man
+  highest_education: Postdoc
+  ind_technology: Veteran
+  learning_style: Kinesthetic
+  life_stage: Empty nester
+  lifex_career_path_shape: Entrepreneurial
+  lifex_formative_decade: 1980s
+  lstyle_commute_mode: Remote
+  mft_care_harm: Very low
+  mft_fairness_cheating: Very high
+  need_for_closure: Very low
+  need_for_cognition: Low
+  pref_speed_vs_accuracy: Accuracy-leaning
+  pref_team_vs_solo: Solo-leaning
+  prog_bash: Expert
+  prog_sql: Proficient
+  region: East Asia
+  risk_tolerance: Risk-averse
+  role_function: Teaching
+  schwartz_value_achievement: Low
+  schwartz_value_self_direction: Average
+  sdt_need_autonomy: Low
+  sdt_need_competence: High
+  sdt_need_relatedness: High
+  skill_coding: Beginner
+  skill_debugging: Beginner
+  skill_problem_solving: Master
+  skill_research: Intermediate
+  skill_time_management: Master
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Moderates / curates
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tool_jira: Never used
+  tool_microsoft_teams: Occasional
+  tool_slack: Occasional
+  tool_trello: Power user
+  tool_zoom: Occasional
+  trait_adaptability: Absent
+  trait_curiosity: Slight
+  trait_love_of_learning: Moderate
+  val_achievement: Minor
+  val_independence: Moderate
+  val_knowledge_truth: Minor
+  values_priority: Community
+  years_experience: 11-20

@@ -1,0 +1,181 @@
+persona_id: '0421'
+version: '1.0'
+source: synthetic
+display_name: Nisha Iyer
+dimensions:
+  age_bracket: Under 5
+  code_review_participation_level: No coding activity
+  commit_cadence_style: No coding activity
+  company_size: Solo / freelance
+  cult_argentina: Studied
+  cult_australia: Native
+  cult_bangladesh: Unfamiliar
+  cult_brazil: Native
+  cult_canada: Unfamiliar
+  cult_china: Unfamiliar
+  cult_egypt: Studied
+  cult_ethiopia: Unfamiliar
+  cult_france: Native
+  cult_germany: Lived there
+  cult_greece: Unfamiliar
+  cult_india: Studied
+  cult_indonesia: Studied
+  cult_iran: Lived there
+  cult_israel: Lived there
+  cult_italy: Studied
+  cult_japan: Native
+  cult_kenya: Unfamiliar
+  cult_malaysia: Visited
+  cult_mexico: Lived there
+  cult_netherlands: Visited
+  cult_new_zealand: Lived there
+  cult_nigeria: Lived there
+  cult_pakistan: Native
+  cult_philippines: Native
+  cult_poland: Unfamiliar
+  cult_portugal: Studied
+  cult_russia: Native
+  cult_saudi_arabia: Lived there
+  cult_singapore: Native
+  cult_south_africa: Visited
+  cult_south_korea: Lived there
+  cult_spain: Unfamiliar
+  cult_sweden: Unfamiliar
+  cult_thailand: Native
+  cult_turkey: Native
+  cult_uae: Visited
+  cult_united_kingdom: Studied
+  cult_united_states: Unfamiliar
+  cult_vietnam: Studied
+  cultural_background: South Asian
+  demo_children_count: None
+  demo_citizenship_status: Visa holder
+  demo_disability_status: Sensory
+  demo_employment_status: Self-employed
+  demo_ethnicity_broad: Hispanic / Latino
+  demo_generation: Gen X
+  demo_home_language: Heritage language
+  demo_parental_status: Not a parent
+  demo_veteran_status: Active duty
+  dev_professional_status: Learning to code
+  domain: Healthcare & Medicine
+  domain_characteristics: Practitioner
+  dominant_trait: High extraversion
+  gender_identity: Woman
+  github_contribution_mode: No coding activity
+  health_assistive_tech: None
+  health_attention_condition: None
+  health_caregiver_status: Not a caregiver
+  health_chronic_condition: None
+  health_cognitive_load_capacity: None
+  health_color_vision: Color-blind
+  health_contrast_need: Requires
+  health_dexterity: Reduced
+  health_dietary_restriction: None
+  health_energy_level: Moderate
+  health_fitness_level: Athlete
+  health_general_health: Excellent
+  health_health_literacy: Very high
+  health_hearing: Deaf / hard of hearing
+  health_insurance_status: None
+  health_medication_use: None
+  health_mental_health: Struggling
+  health_mobility: Uses mobility aid
+  health_motion_sensitivity: None
+  health_neurodivergence: Neurotypical
+  health_pain_level: None
+  health_sleep_quality: None
+  health_stress_level: None
+  health_text_size_need: Requires
+  health_vision: Normal
+  ind_accounting: None
+  ind_advertising: None
+  ind_aerospace: None
+  ind_agriculture: None
+  ind_apparel: None
+  ind_automotive: None
+  ind_banking: Some exposure
+  ind_beauty_cosmetics: None
+  ind_biotech: None
+  ind_chemicals: None
+  ind_construction: None
+  ind_consulting: None
+  ind_consumer_electronics: None
+  ind_defense: None
+  ind_e_commerce: None
+  ind_energy: None
+  ind_entertainment: None
+  ind_finance: None
+  ind_fine_art: Veteran
+  ind_fitness_wellness: None
+  ind_food_beverage: None
+  ind_gaming: None
+  ind_government: None
+  ind_healthcare: Veteran
+  ind_hospitality: None
+  ind_insurance: None
+  ind_legal_services: None
+  ind_logistics: None
+  ind_manufacturing: None
+  ind_marketing_agencies: None
+  ind_media: None
+  ind_mining: None
+  ind_music: None
+  ind_nonprofit: None
+  ind_oil_gas: Some exposure
+  ind_pharmaceuticals: Experienced
+  ind_publishing: None
+  ind_real_estate: None
+  ind_restaurants: None
+  ind_retail: None
+  ind_semiconductors: Veteran
+  ind_shipping: None
+  ind_sports: Veteran
+  ind_technology: Some exposure
+  ind_telecommunications: None
+  ind_textiles: None
+  ind_transportation: None
+  ind_travel_tourism: Experienced
+  ind_utilities: None
+  issue_engagement_style: No coding activity
+  life_stage: Mid-life
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_cultural_exposure: Monocultural
+  lifex_entrepreneurship_history: Side hustle
+  lifex_formative_decade: 1960s-70s
+  lifex_geographic_mobility: Moved nationally
+  lifex_immigration_generation: Second-generation
+  lifex_languages_lifetime: Four+
+  lifex_military_history: Career veteran
+  lifex_parenting_journey: Grown children
+  lifex_public_recognition: Locally known
+  lifex_travel_breadth: Well-traveled
+  linkedin_activity: 'null'
+  lstyle_exercise_freq: Weekly
+  lstyle_work_schedule: Unemployed
+  major_life_events: None notable
+  open_source_activity_level: No coding activity
+  pr_collaboration_style: No coding activity
+  pref_competition_vs_collab: Highly competitive
+  pref_team_vs_solo: Strongly solo
+  pref_work_location: Office-leaning
+  region: Oceania
+  register: Formal / standard
+  release_maintenance_orientation: Active release maintainer
+  research_output: Prolific publisher
+  risk_tolerance: Cautious
+  role_function: Product
+  safety_sensitivity: Dual-use
+  schwartz_value_achievement: Very low
+  sdt_need_competence: Very low
+  seniority: Student / intern
+  socioeconomic_band: Upper-middle
+  sport_soccer: Follow
+  topic_fitness: Neutral
+  topic_sports: Passionate
+  urbanicity: Small town
+  val_achievement: Minor
+  val_career_success: Moderate
+  val_health: Moderate
+  values_priority: Achievement
+  years_experience: 20+

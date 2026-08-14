@@ -1,0 +1,102 @@
+persona_id: 0871
+version: '1.0'
+source: synthetic
+display_name: Jun Park
+dimensions:
+  age_bracket: 55-64
+  ai_task_code_generation: Plans partial AI use
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_data_generation_analytics: Does not plan AI use
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Does not plan AI use
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Currently mostly AI-assisted
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Plans mostly AI use
+  att_ai: Opposed
+  att_open_source: Opposed
+  coding_agent_adoption_barrier: Accuracy / reliability concerns
+  coding_agent_failure_tolerance: Very low tolerance
+  coding_agent_security_expectation: Relies on human review
+  coding_agent_usage_frequency: Monthly or infrequent
+  coding_agent_workflow_impact: Negative / slowdown
+  coding_ai_complexity_comfort: Avoids AI for complexity
+  coding_ai_job_threat_perception: No perceived threat
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Somewhat favorable
+  coding_ai_usage_frequency: Monthly or infrequent
+  coding_tool_ai_capability_importance: High
+  coding_tool_alternative_sensitivity: Moderate concern
+  coding_tool_api_completeness_importance: Critical
+  coding_tool_ethics_blocker: Not a concern
+  coding_tool_obsolescence_blocker: Minor concern
+  coding_tool_open_source_importance: Moderate
+  coding_tool_reliability_latency_importance: Moderate
+  coding_tool_security_privacy_blocker: Hard blocker
+  cog_learning_pace: Slow
+  decision_style: Analytical
+  demo_employment_status: Gig / freelance
+  demo_generation: Gen Alpha
+  dev_contribution_context: Employee work
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Learning to code
+  dev_role_archetype: Product / UX technical role
+  dev_toolchain_complexity: Large integrated toolchain
+  domain: Business & Management
+  dominant_trait: High agreeableness
+  dospert_ethical_risk_tolerance: Very low
+  emotional_state: Skeptical
+  fam_cloud_infrastructure: Proficient
+  fam_devops: Proficient
+  fam_machine_learning: Aware
+  fam_operating_systems: Proficient
+  future_developer_skill_belief: Systems understanding
+  gender_identity: Woman
+  highest_education: Bachelor's
+  human_help_boundary_for_ai_coding: When comparing approaches
+  ind_technology: Veteran
+  life_stage: Retirement
+  lifex_career_path_shape: Linear climb
+  lifex_education_journey: Largely self-taught
+  lifex_formative_decade: 2010s
+  lstyle_device_ecosystem: Linux
+  mft_liberty_oppression: High
+  pref_speed_vs_accuracy: Accuracy-leaning
+  pref_stability_vs_change: Stability-leaning
+  pref_team_vs_solo: Strongly solo
+  region: Western Europe
+  risk_tolerance: Cautious
+  role_function: Sales / GTM
+  schwartz_value_security: Very high
+  sdt_need_competence: Very high
+  skill_system_design: Advanced
+  skill_technical_writing: Beginner
+  skill_writing: Intermediate
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Does not participate
+  stackoverflow_usage_pattern: Never used
+  tech_savviness: Reluctant
+  tool_asana: Tried it
+  tool_chatgpt: Tried it
+  tool_jetbrains_ides: Power user
+  tool_jira: Regular
+  tool_linux_cli: Power user
+  tool_notion: Power user
+  tool_python: Power user
+  topic_productivity: Averse
+  topic_self_improvement: Indifferent
+  trait_adaptability: Slight
+  trait_curiosity: Signature
+  trait_prudence: Signature
+  trait_self_regulation: Signature
+  trust_level: Verifying
+  val_achievement: Core value
+  val_community: Minor
+  val_independence: Moderate
+  val_personal_growth: Minor
+  val_recognition: Important
+  val_security_stability: Irrelevant
+  values_priority: Community
+  years_experience: 20+

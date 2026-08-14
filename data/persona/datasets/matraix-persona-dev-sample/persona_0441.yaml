@@ -1,0 +1,92 @@
+persona_id: '0441'
+version: '1.0'
+source: synthetic
+display_name: Zola Ndlovu
+dimensions:
+  age_bracket: 65-74
+  ai_task_code_generation: Plans mostly AI use
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Currently mostly AI-assisted
+  ai_task_data_generation_analytics: Plans mostly AI use
+  ai_task_debugging_fixing: Does not plan AI use
+  ai_task_deployment_monitoring: Plans partial AI use
+  ai_task_documentation: Currently partially AI-assisted
+  ai_task_learning_concepts: Plans mostly AI use
+  ai_task_project_planning: Plans mostly AI use
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Currently partially AI-assisted
+  att_ai: Opposed
+  code_dependencies_approach: Dependency minimalist
+  code_error_handling: Defensive with try/catch everywhere
+  codebase_onboarding_style: Reads architecture / docs first
+  coding_agent_adoption_barrier: Learning / setup effort
+  coding_agent_autonomy_preference: Step-by-step pair programming
+  coding_agent_control_expectation: Requires explicit approval before edits
+  coding_agent_security_expectation: Relies on human review
+  coding_agent_usage_frequency: Monthly or infrequent
+  coding_agent_workflow_impact: Small targeted improvement
+  coding_ai_complexity_comfort: Only simple / boilerplate tasks
+  coding_ai_job_threat_perception: No perceived threat
+  coding_ai_learning_source: Self-experimentation
+  coding_ai_output_trust: Strongly trusts with light review
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Actively avoids
+  coding_tool_ai_capability_importance: Moderate
+  coding_tool_alternative_sensitivity: Moderate concern
+  coding_tool_api_completeness_importance: Not a factor
+  coding_tool_ethics_blocker: Hard blocker
+  coding_tool_obsolescence_blocker: Not a concern
+  coding_tool_open_source_importance: High
+  coding_tool_reliability_latency_importance: High
+  coding_tool_security_privacy_blocker: Not a concern
+  cog_curiosity: Very high
+  cog_skepticism: Moderate
+  debugging_strategy: Reproduce first
+  demo_employment_status: Part-time
+  demo_generation: Gen Z
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Professional developer
+  dev_role_archetype: Product / UX technical role
+  dev_toolchain_complexity: Minimal toolchain
+  domain: Software & AI
+  domain_characteristics: Cross-disciplinary
+  dominant_trait: High agreeableness
+  emotional_state: Calm
+  fam_databases: Familiar
+  fam_machine_learning: Proficient
+  fam_product_management: Proficient
+  fam_supply_chain: Expert
+  gender_identity: Man
+  highest_education: Primary
+  human_help_boundary_for_ai_coding: Rarely needs human help
+  ind_travel_tourism: Experienced
+  life_stage: Mid-life
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Traditional track
+  lstyle_commute_mode: Walk
+  lstyle_device_ecosystem: Windows
+  need_for_closure: Very low
+  pref_early_vs_late: Early adopter
+  pref_speed_vs_accuracy: Speed first
+  prog_sql: Familiar
+  prog_typescript: Expert
+  region: Eastern Europe
+  risk_tolerance: Balanced
+  role_function: Legal
+  seniority: Student / intern
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Comments / discusses
+  tech_savviness: Cautious adopter
+  tool_chatgpt: Tried it
+  tool_jira: Power user
+  trait_adaptability: Slight
+  trait_love_of_learning: Absent
+  trust_level: Hostile
+  val_independence: Core value
+  val_knowledge_truth: Irrelevant
+  val_personal_growth: Core value
+  val_privacy: Important
+  val_security_stability: Minor
+  values_priority: Tradition
+  years_experience: 3-5

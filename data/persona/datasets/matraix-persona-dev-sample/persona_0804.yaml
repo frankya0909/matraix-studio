@@ -1,0 +1,66 @@
+persona_id: 0804
+version: '1.0'
+source: synthetic
+display_name: Hana Kim
+dimensions:
+  age_bracket: 35-44
+  att_ai: Neutral
+  att_online_reviews: Skeptical
+  att_open_source: Neutral
+  codebase_onboarding_style: Experiments by changing code
+  coding_ai_usage_frequency: Tried but not active
+  coding_tool_ethics_blocker: Not a concern
+  debugging_strategy: Read code / traces first
+  demo_employment_status: Student
+  demo_generation: Gen Alpha
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Individual contributor
+  dev_professional_status: Professional developer
+  dev_role_archetype: Data / ML developer
+  domain: Manufacturing
+  dominant_trait: High neuroticism
+  fam_cloud_infrastructure: Expert
+  fam_databases: Expert
+  fam_devops: Expert
+  fam_machine_learning: Aware
+  fam_operating_systems: Proficient
+  gender_identity: Non-binary
+  highest_education: Secondary
+  learning_style: Auditory
+  life_stage: Retirement
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Traditional track
+  lifex_formative_decade: 2000s
+  prog_javascript: Proficient
+  prog_php: Familiar
+  prog_sql: Proficient
+  region: Sub-Saharan Africa
+  risk_tolerance: Cautious
+  role_function: Marketing
+  skill_code_review: Advanced
+  skill_coding: Beginner
+  skill_debugging: Beginner
+  skill_problem_solving: Master
+  skill_research: Beginner
+  skill_system_design: Advanced
+  socioeconomic_band: Upper-middle
+  stackoverflow_usage_pattern: Multiple times daily
+  tool_chatgpt: Tried it
+  tool_jetbrains_ides: Occasional
+  tool_microsoft_teams: Occasional
+  tool_sql: Regular
+  tool_wordpress: Occasional
+  tool_zoom: Tried it
+  trait_adaptability: Signature
+  trait_curiosity: Strong
+  trait_love_of_learning: Strong
+  trait_open_mindedness: Moderate
+  trait_perspective: Strong
+  val_community: Core value
+  val_integrity_honesty: Moderate
+  val_justice_fairness: Minor
+  val_knowledge_truth: Minor
+  val_personal_growth: Important
+  val_security_stability: Irrelevant
+  values_priority: Tradition
+  years_experience: 11-20

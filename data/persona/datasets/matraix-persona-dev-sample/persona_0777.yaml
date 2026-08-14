@@ -1,0 +1,58 @@
+persona_id: '0777'
+version: '1.0'
+source: synthetic
+display_name: Kai Lim
+dimensions:
+  age_bracket: 18-24
+  att_brand_loyalty: Positive
+  att_online_reviews: Opposed
+  cult_united_states: Unfamiliar
+  domain: Healthcare & Medicine
+  domain_characteristics: Practitioner
+  dominant_trait: High conscientiousness
+  economic_motivation: Indifferent
+  fam_photography: Proficient
+  gender_identity: Self-described
+  life_stage: Retirement
+  lifex_adversity_level: Minor setbacks
+  lifex_cultural_exposure: Multicultural upbringing
+  lifex_financial_trajectory: Volatile
+  lifex_geographic_mobility: Moved nationally
+  lifex_travel_breadth: Well-traveled
+  lstyle_fashion_sense: Indifferent
+  lstyle_frugality: Splurger
+  lstyle_hobby_intensity: Dabbler
+  lstyle_travel_freq: Occasional
+  need_for_cognition: High
+  region: North America
+  risk_tolerance: Risk-tolerant
+  schwartz_value_achievement: Very high
+  schwartz_value_conformity: Average
+  schwartz_value_hedonism: Low
+  schwartz_value_power: Low
+  schwartz_value_security: Low
+  schwartz_value_self_direction: Very low
+  schwartz_value_stimulation: Very low
+  sdt_need_autonomy: Low
+  sdt_need_competence: Very low
+  socioeconomic_band: Middle
+  time_pressure: Emergency
+  topic_travel: Averse
+  trait_ambition: Signature
+  trait_discipline: Signature
+  trait_empathy: Strong
+  trait_fairness: Strong
+  trait_forgiveness: Moderate
+  trait_kindness: Slight
+  trait_love_of_learning: Moderate
+  trait_loyalty: Slight
+  trait_perspective: Slight
+  trait_prudence: Slight
+  trait_self_regulation: Slight
+  trait_social_intelligence: Slight
+  trust_level: Hostile
+  urbanicity: Rural
+  val_adventure: Important
+  val_beauty_aesthetics: Irrelevant
+  val_fun_enjoyment: Core value
+  values_priority: Security

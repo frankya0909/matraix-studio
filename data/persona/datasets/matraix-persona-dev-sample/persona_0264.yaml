@@ -1,0 +1,120 @@
+persona_id: '0264'
+version: '1.0'
+source: synthetic
+display_name: Siti Rahman
+dimensions:
+  age_bracket: 45-54
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Plans mostly AI use
+  ai_task_codebase_learning: Not applicable
+  ai_task_data_generation_analytics: Not applicable
+  ai_task_debugging_fixing: Plans partial AI use
+  ai_task_deployment_monitoring: Plans mostly AI use
+  ai_task_documentation: Not applicable
+  ai_task_learning_concepts: Does not plan AI use
+  ai_task_project_planning: Not applicable
+  ai_task_refactoring: Not applicable
+  ai_task_search_answers: Plans partial AI use
+  ai_task_testing: Not applicable
+  att_ai: Opposed
+  att_authority: Positive
+  att_data_privacy: Enthusiast
+  att_higher_education: Neutral
+  att_new_technology: Positive
+  att_privacy_vs_security: Positive
+  att_surveillance: Neutral
+  bfi2_facet_trust: Very high
+  big5_trust: Low
+  coding_agent_autonomy_preference: Suggest-only assistant
+  coding_agent_control_expectation: Agent may run broad tasks autonomously
+  coding_agent_explanation_preference: Explain decisions and tradeoffs
+  coding_agent_failure_tolerance: Very low tolerance
+  coding_agent_memory_preference: Wants explicit opt-in memory
+  coding_agent_security_expectation: Relies on human review
+  coding_agent_usage_frequency: No plans
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_learning_source: Not learning AI tooling
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Actively avoids
+  coding_tool_ai_capability_importance: Moderate
+  coding_tool_ethics_blocker: Moderate concern
+  coding_tool_reliability_latency_importance: Moderate
+  coding_tool_security_privacy_blocker: Not a concern
+  cog_abstraction: Concrete
+  cog_assertiveness: Very high
+  cog_big_picture_vs_detail: Detail
+  cog_confidence_calibration: Confident
+  cog_curiosity: Low
+  cog_decision_speed: Snap decisions
+  cog_detail_orientation: Moderate
+  cog_directness: Evasive
+  cog_emoji_use: Never
+  cog_emotional_expressiveness: High
+  cog_empathy_expression: High
+  cog_formality: Slangy
+  cog_humor: Dry
+  cog_learning_pace: Average
+  cog_open_mindedness: High
+  cog_optimism: High
+  cog_politeness: Rude
+  cog_precision_of_language: Vague
+  cog_risk_framing: Balanced
+  cog_skepticism: Very high
+  cog_storytelling: High
+  cog_use_of_jargon: Light
+  cog_verbosity: Terse
+  cult_united_states: Studied
+  cultural_background: Latin
+  demo_employment_status: Homemaker
+  demo_ethnicity_broad: White / European
+  demo_generation: Gen Alpha
+  demo_home_language: Mixed languages
+  demo_marital_status: Widowed
+  demo_religion_affiliation: Spiritual but unaffiliated
+  developer_help_seeking_preference: Ask teammates first
+  domain: Education
+  dominant_trait: High extraversion
+  english_proficiency: Fluent (C1-C2)
+  expertise_gap: Peer-level
+  fam_deep_learning: Proficient
+  fam_ethics: Proficient
+  fam_machine_learning: Expert
+  fam_natural_language_processing: Expert
+  fam_theology: Expert
+  future_developer_skill_belief: Domain expertise
+  gender_identity: Man
+  highest_education: Vocational / cert
+  human_help_boundary_for_ai_coding: When trust is low
+  ind_technology: Experienced
+  interpersonal_agency_dominance: High
+  interpersonal_communion_warmth: High
+  lang_english: Conversational
+  life_stage: Mid-life
+  lifex_education_journey: Traditional track
+  lifex_faith_journey: Always secular
+  lifex_formative_decade: 1990s
+  lifex_languages_lifetime: Four+
+  lifex_relationship_history: Limited
+  lstyle_work_schedule: 9-to-5
+  need_for_cognition: Average
+  primary_language: Portuguese
+  prior_context: Returning user
+  region: Oceania
+  register: Formal / standard
+  religiosity: Secular
+  risk_tolerance: Risk-seeking
+  safety_sensitivity: Potentially harmful
+  seniority: Retired
+  socioeconomic_band: High income
+  tech_savviness: Cautious adopter
+  tone_expected: Warm / empathetic
+  tool_chatgpt: Never used
+  tool_claude: Occasional
+  topic_religion: Averse
+  topic_technology: Indifferent
+  trust_level: Hostile
+  val_integrity_honesty: Irrelevant
+  val_spirituality_faith: Moderate
+  values_priority: Community
+  years_experience: 3-5

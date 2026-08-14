@@ -1,0 +1,86 @@
+persona_id: '0302'
+version: '1.0'
+source: synthetic
+display_name: Ivan Kowalski
+dimensions:
+  age_bracket: 5-12
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_debugging_fixing: Currently partially AI-assisted
+  ai_task_documentation: Plans partial AI use
+  ai_task_testing: Plans partial AI use
+  att_ai: Positive
+  att_new_technology: Opposed
+  att_open_source: Enthusiast
+  att_rapid_change: Skeptical
+  bfi2_facet_organization: Very low
+  code_comment_style: No comments
+  code_modularity_preference: Monolithic / simple structure
+  code_type_system_orientation: Strong static typing preference
+  coding_ai_output_trust: Trusts after verification
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Never used
+  cog_reading_vs_watching: No preference
+  company_size: SMB (50-500)
+  debugging_strategy: Reproduce first
+  demo_generation: Gen X
+  dev_contribution_context: Academic / student work
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Student developer
+  dev_role_archetype: Full-stack developer
+  dev_toolchain_complexity: Moderate multi-tool workflow
+  domain: Finance & Economics
+  domain_characteristics: Practitioner
+  dominant_trait: Balanced
+  fam_cloud_infrastructure: Proficient
+  fam_databases: Expert
+  fam_devops: Familiar
+  fam_operating_systems: Aware
+  gender_identity: Self-described
+  highest_education: Primary
+  ind_technology: Veteran
+  interpersonal_communion_warmth: Very high
+  life_stage: Early career
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Largely self-taught
+  lstyle_device_ecosystem: Windows
+  lstyle_reading_freq: Daily
+  need_for_closure: Average
+  need_for_cognition: Very low
+  pref_early_vs_late: Bleeding edge
+  pref_team_vs_solo: Team-leaning
+  prog_javascript: Proficient
+  prog_typescript: Familiar
+  region: Southeast Asia
+  risk_tolerance: Balanced
+  role_function: Marketing
+  sdt_need_competence: Average
+  sdt_need_relatedness: Average
+  skill_coding: Master
+  skill_problem_solving: Intermediate
+  skill_research: Master
+  skill_system_design: Advanced
+  skill_time_management: Intermediate
+  socioeconomic_band: High income
+  stackoverflow_usage_pattern: Weekly reference
+  tech_savviness: Reluctant
+  tool_aws: Occasional
+  tool_chatgpt: Tried it
+  tool_docker: Tried it
+  tool_github_copilot: Regular
+  tool_jira: Power user
+  tool_notion: Occasional
+  tool_slack: Tried it
+  tool_vim: Power user
+  tool_vs_code: Tried it
+  tool_zoom: Never used
+  topic_entrepreneurship: Averse
+  topic_productivity: Neutral
+  trait_adaptability: Moderate
+  trait_love_of_learning: Strong
+  trait_teamwork: Absent
+  val_career_success: Irrelevant
+  val_independence: Minor
+  val_knowledge_truth: Core value
+  values_priority: Autonomy
+  years_experience: 6-10

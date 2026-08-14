@@ -1,0 +1,64 @@
+persona_id: 0381
+version: '1.0'
+source: synthetic
+display_name: Yuki Sato
+dimensions:
+  age_bracket: 18-24
+  att_ai: Neutral
+  att_new_technology: Neutral
+  att_open_source: Neutral
+  code_dependencies_approach: Dependency minimalist
+  code_modularity_preference: Highly modular small components
+  code_type_system_orientation: Strong static typing preference
+  codebase_onboarding_style: Traces execution paths
+  coding_agent_usage_frequency: No plans
+  coding_ai_output_trust: Neutral / depends on task
+  coding_ai_sentiment: Very favorable
+  coding_ai_usage_frequency: Tried but not active
+  demo_employment_status: Part-time
+  demo_generation: Gen Alpha
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: People manager
+  dev_professional_status: Professional developer
+  dev_role_archetype: Product / UX technical role
+  domain: Law & Policy
+  domain_characteristics: Practitioner
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Familiar
+  fam_computer_networking: Aware
+  fam_databases: Aware
+  fam_devops: Proficient
+  fam_operating_systems: Expert
+  gender_identity: Non-binary
+  highest_education: Associate's
+  ind_technology: Some exposure
+  lang_english: Fluent
+  life_stage: Early career
+  lifex_career_path_shape: Multiple pivots
+  lifex_education_journey: Traditional track
+  lifex_formative_decade: 1980s
+  prog_javascript: Expert
+  region: MENA
+  risk_tolerance: Balanced
+  role_function: Operations
+  skill_coding: Advanced
+  skill_public_speaking: Beginner
+  skill_writing: Beginner
+  socioeconomic_band: Low income
+  stackoverflow_participation_style: Comments / discusses
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tech_savviness: Avoidant
+  tool_aws: Tried it
+  tool_azure: Occasional
+  tool_chatgpt: Tried it
+  tool_jetbrains_ides: Tried it
+  tool_jira: Tried it
+  tool_kubernetes: Occasional
+  tool_microsoft_teams: Power user
+  tool_notion: Power user
+  tool_vs_code: Regular
+  tool_zoom: Never used
+  trait_adaptability: Slight
+  trait_love_of_learning: Strong
+  values_priority: Security
+  years_experience: 11-20

@@ -1,0 +1,86 @@
+persona_id: '0471'
+version: '1.0'
+source: synthetic
+display_name: Clara Müller
+dimensions:
+  age_bracket: 45-54
+  att_consumerism: Skeptical
+  att_online_reviews: Opposed
+  cog_abstraction: Abstract
+  cog_ambiguity_tolerance: High
+  cog_assertiveness: Very high
+  cog_attention_span: Average
+  cog_big_picture_vs_detail: Detail-obsessed
+  cog_confidence_calibration: Underconfident
+  cog_conflict_approach: Compromising
+  cog_curiosity: High
+  cog_decision_speed: Deliberate
+  cog_detail_orientation: High
+  cog_directness: Balanced
+  cog_emotional_expressiveness: Very high
+  cog_empathy_expression: Moderate
+  cog_feedback_receptiveness: Very high
+  cog_formality: Slangy
+  cog_humor: Playful
+  cog_multitasking: Prefers single-task
+  cog_open_mindedness: Moderate
+  cog_optimism: Low
+  cog_patience: Very high
+  cog_perfectionism: High
+  cog_politeness: Polite
+  cog_question_asking: Sometimes
+  cog_reading_vs_watching: Strongly prefers reading
+  cog_risk_framing: Opportunity-focused
+  cog_skepticism: Moderate
+  cog_storytelling: Low
+  cog_verbosity: Wordy
+  cog_visual_vs_verbal: Strongly verbal
+  demo_marital_status: Domestic partnership
+  demo_parental_status: Grandparent
+  device_context: Accessibility tool
+  domain: Education
+  dominant_trait: High openness
+  economic_motivation: Premium-seeking
+  gender_identity: Woman
+  habit_reading_before_bed: Weekly
+  health_caregiver_status: Elder caregiver
+  health_chronic_condition: Multiple
+  learning_style: Visual
+  life_stage: Retirement
+  lifex_health_journey: Mental health journey
+  lifex_relationship_history: Married once
+  major_life_events: Major relocation
+  need_for_cognition: Very high
+  prior_context: Frustrated re-ask
+  query_complexity: Adversarial
+  region: Eastern Europe
+  risk_tolerance: Balanced
+  schwartz_value_achievement: Very low
+  schwartz_value_benevolence: Average
+  schwartz_value_conformity: Average
+  schwartz_value_hedonism: Low
+  schwartz_value_power: Very high
+  schwartz_value_security: Low
+  schwartz_value_self_direction: Very high
+  schwartz_value_stimulation: High
+  schwartz_value_universalism: Very low
+  sdt_need_autonomy: Very low
+  sdt_need_competence: Very low
+  sdt_need_relatedness: Low
+  skill_critical_thinking: Advanced
+  skill_editing: Beginner
+  skill_note_taking: Master
+  skill_storytelling: Advanced
+  skill_writing: Advanced
+  socioeconomic_band: High income
+  sport_baseball: Play
+  sport_hockey: Casual
+  time_pressure: No rush
+  tone_expected: Blunt
+  val_beauty_aesthetics: Irrelevant
+  val_community: Moderate
+  val_family: Core value
+  val_fun_enjoyment: Moderate
+  val_health: Important
+  val_order_structure: Irrelevant
+  values_priority: Achievement

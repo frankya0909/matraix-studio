@@ -1,0 +1,66 @@
+task_id: survey-language-learning
+name: 语言学习 App 需求调研（LinguaMate）
+env: survey
+description: 调研不同人群对 AI 口语陪练 App 的需求与付费意愿。
+instruction: 阅读产品简介后，以你自己的真实视角完成问卷。
+
+questionnaire:
+  id: language_learning_v1
+  title: LinguaMate AI 口语陪练调研
+  description: |
+    LinguaMate 是一款 AI 口语陪练 App：随时随地与 AI 对话练习英语，
+    实时纠音、逐句讲解，按你的水平定制话题。
+  questions:
+    - id: q_interest
+      prompt: 你对 AI 口语陪练这类产品感兴趣吗？
+      type: likert
+      construct: 兴趣度
+      options:
+        - {id: not_at_all, label: 完全不感兴趣}
+        - {id: little, label: 不太感兴趣}
+        - {id: neutral, label: 一般}
+        - {id: interested, label: 比较感兴趣}
+        - {id: very_interested, label: 非常感兴趣}
+    - id: q_frequency
+      prompt: 如果使用，你预计每周练习几次？
+      type: single_choice
+      construct: 使用频率
+      options:
+        - {id: rarely, label: 少于 1 次}
+        - {id: once, label: 1-2 次}
+        - {id: few, label: 3-5 次}
+        - {id: daily, label: 每天}
+    - id: q_pay
+      prompt: 你愿意为这类产品付费吗？
+      type: single_choice
+      construct: 付费意愿
+      options:
+        - {id: no_pay, label: 不愿意}
+        - {id: pay_low, label: 只接受低价}
+        - {id: pay_mid, label: 合理价格可以}
+        - {id: pay_high, label: 愿意为好体验付费}
+    - id: q_barrier
+      prompt: 什么会阻碍你使用？（可多选）
+      type: multi_choice
+      construct: 障碍
+      options:
+        - {id: shy, label: 对着 AI 说外语尴尬}
+        - {id: time, label: 没时间}
+        - {id: trust, label: 不信 AI 能教好}
+        - {id: cost, label: 费用}
+    - id: q_freetext
+      prompt: 你理想中的口语练习体验是什么样的？
+      type: free_text
+      construct: 开放式反馈
+
+persona_strategy:
+  sampling:
+    mode: random
+    sample_size: 8
+    seed: 7
+
+rubric:
+  weights:
+    adherence: 0.4
+    completeness: 0.3
+    quality: 0.3

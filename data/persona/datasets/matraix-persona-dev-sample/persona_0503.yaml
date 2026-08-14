@@ -1,0 +1,47 @@
+persona_id: '0503'
+version: '1.0'
+source: synthetic
+display_name: Rohan Kapoor
+dimensions:
+  age_bracket: 5-12
+  att_ai: Opposed
+  att_new_technology: Opposed
+  coding_ai_learning_source: Documentation / tutorials
+  coding_ai_output_trust: Does not trust
+  coding_ai_sentiment: Very unfavorable
+  cog_reading_vs_watching: Strongly prefers video
+  company_size: NGO
+  debugging_strategy: Interactive debugger
+  demo_employment_status: Gig / freelance
+  demo_generation: Silent
+  dev_contribution_context: Personal projects
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Student developer
+  dev_role_archetype: Embedded / systems developer
+  dev_toolchain_complexity: Minimal toolchain
+  domain: Agriculture
+  domain_characteristics: Cutting-edge researcher
+  dominant_trait: High agreeableness
+  gender_identity: Woman
+  highest_education: No formal
+  human_help_boundary_for_ai_coding: When context is hard to explain
+  ind_healthcare: Veteran
+  life_stage: Early career
+  lifex_career_path_shape: Entrepreneurial
+  lifex_education_journey: Traditional track
+  peeve_being_interrupted: Annoys
+  region: East Asia
+  risk_tolerance: Risk-tolerant
+  role_function: Clinical
+  skill_coding: Master
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Votes / bookmarks
+  stackoverflow_usage_pattern: Occasional troubleshooting
+  tool_chatgpt: Regular
+  tool_microsoft_teams: Tried it
+  tool_sql: Power user
+  topic_productivity: Interested
+  trait_adaptability: Moderate
+  trait_love_of_learning: Slight
+  values_priority: Tradition
+  years_experience: 11-20

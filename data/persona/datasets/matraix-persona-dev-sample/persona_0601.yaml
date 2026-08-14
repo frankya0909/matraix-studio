@@ -1,0 +1,85 @@
+persona_id: '0601'
+version: '1.0'
+source: synthetic
+display_name: Sam Okafor
+dimensions:
+  age_bracket: 85+
+  ai_task_code_generation: Currently partially AI-assisted
+  ai_task_code_review: Currently mostly AI-assisted
+  ai_task_codebase_learning: Plans partial AI use
+  ai_task_data_generation_analytics: Plans mostly AI use
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Currently mostly AI-assisted
+  ai_task_documentation: Plans partial AI use
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_project_planning: Currently partially AI-assisted
+  ai_task_refactoring: Plans mostly AI use
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Currently partially AI-assisted
+  att_ai: Positive
+  att_new_technology: Enthusiast
+  att_online_reviews: Opposed
+  att_open_source: Enthusiast
+  code_abstraction_level: Highly abstract and generic
+  code_dependencies_approach: Prefer custom implementations
+  code_performance_priority: Readability-first then optimize if needed
+  code_refactoring_frequency: Refactor when necessary
+  code_structure_preference: Mixed paradigm
+  code_type_system_orientation: Gradual typing preference
+  coding_agent_usage_frequency: No plans
+  coding_ai_usage_frequency: Tried but not active
+  cog_detail_orientation: Moderate
+  cog_reading_vs_watching: Prefers video
+  company_size: Enterprise (5k+)
+  demo_employment_status: Unemployed
+  demo_generation: Gen Alpha
+  dev_contribution_context: Open-source / community work
+  dev_ic_manager_orientation: Tech lead without people management
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Full-stack developer
+  developer_help_seeking_preference: Experiment / debug first
+  domain: Finance & Economics
+  dominant_trait: High conscientiousness
+  fam_cloud_infrastructure: Aware
+  fam_databases: Expert
+  fam_devops: Aware
+  gender_identity: Self-described
+  highest_education: Some college
+  ind_healthcare: Experienced
+  interpersonal_communion_warmth: Very high
+  life_stage: Student
+  lifex_education_journey: Dropped out
+  lstyle_commute_mode: Walk
+  lstyle_device_ecosystem: Apple
+  need_for_closure: Very high
+  pref_speed_vs_accuracy: Accuracy first
+  pref_team_vs_solo: Team-leaning
+  prog_javascript: Proficient
+  prog_sql: Proficient
+  region: Eastern Europe
+  risk_tolerance: Risk-tolerant
+  role_function: Product
+  schwartz_value_achievement: Average
+  schwartz_value_security: Very high
+  sdt_need_autonomy: Very low
+  sdt_need_relatedness: High
+  skill_coding: Master
+  skill_critical_thinking: Master
+  skill_debugging: Master
+  skill_logical_reasoning: Intermediate
+  skill_prioritization: Master
+  skill_problem_solving: Intermediate
+  skill_research: Intermediate
+  skill_system_design: Master
+  skill_time_management: Master
+  socioeconomic_band: Upper-middle
+  stackoverflow_participation_style: Does not participate
+  stackoverflow_usage_pattern: Rare use
+  tool_azure: Power user
+  tool_microsoft_teams: Tried it
+  tool_slack: Regular
+  tool_sql: Never used
+  tool_vs_code: Never used
+  trait_love_of_learning: Absent
+  values_priority: Security
+  years_experience: 3-5

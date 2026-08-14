@@ -1,0 +1,113 @@
+persona_id: 0619
+version: '1.0'
+source: synthetic
+display_name: Arjun Mehta
+dimensions:
+  age_bracket: 75-84
+  ai_task_code_generation: Currently mostly AI-assisted
+  ai_task_code_review: Currently partially AI-assisted
+  ai_task_codebase_learning: Does not plan AI use
+  ai_task_data_generation_analytics: Currently mostly AI-assisted
+  ai_task_debugging_fixing: Currently mostly AI-assisted
+  ai_task_deployment_monitoring: Currently mostly AI-assisted
+  ai_task_documentation: Does not plan AI use
+  ai_task_learning_concepts: Plans partial AI use
+  ai_task_project_planning: Does not plan AI use
+  ai_task_search_answers: Does not plan AI use
+  ai_task_testing: Does not plan AI use
+  att_ai: Opposed
+  att_automation: Skeptical
+  att_new_technology: Skeptical
+  att_rapid_change: Opposed
+  att_the_gig_economy: Neutral
+  code_dependencies_approach: Prefer custom implementations
+  codebase_onboarding_style: Uses search / grep heavily
+  coding_agent_usage_frequency: Daily
+  coding_ai_complexity_comfort: Uses AI for explanation only
+  coding_ai_job_threat_perception: Moderate threat concern
+  coding_ai_learning_source: Documentation / tutorials
+  coding_ai_output_trust: Distrusts until proven
+  coding_ai_sentiment: Somewhat unfavorable
+  coding_ai_usage_frequency: Actively avoids
+  coding_tool_ai_capability_importance: Critical
+  coding_tool_alternative_sensitivity: Moderate concern
+  coding_tool_api_completeness_importance: Not a factor
+  coding_tool_ethics_blocker: Major concern
+  coding_tool_obsolescence_blocker: Major concern
+  coding_tool_open_source_importance: Low
+  coding_tool_reliability_latency_importance: Critical
+  coding_tool_security_privacy_blocker: Hard blocker
+  debugging_strategy: Interactive debugger
+  demo_employment_status: Homemaker
+  demo_generation: Silent
+  dev_contribution_context: Independent / freelance work
+  dev_ic_manager_orientation: Founder / owner
+  dev_professional_status: Former / inactive developer
+  dev_role_archetype: Other developer
+  dev_toolchain_complexity: Highly fragmented toolchain
+  domain: Skilled Trades
+  dominant_trait: High openness
+  fam_cloud_infrastructure: None
+  fam_databases: None
+  gender_identity: Woman
+  highest_education: Postdoc
+  ind_technology: Veteran
+  life_stage: Mid-life
+  lifex_career_path_shape: Portfolio / patchwork
+  lifex_education_journey: Largely self-taught
+  lifex_entrepreneurship_history: Serial founder
+  lstyle_work_schedule: Flexible hours
+  mft_authority_subversion: Very high
+  mft_care_harm: Very high
+  mft_fairness_cheating: Very low
+  mft_liberty_oppression: Low
+  mft_loyalty_betrayal: Average
+  mft_sanctity_degradation: Very low
+  need_for_cognition: Very high
+  open_source_activity_level: Private-only developer
+  pref_early_vs_late: Late adopter
+  pref_novelty_vs_familiarity: Novelty-leaning
+  pref_quality_vs_quantity: Balanced
+  pref_speed_vs_accuracy: Speed first
+  prog_typescript: Expert
+  region: North America
+  risk_tolerance: Risk-averse
+  role_function: Teaching
+  schwartz_value_achievement: Average
+  schwartz_value_benevolence: Average
+  schwartz_value_conformity: Very low
+  schwartz_value_hedonism: Very low
+  schwartz_value_security: Average
+  schwartz_value_self_direction: Low
+  schwartz_value_stimulation: High
+  schwartz_value_tradition: Very high
+  schwartz_value_universalism: High
+  sdt_need_autonomy: High
+  sdt_need_competence: Very high
+  sdt_need_relatedness: Very high
+  seniority: VP
+  skill_code_review: Master
+  skill_coding: Intermediate
+  skill_debugging: Master
+  skill_mentoring: Master
+  skill_problem_solving: Master
+  socioeconomic_band: High income
+  stackoverflow_participation_style: Votes / bookmarks
+  stackoverflow_usage_pattern: Never used
+  tech_savviness: Avoidant
+  tool_chatgpt: Power user
+  tool_github: Regular
+  tool_gitlab: Regular
+  tool_vs_code: Regular
+  trait_adaptability: Slight
+  trait_curiosity: Signature
+  trait_love_of_learning: Moderate
+  val_achievement: Irrelevant
+  val_community: Irrelevant
+  val_independence: Moderate
+  val_knowledge_truth: Minor
+  val_personal_growth: Moderate
+  val_recognition: Core value
+  val_security_stability: Irrelevant
+  values_priority: Achievement
+  years_experience: 20+
